@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 28 Nov 2026 16:15:51 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:30:54 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Le podcast de Marine Tondelier | ÉPISODE #1 | La leçon de vie d'une enfant placée avec Rania Kissi !</title>
@@ -24,7 +24,7 @@ Retrouvez tous les épisodes en version audio ici : https://marinetondelier.fr/p
       <enclosure url="https://i.ytimg.com/vi/gaHa7wB_qfs/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Santé : dépenser plus, mais dépenser mieux | Mes propositions</title>
+      <title>« En santé, ceux qui promettent de dépenser moins racontent des craques »</title>
       <link>https://www.youtube.com/watch?v=hAocDR3g-hA</link>
       <guid>https://www.youtube.com/watch?v=hAocDR3g-hA</guid>
       <pubDate>2026-11-28T10:16:50+00:00</pubDate>
