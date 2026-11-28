@@ -4,8 +4,25 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 28 Nov 2026 14:45:36 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:01:13 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Le podcast de Marine Tondelier | ÉPISODE #1 | La leçon de vie d'une enfant placée avec Rania Kissi !</title>
+      <link>https://www.youtube.com/watch?v=gaHa7wB_qfs</link>
+      <guid>https://www.youtube.com/watch?v=gaHa7wB_qfs</guid>
+      <pubDate>2026-11-28T14:57:04+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Ancienne enfant placée, Rania Kissi est aujourd'hui juriste, militante pour les droits de l'enfance, conseillère de Paris et porte-parole de la campagne de Marine Tondelier.
+
+Elle nous raconte son histoire bouleversante et imagine avec moi comment notre pays pourrait devenir plus bienveillant avec les enfants.
+
+Podcast enregistré en décembre 2025.
+
+Retrouvez tous les épisodes en version audio ici : https://marinetondelier.fr/podcast-marine-tondelier-tenez-bon-nous-arrivons</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>gaHa7wB_qfs</videoId>
+      <enclosure url="https://i.ytimg.com/vi/gaHa7wB_qfs/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Santé : dépenser plus, mais dépenser mieux | Mes propositions</title>
       <link>https://www.youtube.com/watch?v=hAocDR3g-hA</link>
@@ -503,27 +520,6 @@ Telegram : @MouvementDemocrate</description>
       <channelTitle>MoDem</channelTitle>
       <videoId>Z1iPezhEuiY</videoId>
       <enclosure url="https://i.ytimg.com/vi/Z1iPezhEuiY/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>🏛️ Lutte contre les VSS : GLOIRE aux associations, HONTE à la macronie !</title>
-      <link>https://www.youtube.com/watch?v=5iBgBg0wsHs</link>
-      <guid>https://www.youtube.com/watch?v=5iBgBg0wsHs</guid>
-      <pubDate>2026-11-25T14:36:58+00:00</pubDate>
-      <author>Danièle Obono</author>
-      <description>Intervention de Danièle Obono, mercredi 25 novembre 2026, lors des questions au gouvernement
-
----
-Mes réseaux sociaux
-➡️ X : https://x.com/DanieleObono
-➡️ Instagram : https://www.instagram.com/danieleobono
-➡️ Facebook : https://www.facebook.com/DanieleObono
-➡️ Bluesky : https://bsky.app/profile/danieleobono.bsky.social
-➡️ Threads : https://www.threads.com/@danieleobono
-➡️ TikTok : https://www.tiktok.com/@danieleobono
-➡️ Telegram : https://t.me/DeputeeObono</description>
-      <channelTitle>Danièle Obono</channelTitle>
-      <videoId>5iBgBg0wsHs</videoId>
-      <enclosure url="https://i.ytimg.com/vi/5iBgBg0wsHs/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
