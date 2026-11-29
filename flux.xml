@@ -4,8 +4,30 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 29 Nov 2026 18:31:05 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:45:42 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Fabien Roussel au Grand Oral BFMTV / Le Figaro : vie chère, TotalEnergies, Ukraine et présidentielle</title>
+      <link>https://www.youtube.com/watch?v=DB1rgU1OUCI</link>
+      <guid>https://www.youtube.com/watch?v=DB1rgU1OUCI</guid>
+      <pubDate>2026-11-29T18:33:03+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>Comment faire baisser la facture à la pompe et au supermarché ? Au Grand Oral BFMTV / Le Figaro, Fabien Roussel défend nos propositions pour que chacune et chacun puisse vivre de son travail ou de sa retraite. Augmenter les salaires et les pensions, encadrer les marges dans l’alimentation, bloquer les prix des carburants : il explique comment agir, jusqu’à nationaliser TotalEnergies s’il le faut.
+
+Face à la guerre en Ukraine, Fabien Roussel défend une France qui prend l’initiative pour obtenir un cessez-le-feu. Il revient aussi sur les violences à Biarritz et sur notre combat contre le racisme et l’extrême droite.
+
+À une semaine de notre meeting du 6 décembre à Avion, dans le Pas-de-Calais, notre candidat à l’élection présidentielle de 2027 explique pourquoi il ira jusqu’au bout. Avec lui, nous irons frapper aux portes, y compris de celles et ceux que la gauche a déçus, pour parler travail, industrie, services publics et paix.
+
+00:00 Biarritz : le banquet du Canon français et les violences politiques
+11:44 Guerre en Ukraine : quel rôle pour la France ?
+20:39 Vie chère : salaires, prix des carburants et nationalisation de TotalEnergies
+32:13 Présidentielle 2027 : le meeting d’Avion, la gauche et le vote utile
+42:05 Hommage aux victimes de l’attentat raciste et dialogue avec les cultes
+45:20 Le Petit Oral : Renaud, la famille et les vacances en Corse</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>DB1rgU1OUCI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/DB1rgU1OUCI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>De Mayotte au Val-de-Marne : défendre la jeunesse et nos libertés | Chloé Ridel - Libertés chéries</title>
       <link>https://www.youtube.com/watch?v=Y_w7-NqhIZU</link>
@@ -498,33 +520,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>-8jS5KA2l_c</videoId>
       <enclosure url="https://i.ytimg.com/vi/-8jS5KA2l_c/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Épisode spécial #LVD : Rencontre avec Sandrine Josso | Mouvement Démocrate</title>
-      <link>https://www.youtube.com/watch?v=Z1iPezhEuiY</link>
-      <guid>https://www.youtube.com/watch?v=Z1iPezhEuiY</guid>
-      <pubDate>2026-11-25T15:22:15+00:00</pubDate>
-      <author>MoDem</author>
-      <description>Épisode spécial #LVD : Rencontre avec Sandrine Josso | Mouvement Démocrate
-
-Dans cet épisode spécial de notre podcast démocrate, notre députée Sandrine Josso revient sur son combat contre la soumission chimique et appelle à briser les tabous autour des violences sexuelles pour toujours mieux protéger les victimes.
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-X : https://x.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/
-Bluesky : https://bsky.app/profile/mouvementdemocrate.bsky.social
-LinkedIn : https://fr.linkedin.com/company/mouvement-democrate
-Telegram : @MouvementDemocrate</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>Z1iPezhEuiY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Z1iPezhEuiY/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
