@@ -4,8 +4,43 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 29 Nov 2026 18:45:42 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:01:09 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Eric Zemmour sur France Info : « Extrême droite » est un permis d'attaquer utiliser par la gauche</title>
+      <link>https://www.youtube.com/watch?v=88dXH9rZoXg</link>
+      <guid>https://www.youtube.com/watch?v=88dXH9rZoXg</guid>
+      <pubDate>2026-11-29T18:56:54+00:00</pubDate>
+      <author>Éric Zemmour</author>
+      <description>Éric Zemmour, candidat à l’élection présidentielle de 2027, était l’invité du Grand Enjeu sur France Info.
+
+Eric Zemmour a réagi aux attaques contre le Canon français et le meeting des jeunes du RN. Il a également parlé des élections en Espagne et de la possible alliance entre le PP et Vox. 
+
+Eric Zemmour a aussi détaillé plusieurs mesures de son programme économique, qui est bien plus précis et ambitieux que ceux de Marine Le Pen, Bruno Retailleau ou David Lisnard.
+
+👉 Soutenez dès maintenant la campagne du seul candidat qui vous offrira un avenir français : ericzemmour.fr
+
+1️⃣ Likez la vidéo, abonnez-vous à ma chaîne YouTube en cliquant sur le bouton « S’abonner », et activez la cloche 🔔 et partagez cette vidéo à vos proches !
+2️⃣ Adhérez à RECONQUÊTE : https://www.parti-reconquete.fr/adhesions
+3️⃣ Faites un don : https://soutien.ericzemmour.fr
+
+#EricZemmour #CNEWS #Economie # Immigration
+
+📱 Suivez-moi sur les réseaux sociaux : 
+
+Facebook : https://www.facebook.com/ZemmourEric
+Twitter : https://twitter.com/ZemmourEric
+Instagram : https://www.instagram.com/ericzemmour_/
+LinkedIn : https://www.linkedin.com/in/eric-zemmour/
+WhatsApp : https://whatsapp.com/channel/0029Va8tObJE50UnrZc5c13h
+Telegram : https://t.me/EricZemmourOfficiel
+TikTok : https://www.tiktok.com/@zemmour_eric
+
+📖 Commandez la version augmentée de mon livre Le Suicide français : https://www.amazon.fr/suicide-français-Eric-Zemmour/dp/2818507928/ref=tmm_mmp_swatch_0?_encoding=UTF8&amp;amp;dib_tag=se&amp;amp;dib=eyJ2IjoiMSJ9.QHuIbjdvWA2uncNV0zlaju0WXY583mDf7emcwqB7FtL_TfQqKt_3JiXNJnmXYeDkHDQNONHP4dql9KQFUBqy0ISgUqLSQfVDY2JC9H1wi2lW7Zx-fjO5bjcUA7ulUiDh1L07Vr_bKBdea8snGZUWVA.9-Tjg4JBIAkQ_5nt-5pC1aOZRmdEIAt63SW00LnnFaI&amp;amp;qid=1789369244&amp;amp;sr=8-1</description>
+      <channelTitle>Éric Zemmour</channelTitle>
+      <videoId>88dXH9rZoXg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/88dXH9rZoXg/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Fabien Roussel au Grand Oral BFMTV / Le Figaro : vie chère, TotalEnergies, Ukraine et présidentielle</title>
       <link>https://www.youtube.com/watch?v=DB1rgU1OUCI</link>
@@ -509,17 +544,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>MoDem</channelTitle>
       <videoId>mRggCroXVpg</videoId>
       <enclosure url="https://i.ytimg.com/vi/mRggCroXVpg/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Madame la Ministre, considérez-vous les fraises tagada comme un fruit ?</title>
-      <link>https://www.youtube.com/watch?v=-8jS5KA2l_c</link>
-      <guid>https://www.youtube.com/watch?v=-8jS5KA2l_c</guid>
-      <pubDate>2026-11-25T15:40:24+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Notre député, Boris Tavernier, interpelle la ministre de l'Agroalimentaire au sujet de la nomination de l'ex-PDG d'Haribo à la tête du comité de suivi de la stratégie alimentaire de l'État.</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>-8jS5KA2l_c</videoId>
-      <enclosure url="https://i.ytimg.com/vi/-8jS5KA2l_c/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
