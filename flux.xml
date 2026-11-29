@@ -4,10 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 29 Nov 2026 19:01:09 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:15:40 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
-      <title>Eric Zemmour sur France Info : « Extrême droite » est un permis d'attaquer utiliser par la gauche</title>
+      <title>2027 : Nous sommes prêts à tout changer !</title>
+      <link>https://www.youtube.com/watch?v=Sbkpp2gn_wE</link>
+      <guid>https://www.youtube.com/watch?v=Sbkpp2gn_wE</guid>
+      <pubDate>2026-11-29T19:03:04+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Revivez l'interview de Mathilde Panot sur LCI, le dimanche 29 novembre 2026 à 18h.</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>Sbkpp2gn_wE</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Sbkpp2gn_wE/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Eric Zemmour sur France Info : « Extrême droite » est un permis d'attaquer utilisé par la gauche</title>
       <link>https://www.youtube.com/watch?v=88dXH9rZoXg</link>
       <guid>https://www.youtube.com/watch?v=88dXH9rZoXg</guid>
       <pubDate>2026-11-29T18:56:54+00:00</pubDate>
@@ -518,32 +529,6 @@ Suivez Ugo Bernalicis sur :
       <channelTitle>Ugo Bernalicis</channelTitle>
       <videoId>2KaDI3Jt6JI</videoId>
       <enclosure url="https://i.ytimg.com/vi/2KaDI3Jt6JI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La quête des origines, ce n'est pas une quête du passé, mais une quête de futur | Géraldine Bannier</title>
-      <link>https://www.youtube.com/watch?v=mRggCroXVpg</link>
-      <guid>https://www.youtube.com/watch?v=mRggCroXVpg</guid>
-      <pubDate>2026-11-25T16:31:37+00:00</pubDate>
-      <author>MoDem</author>
-      <description>La quête des origines, ce n'est pas une quête du passé, mais une quête de futur | Géraldine Bannier
-
-Lors des questions au gouvernement de ce mercredi 25 novembre, notre députée de la Mayenne, Géraldine Bannier, a interrogé la ministre de la Santé, des familles, de l’autonomie et des personnes handicapées sur l'accès aux origines.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/nos-parlementaires/geraldine-bannier-la-quete-des-origines-ce-nest-pas-une-quete-du-passe-mais-une
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>mRggCroXVpg</videoId>
-      <enclosure url="https://i.ytimg.com/vi/mRggCroXVpg/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
