@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 30 Nov 2026 11:15:51 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:31:12 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>ALEKSANDAR NIKOLIC est l'invité de FRANCE INFO !</title>
+      <link>https://www.youtube.com/watch?v=mRXrH67a8PU</link>
+      <guid>https://www.youtube.com/watch?v=mRXrH67a8PU</guid>
+      <pubDate>2026-11-30T11:30:00+00:00</pubDate>
+      <author>Rassemblement National</author>
+      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
+
+💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Rassemblement National</channelTitle>
+      <videoId>mRXrH67a8PU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/mRXrH67a8PU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>La Commission européenne a utilisé vos impôts pour financer des lobbyistes</title>
       <link>https://www.youtube.com/watch?v=akc0HRJ3dms</link>
@@ -522,17 +535,6 @@ La Ministre de la Santé va-t-elle demander à l'agence européenne du médicame
       <channelTitle>DAMIEN MAUDET</channelTitle>
       <videoId>N3pVjztaXuw</videoId>
       <enclosure url="https://i.ytimg.com/vi/N3pVjztaXuw/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Je lis les mails qu'envoie Pfizer aux professionnels de santé à l'Assemblée</title>
-      <link>https://www.youtube.com/watch?v=vwG3Vr5mWII</link>
-      <guid>https://www.youtube.com/watch?v=vwG3Vr5mWII</guid>
-      <pubDate>2026-11-26T16:35:04+00:00</pubDate>
-      <author>DAMIEN MAUDET</author>
-      <description />
-      <channelTitle>DAMIEN MAUDET</channelTitle>
-      <videoId>vwG3Vr5mWII</videoId>
-      <enclosure url="https://i.ytimg.com/vi/vwG3Vr5mWII/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
