@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 30 Nov 2026 18:01:12 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:16:12 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Présentation de la proposition de loi de Damien Girard sur le congé climatique avec Marine Tondelier</title>
@@ -466,42 +466,6 @@ Retrouvez le livre en version allemande sur : https://brumaireverlag.de/products
       <enclosure url="https://i.ytimg.com/vi/Mdgt3VEbfEY/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Plus de 8 000 gardes à vue : « Dissuader de manifester » | Nathalie Tehio - Libertés chéries</title>
-      <link>https://www.youtube.com/watch?v=HqNpFy5ipKg</link>
-      <guid>https://www.youtube.com/watch?v=HqNpFy5ipKg</guid>
-      <pubDate>2026-11-27T17:00:32+00:00</pubDate>
-      <author>PS - Parti socialiste</author>
-      <description>« Tout mouvement social nécessite une réponse politique et non pas une réponse policière. » Dans ce nouvel épisode de notre série « Libertés chéries », Nathalie Tehio, présidente de la Ligue des Droits de l'Homme dresse un constat alarmant sur la répression des mobilisations sociales et les menaces qui pèsent sur l’État de droit en France.
-
-Alors qu’il a fallu un mois de mobilisation pour qu’une délégation soit enfin reçue par le ministre de l’Éducation nationale, le pouvoir a choisi dès le départ de criminaliser le mouvement en assimilant les manifestants à des émeutiers. Résultat : le recours massif à la BAC (des unités formées pour l’interpellation et non pour le maintien de l’ordre) a conduit à un record de plus de 8 000 placements en garde à vue, dépassant en quelques semaines le bilan d’une année entière de Gilets jaunes.
-
-Dans cet entretien, Nathalie Tehio revient sur les conséquences concrètes de cette stratégie de dissuasion et sur les périls démocratiques à venir :
-- L’usage massif des gaz lacrymogènes et leurs effets sanitaires graves, notamment sur les femmes.
-- Les mutilations subies par des jeunes et des enfants lors des mobilisations.
-- Le risque majeur d’une arrivée au pouvoir du Rassemblement national (RN) : la remise en cause de la séparation des pouvoirs et l’utilisation de techniques constitutionnelles pour empêcher les juges d’écarter des lois contraires aux droits et libertés fondamentaux.
-
-📌 Chapitres de la vidéo :
-
-- 00:00 : ACTE I : La criminalisation des lycéen·nes
-- 4:08 : ACTE II : Injonctions présidentielles et détournement de l'autorité judiciaire
-- 6:22 : ACTE III : Préserver les recours juridiques avant un changement de régime
-
---
-Suivez-nous sur les réseaux sociaux :
-➡️  https://x.com/partisocialiste
-➡️  https://bsky.app/profile/partisocialiste
-➡️  https://www.instagram.com/partisocialiste 
-➡️  https://www.facebook.com/partisocialiste 
-➡️  https://www.tiktok.com/@partisocialiste
-➡️  https://t.me/partisocialiste
-➡️  https://whatsapp.com/channel/0029VaDvUzm9cDDdqPbhmj19
-
-🌹✊ Retrouvez toute notre actualité : https://www.parti-socialiste.fr</description>
-      <channelTitle>PS - Parti socialiste</channelTitle>
-      <videoId>HqNpFy5ipKg</videoId>
-      <enclosure url="https://i.ytimg.com/vi/HqNpFy5ipKg/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>😴 Le casting pourri de la droite : tous nuls d'Attal à Lisnard ! | Aurélien Saintoul sur @BFMTV</title>
       <link>https://www.youtube.com/watch?v=0HbivRG51Mk</link>
       <guid>https://www.youtube.com/watch?v=0HbivRG51Mk</guid>
@@ -537,6 +501,21 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>MoDem</channelTitle>
       <videoId>at6fwEMM2ss</videoId>
       <enclosure url="https://i.ytimg.com/vi/at6fwEMM2ss/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Un autre monde est possible ! (Manon Aubry face à France Info)</title>
+      <link>https://www.youtube.com/watch?v=RTCS9bLc4Hw</link>
+      <guid>https://www.youtube.com/watch?v=RTCS9bLc4Hw</guid>
+      <pubDate>2026-11-27T09:42:12+00:00</pubDate>
+      <author>Manon Aubry</author>
+      <description>Un autre monde est possible ! 
+
+Manon Aubry face à France Info.
+
+vendredi 27 novembre</description>
+      <channelTitle>Manon Aubry</channelTitle>
+      <videoId>RTCS9bLc4Hw</videoId>
+      <enclosure url="https://i.ytimg.com/vi/RTCS9bLc4Hw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
