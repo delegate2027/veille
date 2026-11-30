@@ -4,8 +4,34 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 30 Nov 2026 09:45:39 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:01:07 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>On est dans la tenaille du pire avec les deux extrêmes | Philippe Vigier</title>
+      <link>https://www.youtube.com/watch?v=-zmbBBaXsXI</link>
+      <guid>https://www.youtube.com/watch?v=-zmbBBaXsXI</guid>
+      <pubDate>2026-11-30T09:48:01+00:00</pubDate>
+      <author>MoDem</author>
+      <description>On est dans la tenaille du pire avec les deux extrêmes | Philippe Vigier
+
+Invité d’Europe 1 ce jeudi 26 novembre, notre député d’Eure-et-Loir Philippe Vigier a analysé les premiers rapports de force de la présidentielle de 2027. Face à une offre politique fragmentée et à la progression des extrêmes, il plaide pour une confrontation des projets et rappelle les propositions démocrates.
+
+🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/dans-les-medias/philippe-vigier-est-dans-la-tenaille-du-pire-avec-les-deux-extremes-video-8601
+
+🔴 S'ABONNER
+N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
+
+📲 RÉSEAUX SOCIAUX
+Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
+
+Site du MoDem : https://www.mouvementdemocrate.fr/
+Facebook : https://www.facebook.com/mouvementdemocrate
+Twitter : https://twitter.com/MoDem
+Instagram : https://www.instagram.com/mouvementdemocrate/</description>
+      <channelTitle>MoDem</channelTitle>
+      <videoId>-zmbBBaXsXI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/-zmbBBaXsXI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Quand l’extrême gauche veut s’imposer par la violence - François-Xavier Bellamy sur LCI</title>
       <link>https://www.youtube.com/watch?v=J3txH8tGSTk</link>
@@ -501,23 +527,6 @@ Les macronistes, LR et le RN ont à nouveau formé une coalition pour supprimer 
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>B9P99hnz17E</videoId>
       <enclosure url="https://i.ytimg.com/vi/B9P99hnz17E/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La victoire est au bout du chemin.</title>
-      <link>https://www.youtube.com/watch?v=btKx4c8j2P4</link>
-      <guid>https://www.youtube.com/watch?v=btKx4c8j2P4</guid>
-      <pubDate>2026-11-25T21:55:25+00:00</pubDate>
-      <author>Clémence Guetté</author>
-      <description>Retour sur notre Meeting au Tampon, à la Réunion avec Alexis Chaussalet et Perceval Gaillard, pour présenter notre projet pour 2027.
-
-L'occasion de revenir sur l'histoire des luttes réunionnaises, les inégalités persistantes sur l'île et nos propositions pour répondre aux urgences du quotidien.
-
-Vie chère, hausse des salaires, logement social, jeunesse, services publics et planification écologique : nous voulons donner aux Réunionnaises et aux Réunionnais les moyens de reprendre leur destin en main.
-
-La Réunion a beaucoup à nous apprendre. Vive la Réunion, vive la 6e République et vive la Nouvelle France !</description>
-      <channelTitle>Clémence Guetté</channelTitle>
-      <videoId>btKx4c8j2P4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/btKx4c8j2P4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
