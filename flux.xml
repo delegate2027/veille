@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 30 Nov 2026 07:30:57 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:45:40 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>2027 : Nous sommes prêts à tout changer !</title>
@@ -18,7 +18,7 @@
       <enclosure url="https://i.ytimg.com/vi/Sbkpp2gn_wE/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Eric Zemmour sur France Info : La violence est consubstantielle à la gauche</title>
+      <title>Éric Zemmour sur France Info : La violence est consubstantielle à la gauche</title>
       <link>https://www.youtube.com/watch?v=88dXH9rZoXg</link>
       <guid>https://www.youtube.com/watch?v=88dXH9rZoXg</guid>
       <pubDate>2026-11-29T18:56:54+00:00</pubDate>
