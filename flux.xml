@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 30 Nov 2026 12:31:08 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:45:49 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Audition des procureurs dans le cadre de la commission d'enquête sur les événements du 17 octobre.</title>
+      <link>https://www.youtube.com/watch?v=QlL2qG-us94</link>
+      <guid>https://www.youtube.com/watch?v=QlL2qG-us94</guid>
+      <pubDate>2026-11-30T12:33:11+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>Cette semaine, nous avons auditionné les procureurs de Paris, Marseille et Bobigny dans le cadre de la commission d’enquête sur les événements du 17 octobre.
+
+La procureure de la République près le tribunal de Paris le réaffirme : rien ne permet de faire un lien entre « l’ultragauche » et les événements du 17 octobre (et encore faudrait-il que ce terme ait un sens).
+
+Laurent Nuñez et Sébastien Lecornu continuent pourtant de répéter ce mensonge dans les médias.</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>QlL2qG-us94</videoId>
+      <enclosure url="https://i.ytimg.com/vi/QlL2qG-us94/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>ALEKSANDAR NIKOLIC est l'invité de FRANCE INFO !</title>
       <link>https://www.youtube.com/watch?v=mRXrH67a8PU</link>
@@ -520,21 +535,6 @@ vendredi 27 novembre</description>
       <channelTitle>Manon Aubry</channelTitle>
       <videoId>RTCS9bLc4Hw</videoId>
       <enclosure url="https://i.ytimg.com/vi/RTCS9bLc4Hw/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Vyndaqel : la ministre me répond, mais elle se trompe !</title>
-      <link>https://www.youtube.com/watch?v=N3pVjztaXuw</link>
-      <guid>https://www.youtube.com/watch?v=N3pVjztaXuw</guid>
-      <pubDate>2026-11-26T18:47:39+00:00</pubDate>
-      <author>DAMIEN MAUDET</author>
-      <description>Des cardiologues reçoivent des mails de Pfizer où il est répété trois fois que jusqu’au 19 février 2030 « VYNDAQEL® 61mg capsule molle demeure le seul médicament à base de tafamidis indiqué et remboursé par l’Assurance Maladie dans le traitement de cette forme d’amylose à transthyrétine. »
-
-Ce médicament coûte, chaque année, 1 milliard d'euros à la Sécu. Ça tombe bien, une générique vient d'arriver ! Mais Pfizer, qui produit ce médicament, a tout verrouillé en gardant le monopole commercial sur 90% des cas du traitement de cette maladie. 
-
-La Ministre de la Santé va-t-elle demander à l'agence européenne du médicament de revoir sa copie et de faire sauter cette exclusivité pour faire économiser des centaines de millions d'euros à l'Assurance maladie ?</description>
-      <channelTitle>DAMIEN MAUDET</channelTitle>
-      <videoId>N3pVjztaXuw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/N3pVjztaXuw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
