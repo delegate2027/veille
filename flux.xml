@@ -4,8 +4,39 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 30 Nov 2026 10:01:07 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:15:49 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Olivier Faure dans le 8.30 de Franceinfo</title>
+      <link>https://www.youtube.com/watch?v=1zqerYYODFQ</link>
+      <guid>https://www.youtube.com/watch?v=1zqerYYODFQ</guid>
+      <pubDate>2026-11-30T10:04:09+00:00</pubDate>
+      <author>PS - Parti socialiste</author>
+      <description>Olivier Faure, Premier secrétaire du Parti socialiste, était l’invité du 8.30 de FranceInfo pour évoquer sa rencontre à Matignon avec le Premier ministre Sébastien Lecornu autour du budget, ainsi que la situation politique en France et en Europe.
+
+L'avertissement sur l'extrême droite en Europe et en France : Après la défaite de Pedro Sánchez en Espagne face à une droite prête à s'allier avec l'extrême droite, Olivier Faure alerte sur la montée de ce qu'il appelle l'« international réactionnaire » et met en garde contre le risque de voir l'extrême droite l'emporter en France. Il estime qu'une partie de la droite sert de marche-pied à l'extrême droite et risque d'y perdre son identité.
+
+Régularisation des sans-papiers : Défendant le bilan de Pedro Sánchez sur la régularisation de travailleurs sans-papiers en Espagne, Olivier Faure estime que la France devrait faire de même. Selon lui, ces travailleurs contribuent à l'économie et aux cotisations sans bénéficier de droits, et leur régularisation est nécessaire.
+
+Justice fiscale et menace de censure sur le budget : À quelques heures de sa réunion avec Sébastien Lecornu et avant le vote budgétaire, Olivier Faure réclame de la justice fiscale pour combler les déficits et financer la transition écologique et l'éducation. Il défend notamment la « taxe Zucman » (un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros) et affirme qu'en l'état, le Parti socialiste censurerait le gouvernement si un budget jugé régressif était imposé.
+
+Clarté à gauche et union face à l'extrême droite : Revenant sur la primaire socialiste remportée par Raphaël Glucksmann, Olivier Faure rappelle qu'il soutient le candidat désigné malgré leurs divergences, tout en jugeant contre-productives les hésitations ou les candidatures parallèles qui brouillent le message de la gauche. Il refuse toute assimilation entre les dérapages de la gauche radicale et le projet de l'extrême droite, et se dit prêt à participer à un front contre l'extrême droite si la situation l'exige.
+
+--
+Suivez-nous sur les réseaux sociaux :
+➡️  https://x.com/partisocialiste
+➡️  https://bsky.app/profile/partisocialiste
+➡️  https://www.instagram.com/partisocialiste 
+➡️  https://www.facebook.com/partisocialiste 
+➡️  https://www.tiktok.com/@partisocialiste
+➡️  https://t.me/partisocialiste
+➡️  https://whatsapp.com/channel/0029VaDvUzm9cDDdqPbhmj19
+
+🌹✊ Retrouvez toute notre actualité : https://www.parti-socialiste.fr</description>
+      <channelTitle>PS - Parti socialiste</channelTitle>
+      <videoId>1zqerYYODFQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/1zqerYYODFQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>On est dans la tenaille du pire avec les deux extrêmes | Philippe Vigier</title>
       <link>https://www.youtube.com/watch?v=-zmbBBaXsXI</link>
@@ -510,23 +541,6 @@ Telegram : @sophiachikirouParis</description>
       <channelTitle>SOPHIA CHIKIROU</channelTitle>
       <videoId>-2ReNndbKfM</videoId>
       <enclosure url="https://i.ytimg.com/vi/-2ReNndbKfM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Une coalition RN-macronistes pour protéger les grands héritages</title>
-      <link>https://www.youtube.com/watch?v=B9P99hnz17E</link>
-      <guid>https://www.youtube.com/watch?v=B9P99hnz17E</guid>
-      <pubDate>2026-11-26T06:30:40+00:00</pubDate>
-      <author>Eric Coquerel</author>
-      <description>Le 24 novembre 2026, en commission des finances, nous avons examiné la proposition de loi écologiste pour faire contribuer davantage les héritiers les plus fortunés.
-
-"Quelques milliers parmi les plus fortunés en France paient deux fois moins d’impôts que la moyenne des contribuables. Quant aux 0,1 % des plus gros héritiers, ils ne s’acquittent en moyenne que de 10 % de droits de succession.
-
-Ce n’est plus la réussite par le travail que l’on célèbre, mais la naissance au bon endroit d’une noblesse d’argent.
-
-Les macronistes, LR et le RN ont à nouveau formé une coalition pour supprimer les deux articles de cette proposition de loi, empêchant ainsi tout débat sur une meilleure répartition de l’effort fiscal sur les successions."</description>
-      <channelTitle>Eric Coquerel</channelTitle>
-      <videoId>B9P99hnz17E</videoId>
-      <enclosure url="https://i.ytimg.com/vi/B9P99hnz17E/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
