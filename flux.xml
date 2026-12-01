@@ -4,8 +4,33 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 01 Dec 2026 16:46:03 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:01:19 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Crypto-monnaies : combien de fraudeurs au fisc ?</title>
+      <link>https://www.youtube.com/watch?v=HV-xpiIWAcA</link>
+      <guid>https://www.youtube.com/watch?v=HV-xpiIWAcA</guid>
+      <pubDate>2026-12-01T17:00:18+00:00</pubDate>
+      <author>SOPHIA CHIKIROU</author>
+      <description>En commission des Affaires étrangères, je suis intervenu sur le projet de loi relatif à l’échange automatique de renseignements sur les cryptoactifs.
+
+Alors que 5 à 6,5 millions de Français détiennent des cryptoactifs, le contrôle fiscal ne comptait que 54 dossiers de contrôle dans ce domaine l’an dernier.
+
+Cet accord organise la circulation des données, mais ne renforce pas les moyens de contrôle. Nous défendons une autre approche : obliger les plateformes qui souhaitent accéder au marché français à s’enregistrer en France, renforcer les effectifs du contrôle fiscal et donner à l’État ses propres outils d’analyse.
+
+Pour ces raisons, notre groupe a voté contre ce texte.
+
+______
+Pour suivre mes prochaines interventions : 
+Twitter : https://x.com/chikirouparis
+Instagram :   / sophia.chikirou  
+Facebook :   / sophiachikirouparis  
+TikTok :   / sophiachikirou  
+Telegram : @sophiachikirouParis</description>
+      <channelTitle>SOPHIA CHIKIROU</channelTitle>
+      <videoId>HV-xpiIWAcA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/HV-xpiIWAcA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Après l'affaire Moutouh, encore plus de pouvoirs aux préfets ?</title>
       <link>https://www.youtube.com/watch?v=JvvgWB0JdCk</link>
@@ -528,18 +553,6 @@ Suivez-nous sur les réseaux sociaux :
       <channelTitle>PS - Parti socialiste</channelTitle>
       <videoId>Y_w7-NqhIZU</videoId>
       <enclosure url="https://i.ytimg.com/vi/Y_w7-NqhIZU/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>"Pas d'affrontement interne à la gauche, un seul adversaire : le RN" - A. Corbière sur France Info</title>
-      <link>https://www.youtube.com/watch?v=zRHc8IXZyIw</link>
-      <guid>https://www.youtube.com/watch?v=zRHc8IXZyIw</guid>
-      <pubDate>2026-11-29T11:00:13+00:00</pubDate>
-      <author>Alexis Corbière</author>
-      <description>Le député de l'Après Alexis Corbière était l'invité de la matinale France Info.
-Il a été interrogé sur l'interview du ministre Farandou dans le Parisien, dans laquelle il annonce pour le Smic, le coup de pouce sera au moins de 0,6%, voire davantage, sur les négociations entre L’Après et LFI et sur la campagne de David Lisnard.</description>
-      <channelTitle>Alexis Corbière</channelTitle>
-      <videoId>zRHc8IXZyIw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/zRHc8IXZyIw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
