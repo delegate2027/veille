@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 01 Dec 2026 14:31:17 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:45:59 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Jordan Bardella sur Martinique 1ère : « Nous souhaitons mettre en place le patriotisme économique. »</title>
@@ -239,19 +239,6 @@ Laurent Nuñez et Sébastien Lecornu continuent pourtant de répéter ce mensong
       <channelTitle>Gabrielle Cathala</channelTitle>
       <videoId>QlL2qG-us94</videoId>
       <enclosure url="https://i.ytimg.com/vi/QlL2qG-us94/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>ALEKSANDAR NIKOLIC est l'invité de FRANCE INFO !</title>
-      <link>https://www.youtube.com/watch?v=mRXrH67a8PU</link>
-      <guid>https://www.youtube.com/watch?v=mRXrH67a8PU</guid>
-      <pubDate>2026-11-30T11:30:00+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>mRXrH67a8PU</videoId>
-      <enclosure url="https://i.ytimg.com/vi/mRXrH67a8PU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>La Commission européenne a utilisé vos impôts pour financer des lobbyistes</title>
@@ -522,6 +509,29 @@ Retrouvez le livre en version allemande sur : https://brumaireverlag.de/products
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>EzPlwo39AJ8</videoId>
       <enclosure url="https://i.ytimg.com/vi/EzPlwo39AJ8/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Conférence de Jean-Luc Mélenchon à Berlin</title>
+      <link>https://www.youtube.com/watch?v=Mdgt3VEbfEY</link>
+      <guid>https://www.youtube.com/watch?v=Mdgt3VEbfEY</guid>
+      <pubDate>2026-11-27T20:30:54+00:00</pubDate>
+      <author>JEAN-LUC MÉLENCHON</author>
+      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'une conférence à Berlin pour la publication du livre « Faites mieux » en allemand, le 27 novembre 2026. 
+
+Retrouvez le livre en version allemande sur : https://brumaireverlag.de/products/die-stunde-der-vielen-1?utm_source=berlin
+
+**SUIVEZ-MOI SUR**
+- Twitch : https://www.twitch.tv/jlmelenchon 
+- Tiktok : https://www.tiktok.com/@jlmelenchon  
+- Facebook : https://www.facebook.com/JLMelenchon/ 
+- Twitter :  https://twitter.com/JLMelenchon
+- Instagram : https://www.instagram.com/jlmelenchon/
+- Threads : https://www.threads.net/@jlmelenchon 
+- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
+- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
+      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
+      <videoId>Mdgt3VEbfEY</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Mdgt3VEbfEY/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
