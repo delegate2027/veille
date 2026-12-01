@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 01 Dec 2026 09:46:28 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:01:38 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>🔴 Accord avec les écologistes, journée de grève, budget : Manuel Bompard, invité des 4 Vérités !</title>
@@ -236,19 +236,6 @@ Retrouvez l’intégralité de son entretien sur LCI.</description>
       <channelTitle>François-Xavier Bellamy</channelTitle>
       <videoId>J3txH8tGSTk</videoId>
       <enclosure url="https://i.ytimg.com/vi/J3txH8tGSTk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>JEAN-PHILIPPE TANGUY est face à THIERRY BRETON sur FRANCE 2 !</title>
-      <link>https://www.youtube.com/watch?v=8_tOpavV-4k</link>
-      <guid>https://www.youtube.com/watch?v=8_tOpavV-4k</guid>
-      <pubDate>2026-11-30T09:16:31+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>8_tOpavV-4k</videoId>
-      <enclosure url="https://i.ytimg.com/vi/8_tOpavV-4k/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Manon Aubry face à RTL : On ne transige pas face au racisme !</title>
@@ -509,6 +496,17 @@ Retrouvez le livre en version allemande sur : https://brumaireverlag.de/products
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>Mdgt3VEbfEY</videoId>
       <enclosure url="https://i.ytimg.com/vi/Mdgt3VEbfEY/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>😴 Le casting pourri de la droite : tous nuls d'Attal à Lisnard ! | Aurélien Saintoul sur @BFMTV</title>
+      <link>https://www.youtube.com/watch?v=0HbivRG51Mk</link>
+      <guid>https://www.youtube.com/watch?v=0HbivRG51Mk</guid>
+      <pubDate>2026-11-27T13:02:01+00:00</pubDate>
+      <author>Aurélien Saintoul - Député des Hauts-de-Seine</author>
+      <description>J’étais invité ce matin par BFMTV à m’exprimer sur la campagne présidentielle, le racisme et l’antisémitisme de Bardella et du RN ainsi que le rassemblement de la gauche derrière Jean-Luc #Mélenchon. Finalement, nous avons surtout assisté au grand déballage des querelles de chapelle à droite : chacun cherche désespérément le candidat pour empêcher la France insoumise d’accéder au second tour ! Dans ce conclave anti-Mélenchon (mais très clément avec Marine #LePen) j’ai tout de même pu rappeler quelques vérités aux représentants des macronistes, de David #Lisnard et de Bruno Retailleau…</description>
+      <channelTitle>Aurélien Saintoul - Député des Hauts-de-Seine</channelTitle>
+      <videoId>0HbivRG51Mk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/0HbivRG51Mk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
