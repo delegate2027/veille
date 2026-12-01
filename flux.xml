@@ -4,8 +4,36 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 01 Dec 2026 16:31:05 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:46:03 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Après l'affaire Moutouh, encore plus de pouvoirs aux préfets ?</title>
+      <link>https://www.youtube.com/watch?v=JvvgWB0JdCk</link>
+      <guid>https://www.youtube.com/watch?v=JvvgWB0JdCk</guid>
+      <pubDate>2026-12-01T16:31:20+00:00</pubDate>
+      <author>Ugo Bernalicis</author>
+      <description>Le 1er décembre 2026, en commission des Lois, j’ai dénoncé une nouvelle étape dans la préfectoralisation des pouvoirs en France.
+
+Dans une démocratie, les pouvoirs doivent être séparés et les contre-pouvoirs renforcés. Concentrer toujours davantage de compétences entre les mains des préfets, c’est prendre le risque d’affaiblir les garanties d’indépendance et de contrôle.
+
+Comment peut-on défendre le renforcement du pouvoir de dérogation des préfets, notamment aux règles qui protègent l’intérêt général, alors même que l’actualité autour du préfet Hugues Moutouh devrait nous conduire à renforcer les exigences de contrôle et de responsabilité ?
+
+Au lieu de multiplier les possibilités de dérogation et de contourner les garanties existantes, il faudrait renforcer les contrôles, le respect du principe de précaution et la protection de l’intérêt général.
+
+La simplification administrative ne peut pas devenir un prétexte à la concentration des pouvoirs et à l'affaiblissement des contre-pouvoirs.
+
+Suivez Ugo Bernalicis sur :
+👉 Facebook : https://www.facebook.com/ugobernalicis
+👉 Twitter : https://twitter.com/Ugobernalicis
+👉 Instagram : https://www.instagram.com/ugo_bernalicis/
+👉 YouTube : https://youtube.com/c/UgoBernalicisofficiel
+👉 Twitch : https://www.twitch.tv/deputwitch/
+👉 Telegram : https://t.me/ub_actu
+👉 Son blog : https://www.ugobernalicis.fr</description>
+      <channelTitle>Ugo Bernalicis</channelTitle>
+      <videoId>JvvgWB0JdCk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/JvvgWB0JdCk/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nicolas Thierry : « Un quart des laits infantiles sont contaminés par les PFAS»</title>
       <link>https://www.youtube.com/watch?v=oXNAxV_plhY</link>
@@ -512,17 +540,6 @@ Il a été interrogé sur l'interview du ministre Farandou dans le Parisien, dan
       <channelTitle>Alexis Corbière</channelTitle>
       <videoId>zRHc8IXZyIw</videoId>
       <enclosure url="https://i.ytimg.com/vi/zRHc8IXZyIw/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>"Face à l’extrême droite, il faut l'union à gauche la plus large possible." -Alexis Corbière sur BFM</title>
-      <link>https://www.youtube.com/watch?v=vCVgAg3EwjI</link>
-      <guid>https://www.youtube.com/watch?v=vCVgAg3EwjI</guid>
-      <pubDate>2026-11-29T07:33:13+00:00</pubDate>
-      <author>Alexis Corbière</author>
-      <description>Le député Alexis Corbière était l'invité de Marc Fauvel pour débattre de l'actualité. Avec ses contradicteurs, il est notamment revenu sur le banque du Canon français à Biarritz, l'organisation d'un hommage national à Trappes suite à l'attaque terroriste et xénophobe, Elon Musk et l'importance de l'union à gauche, face à l'extrême droite.</description>
-      <channelTitle>Alexis Corbière</channelTitle>
-      <videoId>vCVgAg3EwjI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/vCVgAg3EwjI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
