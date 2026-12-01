@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 01 Dec 2026 15:16:01 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:31:11 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Le droit aux vacances pour tous | Fabien Roussel face aux professionnels du tourisme</title>
+      <link>https://www.youtube.com/watch?v=OifCZ5ZDuac</link>
+      <guid>https://www.youtube.com/watch?v=OifCZ5ZDuac</guid>
+      <pubDate>2026-12-01T15:03:52+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>À quoi servent les congés payés quand le salaire ne permet pas de partir ? Face aux professionnels du tourisme, Fabien Roussel, candidat du PCF à l’élection présidentielle, défend le droit aux vacances pour toutes et tous.
+
+Des campings aux restaurants, ce sont les salariés qui font vivre le tourisme. Pour mieux les rémunérer et permettre aux petites entreprises d’investir, Fabien Roussel propose de baisser les factures d’énergie, de créer une assurance publique et de faire davantage contribuer les grands groupes qui distribuent des dividendes.
+
+Il défend aussi un ministère du Tourisme de plein exercice, des moyens pour aider les communes de montagne à préparer des séjours quand la neige se fait rare, et le maintien de la prise en charge des cures thermales par la Sécurité sociale.
+
+00:00 Quelle place pour le tourisme et quels moyens pour le ministère ?
+07:21 Congés payés et salaires : qui peut vraiment partir en vacances ?
+09:38 Campings, hôtels, restaurants : comment faire baisser les factures ?
+17:05 Climat : comment préparer les destinations touristiques au réchauffement ?
+23:21 Questions des professionnels : fiscalité des PME, apprentissage et thermalisme</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>OifCZ5ZDuac</videoId>
+      <enclosure url="https://i.ytimg.com/vi/OifCZ5ZDuac/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Jordan Bardella sur Martinique 1ère : « Nous souhaitons mettre en place le patriotisme économique. »</title>
       <link>https://www.youtube.com/watch?v=f_f-juzxNVA</link>
@@ -509,29 +530,6 @@ Retrouvez le livre en version allemande sur : https://brumaireverlag.de/products
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>EzPlwo39AJ8</videoId>
       <enclosure url="https://i.ytimg.com/vi/EzPlwo39AJ8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Conférence de Jean-Luc Mélenchon à Berlin</title>
-      <link>https://www.youtube.com/watch?v=Mdgt3VEbfEY</link>
-      <guid>https://www.youtube.com/watch?v=Mdgt3VEbfEY</guid>
-      <pubDate>2026-11-27T20:30:54+00:00</pubDate>
-      <author>JEAN-LUC MÉLENCHON</author>
-      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'une conférence à Berlin pour la publication du livre « Faites mieux » en allemand, le 27 novembre 2026. 
-
-Retrouvez le livre en version allemande sur : https://brumaireverlag.de/products/die-stunde-der-vielen-1?utm_source=berlin
-
-**SUIVEZ-MOI SUR**
-- Twitch : https://www.twitch.tv/jlmelenchon 
-- Tiktok : https://www.tiktok.com/@jlmelenchon  
-- Facebook : https://www.facebook.com/JLMelenchon/ 
-- Twitter :  https://twitter.com/JLMelenchon
-- Instagram : https://www.instagram.com/jlmelenchon/
-- Threads : https://www.threads.net/@jlmelenchon 
-- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
-- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
-      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
-      <videoId>Mdgt3VEbfEY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Mdgt3VEbfEY/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
