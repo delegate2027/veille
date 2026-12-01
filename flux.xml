@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 01 Dec 2026 13:31:01 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:45:51 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Il n'y a pas de signe égal entre le Rassemblement national et La France insoumise| Jean-Noël Barrot</title>
@@ -395,28 +395,6 @@ TikTok : https://www.tiktok.com/@zemmour_eric
       <enclosure url="https://i.ytimg.com/vi/88dXH9rZoXg/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Fabien Roussel au Grand Oral BFMTV / Le Figaro : vie chère, TotalEnergies, Ukraine et présidentielle</title>
-      <link>https://www.youtube.com/watch?v=DB1rgU1OUCI</link>
-      <guid>https://www.youtube.com/watch?v=DB1rgU1OUCI</guid>
-      <pubDate>2026-11-29T18:33:03+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Comment faire baisser la facture à la pompe et au supermarché ? Au Grand Oral BFMTV / Le Figaro, Fabien Roussel défend nos propositions pour que chacune et chacun puisse vivre de son travail ou de sa retraite. Augmenter les salaires et les pensions, encadrer les marges dans l’alimentation, bloquer les prix des carburants : il explique comment agir, jusqu’à nationaliser TotalEnergies s’il le faut.
-
-Face à la guerre en Ukraine, Fabien Roussel défend une France qui prend l’initiative pour obtenir un cessez-le-feu. Il revient aussi sur les violences à Biarritz et sur notre combat contre le racisme et l’extrême droite.
-
-À une semaine de notre meeting du 6 décembre à Avion, dans le Pas-de-Calais, notre candidat à l’élection présidentielle de 2027 explique pourquoi il ira jusqu’au bout. Avec lui, nous irons frapper aux portes, y compris de celles et ceux que la gauche a déçus, pour parler travail, industrie, services publics et paix.
-
-00:00 Biarritz : le banquet du Canon français et les violences politiques
-11:44 Guerre en Ukraine : quel rôle pour la France ?
-20:39 Vie chère : salaires, prix des carburants et nationalisation de TotalEnergies
-32:13 Présidentielle 2027 : le meeting d’Avion, la gauche et le vote utile
-42:05 Hommage aux victimes de l’attentat raciste et dialogue avec les cultes
-45:20 Le Petit Oral : Renaud, la famille et les vacances en Corse</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>DB1rgU1OUCI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/DB1rgU1OUCI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>De Mayotte au Val-de-Marne : défendre la jeunesse et nos libertés | Chloé Ridel - Libertés chéries</title>
       <link>https://www.youtube.com/watch?v=Y_w7-NqhIZU</link>
       <guid>https://www.youtube.com/watch?v=Y_w7-NqhIZU</guid>
@@ -514,6 +492,29 @@ Retrouvez tous les épisodes en version audio ici : https://marinetondelier.fr/p
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>gaHa7wB_qfs</videoId>
       <enclosure url="https://i.ytimg.com/vi/gaHa7wB_qfs/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Conférence de Jean-Luc Mélenchon à Berlin</title>
+      <link>https://www.youtube.com/watch?v=EzPlwo39AJ8</link>
+      <guid>https://www.youtube.com/watch?v=EzPlwo39AJ8</guid>
+      <pubDate>2026-11-27T21:56:41+00:00</pubDate>
+      <author>JEAN-LUC MÉLENCHON</author>
+      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'une conférence à Berlin pour la publication du livre « Faites mieux » en allemand, le 27 novembre 2026. 
+
+Retrouvez le livre en version allemande sur : https://brumaireverlag.de/products/die-stunde-der-vielen-1?utm_source=berlin
+
+**SUIVEZ-MOI SUR**
+- Twitch : https://www.twitch.tv/jlmelenchon 
+- Tiktok : https://www.tiktok.com/@jlmelenchon  
+- Facebook : https://www.facebook.com/JLMelenchon/ 
+- Twitter :  https://twitter.com/JLMelenchon
+- Instagram : https://www.instagram.com/jlmelenchon/
+- Threads : https://www.threads.net/@jlmelenchon 
+- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
+- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
+      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
+      <videoId>EzPlwo39AJ8</videoId>
+      <enclosure url="https://i.ytimg.com/vi/EzPlwo39AJ8/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
