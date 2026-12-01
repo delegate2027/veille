@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 01 Dec 2026 18:45:47 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:01:48 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>EN DIRECT | Je vous présente ma vision pour que la France prenne un temps d'avance.</title>
+      <link>https://www.youtube.com/watch?v=1keBITybQ4Y</link>
+      <guid>https://www.youtube.com/watch?v=1keBITybQ4Y</guid>
+      <pubDate>2026-12-01T18:51:23+00:00</pubDate>
+      <author>Gabriel Attal</author>
+      <description>Gabriel Attal vous présente sa vision pour que la France puisse prendre un temps d'avance.
+
+Vous aussi rejoignez la dynamique sur attalpresident.fr</description>
+      <channelTitle>Gabriel Attal</channelTitle>
+      <videoId>1keBITybQ4Y</videoId>
+      <enclosure url="https://i.ytimg.com/vi/1keBITybQ4Y/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Crypto-monnaies : combien de fraudeurs au fisc ?</title>
       <link>https://www.youtube.com/watch?v=HV-xpiIWAcA</link>
@@ -514,45 +527,6 @@ TikTok : https://www.tiktok.com/@zemmour_eric
       <channelTitle>Éric Zemmour</channelTitle>
       <videoId>88dXH9rZoXg</videoId>
       <enclosure url="https://i.ytimg.com/vi/88dXH9rZoXg/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>De Mayotte au Val-de-Marne : défendre la jeunesse et nos libertés | Chloé Ridel - Libertés chéries</title>
-      <link>https://www.youtube.com/watch?v=Y_w7-NqhIZU</link>
-      <guid>https://www.youtube.com/watch?v=Y_w7-NqhIZU</guid>
-      <pubDate>2026-11-29T16:00:03+00:00</pubDate>
-      <author>PS - Parti socialiste</author>
-      <description>Face à un mouvement lycéen pour la dignité parti de Mayotte et du Val-de-Marne avant d’embraser tout le pays, le Gouvernement a fait le choix de la répression plutôt que de l’écoute démocratique.
-
-Dans ce nouvel épisode de notre série « Libertés chéries », Chloé Ridel, députée européenne et coordinatrice du projet socialiste, revient sur les violences subies par la jeunesse lors des mobilisations et porte le projet politique des Socialistes pour garantir les libertés fondamentales.   
-
-Gaz lacrymogènes, affrontements avec des jeunes, manifestant·es gravement blessés ayant perdu des dents, un œil ou une main : la stratégie de la force n’a pourtant pas brisé la détermination du mouvement social, qui s’est poursuivi dans le calme par centaines de milliers de citoyennes et de citoyens.   
-
-Dans cet entretien, Chloé Ridel défend une conception globale et exigeante de la liberté, au cœur du projet socialiste pour le 21e siècle :
-- Protéger le droit de manifester et la liberté d’aller et venir face aux dérives du maintien de l’ordre.
-- Garantir à chaque jeune la liberté d’étudier dans de bonnes conditions, partout en France.
-- Assurer les libertés sociales indispensables à la dignité : vivre dignement de son travail et avoir accès à un logement.
-- Apporter une réponse politique concrète aux revendications de la jeunesse dans le cadre de l’élection présidentielle à venir.   
-
-📌 Chapitres de la vidéo :
-0:00 : ACTE I : L'embrasement d'une génération et du peuple français
-2:13 : ACTE II : La liberté à l'épreuve d'une dérive autoritaire
-4:16 : ACTE III : Vivre libres, le projet socialiste
-7:09 : ACTE IV : Une liberté réelle, indissociable de l'égalité et de la fraternité
-
---
-Suivez-nous sur les réseaux sociaux :
-➡️  https://x.com/partisocialiste
-➡️  https://bsky.app/profile/partisocialiste
-➡️  https://www.instagram.com/partisocialiste 
-➡️  https://www.facebook.com/partisocialiste 
-➡️  https://www.tiktok.com/@partisocialiste
-➡️  https://t.me/partisocialiste
-➡️  https://whatsapp.com/channel/0029VaDvUzm9cDDdqPbhmj19
-
-🌹✊ Retrouvez toute notre actualité : https://www.parti-socialiste.fr</description>
-      <channelTitle>PS - Parti socialiste</channelTitle>
-      <videoId>Y_w7-NqhIZU</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Y_w7-NqhIZU/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
