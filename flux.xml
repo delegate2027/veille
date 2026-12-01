@@ -4,19 +4,39 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 01 Dec 2026 14:01:15 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:15:55 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
-      <title>Il n'y a pas de signe égal entre le Rassemblement national et La France insoumise| Jean-Noël Barrot</title>
+      <title>Jordan Bardella sur Martinique 1ère : « Nous souhaitons mettre en place du patriotisme économique. »</title>
+      <link>https://www.youtube.com/watch?v=f_f-juzxNVA</link>
+      <guid>https://www.youtube.com/watch?v=f_f-juzxNVA</guid>
+      <pubDate>2026-12-01T14:02:01+00:00</pubDate>
+      <author>Jordan Bardella</author>
+      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
+
+Suivez-moi sur mes réseaux sociaux ! ⤵️
+🔵 Facebook : https://www.facebook.com/JordanBardella
+📸 Instagram : https://www.instagram.com/jordanbardella/
+🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
+⚫️ X : https://x.com/J_Bardella
+📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
+
+🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
+      <channelTitle>Jordan Bardella</channelTitle>
+      <videoId>f_f-juzxNVA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/f_f-juzxNVA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Il n'y a pas de signe égal entre le Rassemblement national et La France Insoumise | Jean-Noël Barrot</title>
       <link>https://www.youtube.com/watch?v=fxPA-8SyJc8</link>
       <guid>https://www.youtube.com/watch?v=fxPA-8SyJc8</guid>
       <pubDate>2026-12-01T13:27:11+00:00</pubDate>
       <author>MoDem</author>
-      <description>Il n'y a pas de signe égal entre le Rassemblement national et La France insoumise| Jean-Noël Barrot
+      <description>Il n'y a pas de signe égal entre le Rassemblement national et La France Insoumise | Jean-Noël Barrot
 
 Notre ministre de l'Europe et des Affaires étrangères et vice-président, Jean-Noël Barrot, était l'invité du 8h30 de franceinfo ce mardi 1er décembre.
 
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 [Lien vers l'article]
+🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/dans-les-medias/jean-noel-barrot-il-ny-pas-de-signe-egal-entre-le-rassemblement-national-et-la
 
 🔴 S'ABONNER
 N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
@@ -502,29 +522,6 @@ Retrouvez le livre en version allemande sur : https://brumaireverlag.de/products
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>EzPlwo39AJ8</videoId>
       <enclosure url="https://i.ytimg.com/vi/EzPlwo39AJ8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Conférence de Jean-Luc Mélenchon à Berlin</title>
-      <link>https://www.youtube.com/watch?v=Mdgt3VEbfEY</link>
-      <guid>https://www.youtube.com/watch?v=Mdgt3VEbfEY</guid>
-      <pubDate>2026-11-27T20:30:54+00:00</pubDate>
-      <author>JEAN-LUC MÉLENCHON</author>
-      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'une conférence à Berlin pour la publication du livre « Faites mieux » en allemand, le 27 novembre 2026. 
-
-Retrouvez le livre en version allemande sur : https://brumaireverlag.de/products/die-stunde-der-vielen-1?utm_source=berlin
-
-**SUIVEZ-MOI SUR**
-- Twitch : https://www.twitch.tv/jlmelenchon 
-- Tiktok : https://www.tiktok.com/@jlmelenchon  
-- Facebook : https://www.facebook.com/JLMelenchon/ 
-- Twitter :  https://twitter.com/JLMelenchon
-- Instagram : https://www.instagram.com/jlmelenchon/
-- Threads : https://www.threads.net/@jlmelenchon 
-- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
-- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
-      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
-      <videoId>Mdgt3VEbfEY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Mdgt3VEbfEY/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
