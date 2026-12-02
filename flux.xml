@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 14:15:54 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:31:18 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Outre-mer : Le prix du mépris – En Campagne EP7</title>
+      <link>https://www.youtube.com/watch?v=EsSV4DNVx9w</link>
+      <guid>https://www.youtube.com/watch?v=EsSV4DNVx9w</guid>
+      <pubDate>2026-12-02T14:25:56+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>À suivre en direct et en public à 19H avec Mathilde Panot, Perceval Gaillard, Jean-Hugues Ratenon, Lilith, Keziah Nuissier, Yvanna Akétas et Dafné Kritharas !
+
+#EnCampagne</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>EsSV4DNVx9w</videoId>
+      <enclosure url="https://i.ytimg.com/vi/EsSV4DNVx9w/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>David Lisnard invité de L'Heure des Pros face à Pascal Praud sur Cnews</title>
       <link>https://www.youtube.com/watch?v=vxwSVhSSjPQ</link>
@@ -491,27 +504,6 @@ Suivez-nous sur les réseaux sociaux :
       <channelTitle>Manuel Bompard</channelTitle>
       <videoId>UbCq0qdBXOg</videoId>
       <enclosure url="https://i.ytimg.com/vi/UbCq0qdBXOg/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Fabien Roussel face à Laurence Ferrari sur CNEWS | L’entretien intégral</title>
-      <link>https://www.youtube.com/watch?v=_j7x5Or_B9E</link>
-      <guid>https://www.youtube.com/watch?v=_j7x5Or_B9E</guid>
-      <pubDate>2026-12-01T07:51:25+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Qu’est-ce qui a fermé les usines dans le bassin minier ? Qui a laissé reculer les services publics ? Sur CNEWS et Europe 1, Fabien Roussel s’adresse à celles et ceux qui ne votent plus ou qui envisagent de voter RN. Face à Laurence Ferrari, le candidat communiste à la présidentielle défend la hausse des salaires, le retour de l’industrie et une électricité moins chère pour produire en France.
-
-L’échange se poursuit sur la responsabilité de CNEWS dans le débat public. Fabien Roussel dénonce les propos qui assimilent immigration, criminalité et terrorisme. Des mineurs marocains qui ont travaillé dans les mines du Nord aux livreurs à vélo d’aujourd’hui, il défend une même exigence : à travail égal, même salaire et mêmes droits. Il demande la régularisation des travailleurs sans papiers.
-
-📍 Premier meeting de campagne le dimanche 6 décembre à Avion, dans le Pas-de-Calais.
-
-00:00 Fabien Roussel s’adresse aux abstentionnistes et aux électeurs tentés par le RN
-03:27 Présidentielle : pourquoi porter une candidature communiste jusqu’au bout ?
-08:09 Violences politiques et responsabilité de CNEWS dans le débat public
-12:40 Immigration et travail : les mêmes droits pour tous les salariés
-16:20 Liberté de la presse, fréquences TNT et rôle de l’Arcom</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>_j7x5Or_B9E</videoId>
-      <enclosure url="https://i.ytimg.com/vi/_j7x5Or_B9E/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
