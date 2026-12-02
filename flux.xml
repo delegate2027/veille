@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 09:15:45 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:30:57 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>SÉBASTIEN CHENU est l'invité de FRANCE 2 !</title>
+      <link>https://www.youtube.com/watch?v=diC0jue5r8w</link>
+      <guid>https://www.youtube.com/watch?v=diC0jue5r8w</guid>
+      <pubDate>2026-12-02T09:11:56+00:00</pubDate>
+      <author>Rassemblement National</author>
+      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
+
+💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Rassemblement National</channelTitle>
+      <videoId>diC0jue5r8w</videoId>
+      <enclosure url="https://i.ytimg.com/vi/diC0jue5r8w/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Marine Tondelier défend l'accord avec La France insoumise et Jean-Luc Mélenchon (France Info)</title>
       <link>https://www.youtube.com/watch?v=ZCi7COuHjKU</link>
@@ -518,23 +531,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>MoDem</channelTitle>
       <videoId>-zmbBBaXsXI</videoId>
       <enclosure url="https://i.ytimg.com/vi/-zmbBBaXsXI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Quand l’extrême gauche veut s’imposer par la violence - François-Xavier Bellamy sur LCI</title>
-      <link>https://www.youtube.com/watch?v=J3txH8tGSTk</link>
-      <guid>https://www.youtube.com/watch?v=J3txH8tGSTk</guid>
-      <pubDate>2026-11-30T09:29:01+00:00</pubDate>
-      <author>François-Xavier Bellamy</author>
-      <description>Invité de la matinale de LCI ce lundi 30 novembre, François-Xavier Bellamy revient sur les violences qui ont marqué le banquet du Canon français à Biarritz et dénonce la stratégie d’une extrême gauche qui, selon lui, cherche à s’imposer par la violence plutôt que par le débat démocratique.
-
-Il analyse également la victoire de la droite en Espagne, les enseignements que la droite française peut en tirer et la nécessité d’organiser une primaire ouverte pour rassembler ses différentes sensibilités à l’approche de l’élection présidentielle de 2027.
-
-Comment mettre fin aux violences politiques ? Comment reconstruire une droite capable de rassembler largement les Français ? Comment éviter une qualification de Jean-Luc Mélenchon au second tour de l’élection présidentielle ?
-
-Retrouvez l’intégralité de son entretien sur LCI.</description>
-      <channelTitle>François-Xavier Bellamy</channelTitle>
-      <videoId>J3txH8tGSTk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/J3txH8tGSTk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
