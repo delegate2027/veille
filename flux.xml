@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 20:46:02 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:01:14 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Échange avec un gardien de la prison Ducos. Nous rétablirons l'ordre et la sécurité en Martinique.</title>
+      <link>https://www.youtube.com/watch?v=h76IW7iMGzE</link>
+      <guid>https://www.youtube.com/watch?v=h76IW7iMGzE</guid>
+      <pubDate>2026-12-02T20:49:44+00:00</pubDate>
+      <author>Jordan Bardella</author>
+      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
+
+Suivez-moi sur mes réseaux sociaux ! ⤵️
+🔵 Facebook : https://www.facebook.com/JordanBardella
+📸 Instagram : https://www.instagram.com/jordanbardella/
+🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
+⚫️ X : https://x.com/J_Bardella
+📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
+
+🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
+      <channelTitle>Jordan Bardella</channelTitle>
+      <videoId>h76IW7iMGzE</videoId>
+      <enclosure url="https://i.ytimg.com/vi/h76IW7iMGzE/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Fierté de voir enfin entrer à l'Assemblée nationale le portrait du grand Jean-Baptiste Belley !</title>
       <link>https://www.youtube.com/watch?v=5aRVJr9YsGs</link>
@@ -533,20 +553,6 @@ Notre député NicolasThierry interpelle le gouvernement sur la contamination de
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>oXNAxV_plhY</videoId>
       <enclosure url="https://i.ytimg.com/vi/oXNAxV_plhY/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Vie chère, monopoles, héritage colonial : qui profite de la crise à La Réunion ?</title>
-      <link>https://www.youtube.com/watch?v=8qHRhTjArEk</link>
-      <guid>https://www.youtube.com/watch?v=8qHRhTjArEk</guid>
-      <pubDate>2026-12-01T16:18:37+00:00</pubDate>
-      <author>Clémence Guetté</author>
-      <description>À La Réunion, la vie chère n’est pas une fatalité. 
-Héritage colonial, dépendance aux importations, monopoles économiques : comment expliquer les inégalités qui persistent et, surtout, comment reprendre le contrôle de notre économie ? 
-
-Dans ce colloque, je reviens sur les mécanismes qui entretiennent cette dépendance et sur les solutions pour sortir de l'impasse.</description>
-      <channelTitle>Clémence Guetté</channelTitle>
-      <videoId>8qHRhTjArEk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/8qHRhTjArEk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
