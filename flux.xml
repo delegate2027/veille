@@ -4,8 +4,20 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 10:45:50 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:01:35 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Ensemble, prenons un temps d'avance. 🇫🇷</title>
+      <link>https://www.youtube.com/watch?v=LDaARPG9CWY</link>
+      <guid>https://www.youtube.com/watch?v=LDaARPG9CWY</guid>
+      <pubDate>2026-12-02T10:36:20+00:00</pubDate>
+      <author>Gabriel Attal</author>
+      <description>Ensemble, prenons un temps d'avance. 🇫🇷
+Rendez-vous sur https://attalpresident.fr/</description>
+      <channelTitle>Gabriel Attal</channelTitle>
+      <videoId>LDaARPG9CWY</videoId>
+      <enclosure url="https://i.ytimg.com/vi/LDaARPG9CWY/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Amine Kessaci : "La narcocratie est en guerre contre la liberté, contre la liberté d'expression"</title>
       <link>https://www.youtube.com/watch?v=cwMWS7FMcaI</link>
@@ -481,37 +493,6 @@ Nous nous battons désormais pour imposer une règle simple : jamais l’argent 
       <channelTitle>François-Xavier Bellamy</channelTitle>
       <videoId>akc0HRJ3dms</videoId>
       <enclosure url="https://i.ytimg.com/vi/akc0HRJ3dms/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Olivier Faure dans le 8.30 de Franceinfo</title>
-      <link>https://www.youtube.com/watch?v=1zqerYYODFQ</link>
-      <guid>https://www.youtube.com/watch?v=1zqerYYODFQ</guid>
-      <pubDate>2026-11-30T10:04:09+00:00</pubDate>
-      <author>PS - Parti socialiste</author>
-      <description>Olivier Faure, Premier secrétaire du Parti socialiste, était l’invité du 8.30 de FranceInfo pour évoquer sa rencontre à Matignon avec le Premier ministre Sébastien Lecornu autour du budget, ainsi que la situation politique en France et en Europe.
-
-L'avertissement sur l'extrême droite en Europe et en France : Après la défaite de Pedro Sánchez en Espagne face à une droite prête à s'allier avec l'extrême droite, Olivier Faure alerte sur la montée de ce qu'il appelle l'« international réactionnaire » et met en garde contre le risque de voir l'extrême droite l'emporter en France. Il estime qu'une partie de la droite sert de marche-pied à l'extrême droite et risque d'y perdre son identité.
-
-Régularisation des sans-papiers : Défendant le bilan de Pedro Sánchez sur la régularisation de travailleurs sans-papiers en Espagne, Olivier Faure estime que la France devrait faire de même. Selon lui, ces travailleurs contribuent à l'économie et aux cotisations sans bénéficier de droits, et leur régularisation est nécessaire.
-
-Justice fiscale et menace de censure sur le budget : À quelques heures de sa réunion avec Sébastien Lecornu et avant le vote budgétaire, Olivier Faure réclame de la justice fiscale pour combler les déficits et financer la transition écologique et l'éducation. Il défend notamment la « taxe Zucman » (un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros) et affirme qu'en l'état, le Parti socialiste censurerait le gouvernement si un budget jugé régressif était imposé.
-
-Clarté à gauche et union face à l'extrême droite : Revenant sur la primaire socialiste remportée par Raphaël Glucksmann, Olivier Faure rappelle qu'il soutient le candidat désigné malgré leurs divergences, tout en jugeant contre-productives les hésitations ou les candidatures parallèles qui brouillent le message de la gauche. Il refuse toute assimilation entre les dérapages de la gauche radicale et le projet de l'extrême droite, et se dit prêt à participer à un front contre l'extrême droite si la situation l'exige.
-
---
-Suivez-nous sur les réseaux sociaux :
-➡️  https://x.com/partisocialiste
-➡️  https://bsky.app/profile/partisocialiste
-➡️  https://www.instagram.com/partisocialiste 
-➡️  https://www.facebook.com/partisocialiste 
-➡️  https://www.tiktok.com/@partisocialiste
-➡️  https://t.me/partisocialiste
-➡️  https://whatsapp.com/channel/0029VaDvUzm9cDDdqPbhmj19
-
-🌹✊ Retrouvez toute notre actualité : https://www.parti-socialiste.fr</description>
-      <channelTitle>PS - Parti socialiste</channelTitle>
-      <videoId>1zqerYYODFQ</videoId>
-      <enclosure url="https://i.ytimg.com/vi/1zqerYYODFQ/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
