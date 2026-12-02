@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 08:30:57 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:45:51 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Marine Tondelier défend l'accord avec La France insoumise et Jean-Luc Mélenchon (France Info)</title>
+      <link>https://www.youtube.com/watch?v=ZCi7COuHjKU</link>
+      <guid>https://www.youtube.com/watch?v=ZCi7COuHjKU</guid>
+      <pubDate>2026-12-02T08:31:35+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Interview dans le 8h30 franceinfo le 2 décembre 2026 pour parler de l'accord de coalition proposé par les Écologistes au vote des adhérent·es.</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>ZCi7COuHjKU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/ZCi7COuHjKU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Réunion publique à Besançon - Sophia Chikirou | Présidentielle 2027</title>
       <link>https://www.youtube.com/watch?v=rOnZ8IZcArc</link>
@@ -524,17 +535,6 @@ Retrouvez l’intégralité de son entretien sur LCI.</description>
       <channelTitle>François-Xavier Bellamy</channelTitle>
       <videoId>J3txH8tGSTk</videoId>
       <enclosure url="https://i.ytimg.com/vi/J3txH8tGSTk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Manon Aubry face à RTL : On ne transige pas face au racisme !</title>
-      <link>https://www.youtube.com/watch?v=MVFO5ag6skw</link>
-      <guid>https://www.youtube.com/watch?v=MVFO5ag6skw</guid>
-      <pubDate>2026-11-30T08:43:25+00:00</pubDate>
-      <author>Manon Aubry</author>
-      <description>RTL le 30 novembre 2026</description>
-      <channelTitle>Manon Aubry</channelTitle>
-      <videoId>MVFO5ag6skw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/MVFO5ag6skw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
