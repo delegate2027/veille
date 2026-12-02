@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 11:45:50 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:01:19 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🏛️ Quel avenir pour nos SERVICES PUBLICS ?</title>
+      <link>https://www.youtube.com/watch?v=3KqM8j_5bNc</link>
+      <guid>https://www.youtube.com/watch?v=3KqM8j_5bNc</guid>
+      <pubDate>2026-12-02T12:00:29+00:00</pubDate>
+      <author>Danièle Obono</author>
+      <description>Table ronde organisée par Danièle Obono, vendredi 27 novembre 2026 à l'Assemblée nationale, à l'occasion du Festival « Vive les services publics ! », avec Ugo Bernalicis et Sandrine Nosbé, député·es LFI, Christophe Delecourt, coordinateur Fonction Publique et membre de la direction de la CGT, Nora Nidam, de la Fédération des employés et cadres FO, et Antonin Lezat du collectif « Nos services publics »
+
+---
+Mes réseaux sociaux
+➡️ X : https://x.com/DanieleObono
+➡️ Instagram : https://www.instagram.com/deputee_obono
+➡️ Facebook : https://www.facebook.com/DanieleObono
+➡️ Bluesky : https://bsky.app/profile/danieleobono.bsky.social
+➡️ Threads : https://www.threads.com/@deputee_obono
+➡️ TikTok : https://www.tiktok.com/@danieleobono
+➡️ Telegram : https://t.me/DeputeeObono</description>
+      <channelTitle>Danièle Obono</channelTitle>
+      <videoId>3KqM8j_5bNc</videoId>
+      <enclosure url="https://i.ytimg.com/vi/3KqM8j_5bNc/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Ensemble, prenons un temps d'avance. 🇫🇷</title>
       <link>https://www.youtube.com/watch?v=LDaARPG9CWY</link>
@@ -476,23 +497,6 @@ Laurent Nuñez et Sébastien Lecornu continuent pourtant de répéter ce mensong
       <channelTitle>Gabrielle Cathala</channelTitle>
       <videoId>QlL2qG-us94</videoId>
       <enclosure url="https://i.ytimg.com/vi/QlL2qG-us94/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La Commission européenne a utilisé vos impôts pour financer des lobbyistes</title>
-      <link>https://www.youtube.com/watch?v=akc0HRJ3dms</link>
-      <guid>https://www.youtube.com/watch?v=akc0HRJ3dms</guid>
-      <pubDate>2026-11-30T10:52:00+00:00</pubDate>
-      <author>François-Xavier Bellamy</author>
-      <description>La Commission européenne a utilisé des centaines de millions d’euros de vos impôts pour imposer son agenda politique.
-
-Financer des ONG pour orienter le débat public, faire pression sur les parlementaires, écrire des amendements, puis attaquer en justice les États membres : c’est tout un système que deux ans d’enquête nous ont permis de mettre au jour.
-
-Comment s’étonner, dans ces conditions, que nos agriculteurs, nos entrepreneurs, nos scientifiques aient eu tant de mal à faire entendre leur voix ?
-
-Nous nous battons désormais pour imposer une règle simple : jamais l’argent public ne doit servir à financer des activités de lobbying. Vos impôts n’ont pas à être utilisés contre vous. C’est une exigence élémentaire de la démocratie.</description>
-      <channelTitle>François-Xavier Bellamy</channelTitle>
-      <videoId>akc0HRJ3dms</videoId>
-      <enclosure url="https://i.ytimg.com/vi/akc0HRJ3dms/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
