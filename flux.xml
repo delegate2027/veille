@@ -4,8 +4,20 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 20:15:49 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:31:01 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Fierté de voir enfin entrer à l'Assemblée nationale le portrait du grand Jean-Baptiste Belley !</title>
+      <link>https://www.youtube.com/watch?v=5aRVJr9YsGs</link>
+      <guid>https://www.youtube.com/watch?v=5aRVJr9YsGs</guid>
+      <pubDate>2026-12-02T20:23:28+00:00</pubDate>
+      <author>Alexis Corbière</author>
+      <description>Le député Alexis Corbière a prononcé un discours pour accueillir le portrait de Jean-Baptiste Belley, ex esclave, premier député noir Français, qui eut un rôle actif dans l’abolition de l'esclavage du 4 février 1794. 
+Il le réclamait, avec d’autres députés, depuis 7 ans, par de nombreux courriers, ouvrage et tribunes !</description>
+      <channelTitle>Alexis Corbière</channelTitle>
+      <videoId>5aRVJr9YsGs</videoId>
+      <enclosure url="https://i.ytimg.com/vi/5aRVJr9YsGs/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Outre-mer : Le prix du mépris – En Campagne EP7</title>
       <link>https://www.youtube.com/watch?v=EsSV4DNVx9w</link>
@@ -535,32 +547,6 @@ Dans ce colloque, je reviens sur les mécanismes qui entretiennent cette dépend
       <channelTitle>Clémence Guetté</channelTitle>
       <videoId>8qHRhTjArEk</videoId>
       <enclosure url="https://i.ytimg.com/vi/8qHRhTjArEk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>On ne bâtit pas une filière d'avenir sans donner de visibilité | Pascal Lecamp</title>
-      <link>https://www.youtube.com/watch?v=-haoSUTRVII</link>
-      <guid>https://www.youtube.com/watch?v=-haoSUTRVII</guid>
-      <pubDate>2026-12-01T15:46:45+00:00</pubDate>
-      <author>MoDem</author>
-      <description>On ne bâtit pas une filière d'avenir sans donner de visibilité à ceux qui y investissent | Pascal Lecamp
-
-Lors des questions au gouvernement de ce mardi 1er décembre, notre député de la Vienne, Pascal Lecamp, a interrogé le ministre de l'Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique sur la question de la résiliation anticipée des contrats d’achat d’électricité photovoltaïque S06-S10.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/nos-parlementaires/pascal-lecamp-ne-batit-pas-une-filiere-davenir-sans-donner-de-visibilite-ceux
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>-haoSUTRVII</videoId>
-      <enclosure url="https://i.ytimg.com/vi/-haoSUTRVII/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
