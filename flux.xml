@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 20:01:21 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:15:49 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Outre-mer : Le prix du mépris – En Campagne EP7</title>
+      <link>https://www.youtube.com/watch?v=EsSV4DNVx9w</link>
+      <guid>https://www.youtube.com/watch?v=EsSV4DNVx9w</guid>
+      <pubDate>2026-12-02T20:01:59+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>À suivre en direct et en public à 19H avec Mathilde Panot, Perceval Gaillard, Jean-Hugues Ratenon, Lilith, Keziah Nuissier, Yvanna Akétas et Dafné Kritharas !
+
+#EnCampagne</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>EsSV4DNVx9w</videoId>
+      <enclosure url="https://i.ytimg.com/vi/EsSV4DNVx9w/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Que s’est-il passé lors des manifestations contre la vie chère du 17 octobre ?</title>
       <link>https://www.youtube.com/watch?v=VV94E6B814U</link>
@@ -230,19 +243,6 @@ Participez à la campagne de Marine Le Pen : https://marinelepen.com/</descripti
       <channelTitle>Marine Le Pen</channelTitle>
       <videoId>QaVGnywbPBM</videoId>
       <enclosure url="https://i.ytimg.com/vi/QaVGnywbPBM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Outre-mer : Le prix du mépris – En Campagne EP7</title>
-      <link>https://www.youtube.com/watch?v=EsSV4DNVx9w</link>
-      <guid>https://www.youtube.com/watch?v=EsSV4DNVx9w</guid>
-      <pubDate>2026-12-02T14:25:56+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>À suivre en direct et en public à 19H avec Mathilde Panot, Perceval Gaillard, Jean-Hugues Ratenon, Lilith, Keziah Nuissier, Yvanna Akétas et Dafné Kritharas !
-
-#EnCampagne</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>EsSV4DNVx9w</videoId>
-      <enclosure url="https://i.ytimg.com/vi/EsSV4DNVx9w/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>David Lisnard invité de L'Heure des Pros face à Pascal Praud sur Cnews</title>
