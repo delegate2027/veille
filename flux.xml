@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 18:15:56 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:31:06 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Que s’est-il passé lors des manifestations contre la vie chère du 17 octobre ?</title>
+      <link>https://www.youtube.com/watch?v=VV94E6B814U</link>
+      <guid>https://www.youtube.com/watch?v=VV94E6B814U</guid>
+      <pubDate>2026-12-02T18:25:47+00:00</pubDate>
+      <author>Ugo Bernalicis</author>
+      <description>Merci à ces jeunes d’avoir témoigné devant la représentation nationale des violences qu’ils ont subies.
+
+Avec mes collègues Thomas Portes et Elisa Martin, nous leur apportons toute notre solidarité et leur assurons notre soutien dans leur reconstruction et leur parcours judiciaire.
+
+Que s’est-il passé lors des manifestations contre la vie chère du 17 octobre ?
+
+Avec la contre-commission, nous avons recueilli à l’Assemblée nationale des témoignages concordants sur les tirs de LBD et l’usage de grenades. Nous exigeons des réponses.
+
+Retrouvez l’intégralité de l’audition ici 👇
+https://www.youtube.com/live/9YBEx3cB37g?is=eVysULOH2FNAbpkR</description>
+      <channelTitle>Ugo Bernalicis</channelTitle>
+      <videoId>VV94E6B814U</videoId>
+      <enclosure url="https://i.ytimg.com/vi/VV94E6B814U/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Je ne sais faire campagne qu'en allant voir les Français ! | Marine Le Pen à la foire des Hérolles</title>
       <link>https://www.youtube.com/watch?v=FjwK2xkJU2s</link>
@@ -541,27 +561,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>MoDem</channelTitle>
       <videoId>-haoSUTRVII</videoId>
       <enclosure url="https://i.ytimg.com/vi/-haoSUTRVII/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Le droit aux vacances pour tous | Fabien Roussel face aux professionnels du tourisme</title>
-      <link>https://www.youtube.com/watch?v=OifCZ5ZDuac</link>
-      <guid>https://www.youtube.com/watch?v=OifCZ5ZDuac</guid>
-      <pubDate>2026-12-01T15:03:52+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>À quoi servent les congés payés quand le salaire ne permet pas de partir ? Face aux professionnels du tourisme, Fabien Roussel, candidat du PCF à l’élection présidentielle, défend le droit aux vacances pour toutes et tous.
-
-Des campings aux restaurants, ce sont les salariés qui font vivre le tourisme. Pour mieux les rémunérer et permettre aux petites entreprises d’investir, Fabien Roussel propose de baisser les factures d’énergie, de créer une assurance publique et de faire davantage contribuer les grands groupes qui distribuent des dividendes.
-
-Il défend aussi un ministère du Tourisme de plein exercice, des moyens pour aider les communes de montagne à préparer des séjours quand la neige se fait rare, et le maintien de la prise en charge des cures thermales par la Sécurité sociale.
-
-00:00 Quelle place pour le tourisme et quels moyens pour le ministère ?
-07:21 Congés payés et salaires : qui peut vraiment partir en vacances ?
-09:38 Campings, hôtels, restaurants : comment faire baisser les factures ?
-17:05 Climat : comment préparer les destinations touristiques au réchauffement ?
-23:21 Questions des professionnels : fiscalité des PME, apprentissage et thermalisme</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>OifCZ5ZDuac</videoId>
-      <enclosure url="https://i.ytimg.com/vi/OifCZ5ZDuac/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
