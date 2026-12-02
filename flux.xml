@@ -4,8 +4,34 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 09:45:49 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:01:11 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>EN DIRECT | Je vous présente ma vision pour que la France prenne un temps d'avance.</title>
+      <link>https://www.youtube.com/watch?v=1keBITybQ4Y</link>
+      <guid>https://www.youtube.com/watch?v=1keBITybQ4Y</guid>
+      <pubDate>2026-12-02T09:58:12+00:00</pubDate>
+      <author>Gabriel Attal</author>
+      <description>Gabriel Attal vous présente sa vision pour que la France puisse prendre un temps d'avance.
+
+Vous aussi rejoignez la dynamique sur attalpresident.fr</description>
+      <channelTitle>Gabriel Attal</channelTitle>
+      <videoId>1keBITybQ4Y</videoId>
+      <enclosure url="https://i.ytimg.com/vi/1keBITybQ4Y/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>JEAN-PHILIPPE TANGUY est l'invité de SONIA MABROUK !</title>
+      <link>https://www.youtube.com/watch?v=qpaCjtoag0w</link>
+      <guid>https://www.youtube.com/watch?v=qpaCjtoag0w</guid>
+      <pubDate>2026-12-02T09:45:02+00:00</pubDate>
+      <author>Rassemblement National</author>
+      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
+
+💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Rassemblement National</channelTitle>
+      <videoId>qpaCjtoag0w</videoId>
+      <enclosure url="https://i.ytimg.com/vi/qpaCjtoag0w/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>SÉBASTIEN CHENU est l'invité de FRANCE 2 !</title>
       <link>https://www.youtube.com/watch?v=diC0jue5r8w</link>
@@ -103,19 +129,6 @@ Suivez-moi sur mes réseaux sociaux ! ⤵️
       <channelTitle>Jordan Bardella</channelTitle>
       <videoId>tPYm47_Ows8</videoId>
       <enclosure url="https://i.ytimg.com/vi/tPYm47_Ows8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>EN DIRECT | Je vous présente ma vision pour que la France prenne un temps d'avance.</title>
-      <link>https://www.youtube.com/watch?v=1keBITybQ4Y</link>
-      <guid>https://www.youtube.com/watch?v=1keBITybQ4Y</guid>
-      <pubDate>2026-12-01T18:51:23+00:00</pubDate>
-      <author>Gabriel Attal</author>
-      <description>Gabriel Attal vous présente sa vision pour que la France puisse prendre un temps d'avance.
-
-Vous aussi rejoignez la dynamique sur attalpresident.fr</description>
-      <channelTitle>Gabriel Attal</channelTitle>
-      <videoId>1keBITybQ4Y</videoId>
-      <enclosure url="https://i.ytimg.com/vi/1keBITybQ4Y/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Crypto-monnaies : combien de fraudeurs au fisc ?</title>
@@ -505,32 +518,6 @@ Suivez-nous sur les réseaux sociaux :
       <channelTitle>PS - Parti socialiste</channelTitle>
       <videoId>1zqerYYODFQ</videoId>
       <enclosure url="https://i.ytimg.com/vi/1zqerYYODFQ/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>On est dans la tenaille du pire avec les deux extrêmes | Philippe Vigier</title>
-      <link>https://www.youtube.com/watch?v=-zmbBBaXsXI</link>
-      <guid>https://www.youtube.com/watch?v=-zmbBBaXsXI</guid>
-      <pubDate>2026-11-30T09:48:01+00:00</pubDate>
-      <author>MoDem</author>
-      <description>On est dans la tenaille du pire avec les deux extrêmes | Philippe Vigier
-
-Invité d’Europe 1 ce jeudi 26 novembre, notre député d’Eure-et-Loir Philippe Vigier a analysé les premiers rapports de force de la présidentielle de 2027. Face à une offre politique fragmentée et à la progression des extrêmes, il plaide pour une confrontation des projets et rappelle les propositions démocrates.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/dans-les-medias/philippe-vigier-est-dans-la-tenaille-du-pire-avec-les-deux-extremes-video-8601
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>-zmbBBaXsXI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/-zmbBBaXsXI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
