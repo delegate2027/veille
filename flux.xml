@@ -4,8 +4,30 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 17:01:11 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:15:44 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Je ne sais faire campagne qu'en allant voir les Français ! | Marine Le Pen à la foire des Hérolles</title>
+      <link>https://www.youtube.com/watch?v=FjwK2xkJU2s</link>
+      <guid>https://www.youtube.com/watch?v=FjwK2xkJU2s</guid>
+      <pubDate>2026-12-02T17:03:52+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
+
+Dimanche 29 novembre 2026, Marine Le Pen est allée à la rencontre des Français à la foire des Hérolles, au cœur de la ruralité.
+
+Au programme :
+- Les échanges avec les exposants, les agriculteurs et les visiteurs
+- Sauver la PAC, ramener les normes au minimum européen et supprimer les surnormes par ordonnance
+- La responsabilité du dernier vendeur contre les importations frauduleuses
+- Le coût de l'énergie, la bureaucratie et la défense de la souveraineté alimentaire
+- « Faire campagne comme si on était à 15 % » pour gagner au second tour
+
+Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>FjwK2xkJU2s</videoId>
+      <enclosure url="https://i.ytimg.com/vi/FjwK2xkJU2s/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>David Lisnard invité du Grand Oral du Tourisme</title>
       <link>https://www.youtube.com/watch?v=PCrvEKNTAno</link>
@@ -232,28 +254,6 @@ Participez à ma campagne : https://marinelepen.com/</description>
       <channelTitle>Marine Le Pen</channelTitle>
       <videoId>fR3PVXB6m94</videoId>
       <enclosure url="https://i.ytimg.com/vi/fR3PVXB6m94/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Un ministère de plein exercice pour le tourisme | Marine Le Pen au Grand Oral du Tourisme</title>
-      <link>https://www.youtube.com/watch?v=Aubjt4COGNI</link>
-      <guid>https://www.youtube.com/watch?v=Aubjt4COGNI</guid>
-      <pubDate>2026-12-02T12:51:58+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-Mardi 1er décembre 2026, à Paris, Marine Le Pen est l'invitée du Grand Oral du Tourisme et répond aux questions des professionnels du secteur.
-
-Au programme :
-• Un ministère de plein exercice pour le tourisme et une loi de programmation et d'investissement
-• Comités de filière : formation, besoins en personnel, transport
-• Baisse des impôts de production, impôt sur les sociétés progressif et TVA à 5,5 % sur l'énergie pour les TPE et PME
-• Taxe sur les billets d'avion et compétitivité du transport aérien
-• Gouvernance du tourisme, promotion par bassin touristique et rôle d'Atout France
-
-Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>Aubjt4COGNI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Aubjt4COGNI/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>🏛️ Quel avenir pour nos SERVICES PUBLICS ?</title>
