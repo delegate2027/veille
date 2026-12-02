@@ -4,30 +4,13 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 17:45:59 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:01:44 -0000</lastBuildDate>
     <feedCount>50</feedCount>
-    <item>
-      <title>Zolgensma : on paie 1 945 000€ pour un traitement que nos impôts ont déjà financé !</title>
-      <link>https://www.youtube.com/watch?v=c0ddGhAx1T8</link>
-      <guid>https://www.youtube.com/watch?v=c0ddGhAx1T8</guid>
-      <pubDate>2026-12-02T17:20:43+00:00</pubDate>
-      <author>DAMIEN MAUDET</author>
-      <description>Ce médicament soigne l’amyotrophie spinale infantile. Sans ce traitement, un enfant décède en moins de deux ans.
-
-Grace à ce médicament, Novartis a généré 1,35 milliards d'euros en 2021.
-
-Le prix est colossal. Mais le pire, c'est que nous payons ce traitement plusieurs fois. Il a été découvert grâce à la recherche publique (INSERM et CNRS) et au Généthon, financé par les dons du Téléthon.
-
-Mais le marché est passé par là. Et à coup de rachats face à des financements publics trop faibles, Novartis a mis la main sur ce traitement et a fait exploser ses profits.</description>
-      <channelTitle>DAMIEN MAUDET</channelTitle>
-      <videoId>c0ddGhAx1T8</videoId>
-      <enclosure url="https://i.ytimg.com/vi/c0ddGhAx1T8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
     <item>
       <title>Je ne sais faire campagne qu'en allant voir les Français ! | Marine Le Pen à la foire des Hérolles</title>
       <link>https://www.youtube.com/watch?v=FjwK2xkJU2s</link>
       <guid>https://www.youtube.com/watch?v=FjwK2xkJU2s</guid>
-      <pubDate>2026-12-02T17:03:52+00:00</pubDate>
+      <pubDate>2026-12-02T18:00:09+00:00</pubDate>
       <author>Marine Le Pen</author>
       <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
 
@@ -44,6 +27,23 @@ Participez à la campagne de Marine Le Pen : https://marinelepen.com/</descripti
       <channelTitle>Marine Le Pen</channelTitle>
       <videoId>FjwK2xkJU2s</videoId>
       <enclosure url="https://i.ytimg.com/vi/FjwK2xkJU2s/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Zolgensma : on paie 1 945 000€ pour un traitement que nos impôts ont déjà financé !</title>
+      <link>https://www.youtube.com/watch?v=c0ddGhAx1T8</link>
+      <guid>https://www.youtube.com/watch?v=c0ddGhAx1T8</guid>
+      <pubDate>2026-12-02T17:20:43+00:00</pubDate>
+      <author>DAMIEN MAUDET</author>
+      <description>Ce médicament soigne l’amyotrophie spinale infantile. Sans ce traitement, un enfant décède en moins de deux ans.
+
+Grace à ce médicament, Novartis a généré 1,35 milliards d'euros en 2021.
+
+Le prix est colossal. Mais le pire, c'est que nous payons ce traitement plusieurs fois. Il a été découvert grâce à la recherche publique (INSERM et CNRS) et au Généthon, financé par les dons du Téléthon.
+
+Mais le marché est passé par là. Et à coup de rachats face à des financements publics trop faibles, Novartis a mis la main sur ce traitement et a fait exploser ses profits.</description>
+      <channelTitle>DAMIEN MAUDET</channelTitle>
+      <videoId>c0ddGhAx1T8</videoId>
+      <enclosure url="https://i.ytimg.com/vi/c0ddGhAx1T8/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>David Lisnard invité du Grand Oral du Tourisme</title>
