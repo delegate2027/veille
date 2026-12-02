@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 07:15:59 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:31:11 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Réunion publique à Besançon - Sophia Chikirou | Présidentielle 2027</title>
+      <link>https://www.youtube.com/watch?v=rOnZ8IZcArc</link>
+      <guid>https://www.youtube.com/watch?v=rOnZ8IZcArc</guid>
+      <pubDate>2026-12-02T07:30:16+00:00</pubDate>
+      <author>SOPHIA CHIKIROU</author>
+      <description>Retrouvez l’intervention complète de Sophia Chikirou, députée de Paris, lors du meeting de soutien à la candidature de Jean-Luc Mélenchon à l’élection présidentielle de 2027, organisé à Besançon le 1er décembre 2026.
+
+Aux côtés de Séverine Véziès, Bally Bagayoko et Mathilde Panot, elle revient sur les enjeux politiques du moment et les perspectives de la mobilisation autour de l’Avenir en commun.</description>
+      <channelTitle>SOPHIA CHIKIROU</channelTitle>
+      <videoId>rOnZ8IZcArc</videoId>
+      <enclosure url="https://i.ytimg.com/vi/rOnZ8IZcArc/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Jean-Luc Mélenchon sera président de la République.</title>
       <link>https://www.youtube.com/watch?v=hCpqCfb7ETg</link>
@@ -522,17 +535,6 @@ Retrouvez l’intégralité de son entretien sur LCI.</description>
       <channelTitle>Manon Aubry</channelTitle>
       <videoId>MVFO5ag6skw</videoId>
       <enclosure url="https://i.ytimg.com/vi/MVFO5ag6skw/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>2027 : Nous sommes prêts à tout changer !</title>
-      <link>https://www.youtube.com/watch?v=Sbkpp2gn_wE</link>
-      <guid>https://www.youtube.com/watch?v=Sbkpp2gn_wE</guid>
-      <pubDate>2026-11-29T19:03:04+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Revivez l'interview de Mathilde Panot sur LCI, le dimanche 29 novembre 2026 à 18h.</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>Sbkpp2gn_wE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Sbkpp2gn_wE/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
