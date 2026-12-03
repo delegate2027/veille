@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 03 Dec 2026 11:46:03 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:01:13 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Un budget catastrophe imposé par 49.3 ? - Eric Coquerel sur BFM</title>
+      <link>https://www.youtube.com/watch?v=G15sdX-cFdU</link>
+      <guid>https://www.youtube.com/watch?v=G15sdX-cFdU</guid>
+      <pubDate>2026-12-03T11:49:10+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Eric Coquerel était l'invité de Maxime Switek sur BFM le mercredi 2 décembre sur les suites du budget 2026 et la France entrée en récession.
+
+👍 Pensez à liker, commenter et partager cette vidéo !
+
+🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>G15sdX-cFdU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/G15sdX-cFdU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Steevy Gustave : Victoire visant à réparer les préjudices de la traite et de l’esclavage</title>
       <link>https://www.youtube.com/watch?v=6Rc24DqWAeE</link>
@@ -481,31 +496,6 @@ Chapitres :
       <channelTitle>Antoine Léaument</channelTitle>
       <videoId>hCpqCfb7ETg</videoId>
       <enclosure url="https://i.ytimg.com/vi/hCpqCfb7ETg/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Crypto-monnaies : combien de fraudeurs au fisc ?</title>
-      <link>https://www.youtube.com/watch?v=HV-xpiIWAcA</link>
-      <guid>https://www.youtube.com/watch?v=HV-xpiIWAcA</guid>
-      <pubDate>2026-12-01T17:00:18+00:00</pubDate>
-      <author>SOPHIA CHIKIROU</author>
-      <description>En commission des Affaires étrangères, je suis intervenu sur le projet de loi relatif à l’échange automatique de renseignements sur les cryptoactifs.
-
-Alors que 5 à 6,5 millions de Français détiennent des cryptoactifs, le contrôle fiscal ne comptait que 54 dossiers de contrôle dans ce domaine l’an dernier.
-
-Cet accord organise la circulation des données, mais ne renforce pas les moyens de contrôle. Nous défendons une autre approche : obliger les plateformes qui souhaitent accéder au marché français à s’enregistrer en France, renforcer les effectifs du contrôle fiscal et donner à l’État ses propres outils d’analyse.
-
-Pour ces raisons, notre groupe a voté contre ce texte.
-
-______
-Pour suivre mes prochaines interventions : 
-Twitter : https://x.com/chikirouparis
-Instagram :   / sophia.chikirou  
-Facebook :   / sophiachikirouparis  
-TikTok :   / sophiachikirou  
-Telegram : @sophiachikirouParis</description>
-      <channelTitle>SOPHIA CHIKIROU</channelTitle>
-      <videoId>HV-xpiIWAcA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/HV-xpiIWAcA/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
