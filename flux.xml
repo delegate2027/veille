@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 23:45:50 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:01:34 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Échange avec un gardien de la prison Ducos. Nous rétablirons l'ordre et la sécurité en Martinique.</title>
@@ -298,33 +298,6 @@ Adhérer à Nouvelle Énergie 👉: https://soutenir.unenouvelleenergie.fr/adhes
       <enclosure url="https://i.ytimg.com/vi/vxwSVhSSjPQ/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Vous n'êtes pas des victimes, vous êtes des héros ! | Marine Le Pen aux Jeunes Bleu Marine</title>
-      <link>https://www.youtube.com/watch?v=fR3PVXB6m94</link>
-      <guid>https://www.youtube.com/watch?v=fR3PVXB6m94</guid>
-      <pubDate>2026-12-02T12:56:01+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à ma chaîne : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-À Paris, j'ai retrouvé les Jeunes Bleu Marine pour le lancement de leur mouvement. Un grand moment d'énergie et de ferveur, avec la jeunesse qui portera la renaissance de la France.
-
-Je leur ai dit que la France a besoin de leur énergie, de leur audace et de leur optimisme : ils ne sont pas des victimes, ce sont des héros, les conquérants de cette renaissance. Et que le jour où nous prendrons de bonnes décisions politiques, tout redeviendra possible.
-
-Au programme :
-• Renaissance de la France et unité du peuple français
-• Pas de victimisation : être conquérant
-• Sécurité : ne plus avoir peur de l'espace public
-• Fin de Parcoursup, baccalauréat anonyme avancé en mai
-• Apprentissage et alternance : de 230 à 330 euros d'aide en fonction de l'âge
-• Permis de conduire offert aux jeunes
-• Suppression plafonnée de l'impôt sur le revenu pour les moins de 30 ans
-• La place des jeunes en politique et aux législatives
-
-Participez à ma campagne : https://marinelepen.com/</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>fR3PVXB6m94</videoId>
-      <enclosure url="https://i.ytimg.com/vi/fR3PVXB6m94/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>🏛️ Quel avenir pour nos SERVICES PUBLICS ?</title>
       <link>https://www.youtube.com/watch?v=3KqM8j_5bNc</link>
       <guid>https://www.youtube.com/watch?v=3KqM8j_5bNc</guid>
@@ -553,6 +526,20 @@ Notre député NicolasThierry interpelle le gouvernement sur la contamination de
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>oXNAxV_plhY</videoId>
       <enclosure url="https://i.ytimg.com/vi/oXNAxV_plhY/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Vie chère, monopoles, héritage colonial : qui profite de la crise à La Réunion ?</title>
+      <link>https://www.youtube.com/watch?v=8qHRhTjArEk</link>
+      <guid>https://www.youtube.com/watch?v=8qHRhTjArEk</guid>
+      <pubDate>2026-12-01T16:18:37+00:00</pubDate>
+      <author>Clémence Guetté</author>
+      <description>À La Réunion, la vie chère n’est pas une fatalité. 
+Héritage colonial, dépendance aux importations, monopoles économiques : comment expliquer les inégalités qui persistent et, surtout, comment reprendre le contrôle de notre économie ? 
+
+Dans ce colloque, je reviens sur les mécanismes qui entretiennent cette dépendance et sur les solutions pour sortir de l'impasse.</description>
+      <channelTitle>Clémence Guetté</channelTitle>
+      <videoId>8qHRhTjArEk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/8qHRhTjArEk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
