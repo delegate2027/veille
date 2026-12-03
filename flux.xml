@@ -4,8 +4,40 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 03 Dec 2026 10:31:06 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:45:44 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>David Lisnard invité de France Industrie</title>
+      <link>https://www.youtube.com/watch?v=BZnYuQdc1q0</link>
+      <guid>https://www.youtube.com/watch?v=BZnYuQdc1q0</guid>
+      <pubDate>2026-12-03T10:41:11+00:00</pubDate>
+      <author>David Lisnard</author>
+      <description>🎤 @david_lisnard participait ce matin à la rencontre organisée par France Industrie, consacrée à l’avenir de l’industrie française à l’approche de l’élection présidentielle de 2027.
+
+Suivez moi sur mes réseaux : 
+
+Instagram : https://www.instagram.com/davidlisnard/
+X : https://x.com/davidlisnard
+Facebook : https://www.facebook.com/lisnard.david
+Tik Tok : https://www.tiktok.com/@david.lisnard
+LinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/
+
+Adhérer à Nouvelle Énergie : https://soutenir.unenouvelleenergie.fr/adhesion</description>
+      <channelTitle>David Lisnard</channelTitle>
+      <videoId>BZnYuQdc1q0</videoId>
+      <enclosure url="https://i.ytimg.com/vi/BZnYuQdc1q0/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sandra Regol : "Après l’abolition du code noir écrivons la suite de notre histoire commune"</title>
+      <link>https://www.youtube.com/watch?v=D-vgKkP6VTc</link>
+      <guid>https://www.youtube.com/watch?v=D-vgKkP6VTc</guid>
+      <pubDate>2026-12-03T10:33:30+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description />
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>D-vgKkP6VTc</videoId>
+      <enclosure url="https://i.ytimg.com/vi/D-vgKkP6VTc/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Steevy Gustave : propositions de loi visant à réparer les préjudices de la traite et de l’esclavage</title>
       <link>https://www.youtube.com/watch?v=BSmeK72o1Sc</link>
@@ -482,47 +514,6 @@ Telegram : @sophiachikirouParis</description>
       <channelTitle>SOPHIA CHIKIROU</channelTitle>
       <videoId>HV-xpiIWAcA</videoId>
       <enclosure url="https://i.ytimg.com/vi/HV-xpiIWAcA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Après l'affaire Moutouh, encore plus de pouvoirs aux préfets ?</title>
-      <link>https://www.youtube.com/watch?v=JvvgWB0JdCk</link>
-      <guid>https://www.youtube.com/watch?v=JvvgWB0JdCk</guid>
-      <pubDate>2026-12-01T16:31:20+00:00</pubDate>
-      <author>Ugo Bernalicis</author>
-      <description>Le 1er décembre 2026, en commission des Lois, j’ai dénoncé une nouvelle étape dans la préfectoralisation des pouvoirs en France.
-
-Dans une démocratie, les pouvoirs doivent être séparés et les contre-pouvoirs renforcés. Concentrer toujours davantage de compétences entre les mains des préfets, c’est prendre le risque d’affaiblir les garanties d’indépendance et de contrôle.
-
-Comment peut-on défendre le renforcement du pouvoir de dérogation des préfets, notamment aux règles qui protègent l’intérêt général, alors même que l’actualité autour du préfet Hugues Moutouh devrait nous conduire à renforcer les exigences de contrôle et de responsabilité ?
-
-Au lieu de multiplier les possibilités de dérogation et de contourner les garanties existantes, il faudrait renforcer les contrôles, le respect du principe de précaution et la protection de l’intérêt général.
-
-La simplification administrative ne peut pas devenir un prétexte à la concentration des pouvoirs et à l'affaiblissement des contre-pouvoirs.
-
-Suivez Ugo Bernalicis sur :
-👉 Facebook : https://www.facebook.com/ugobernalicis
-👉 Twitter : https://twitter.com/Ugobernalicis
-👉 Instagram : https://www.instagram.com/ugo_bernalicis/
-👉 YouTube : https://youtube.com/c/UgoBernalicisofficiel
-👉 Twitch : https://www.twitch.tv/deputwitch/
-👉 Telegram : https://t.me/ub_actu
-👉 Son blog : https://www.ugobernalicis.fr</description>
-      <channelTitle>Ugo Bernalicis</channelTitle>
-      <videoId>JvvgWB0JdCk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/JvvgWB0JdCk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nicolas Thierry : « Un quart des laits infantiles sont contaminés par les PFAS»</title>
-      <link>https://www.youtube.com/watch?v=oXNAxV_plhY</link>
-      <guid>https://www.youtube.com/watch?v=oXNAxV_plhY</guid>
-      <pubDate>2026-12-01T16:26:16+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>🗣️« À l’heure actuelle, il n’existe aucune limite réglementaire spécifique au PFAS »
-
-Notre député NicolasThierry interpelle le gouvernement sur la contamination de notre alimentation par les polluants éternels.</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>oXNAxV_plhY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/oXNAxV_plhY/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
