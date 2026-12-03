@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 03 Dec 2026 11:15:58 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:31:10 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>David Lisnard invité de France Industrie</title>
@@ -319,27 +319,6 @@ TikTok : https://www.tiktok.com/@zemmour_eric
       <enclosure url="https://i.ytimg.com/vi/MKKLuVACoaw/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>David Lisnard invité de L'Heure des Pros face à Pascal Praud sur Cnews</title>
-      <link>https://www.youtube.com/watch?v=vxwSVhSSjPQ</link>
-      <guid>https://www.youtube.com/watch?v=vxwSVhSSjPQ</guid>
-      <pubDate>2026-12-02T13:19:10+00:00</pubDate>
-      <author>David Lisnard</author>
-      <description>David Lisnard était ce matin l'invité de Pascal Praud dans l'émission l'Heure des Pros sur Cnews.
-
-Suivez moi sur mes réseaux 👇
-
-Instagram : https://www.instagram.com/davidlisnard/
-X : https://x.com/davidlisnard
-Facebook : https://www.facebook.com/lisnard.david
-Tik Tok : https://www.tiktok.com/@david.lisnard
-LinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/
-
-Adhérer à Nouvelle Énergie 👉: https://soutenir.unenouvelleenergie.fr/adhesion</description>
-      <channelTitle>David Lisnard</channelTitle>
-      <videoId>vxwSVhSSjPQ</videoId>
-      <enclosure url="https://i.ytimg.com/vi/vxwSVhSSjPQ/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>🏛️ Quel avenir pour nos SERVICES PUBLICS ?</title>
       <link>https://www.youtube.com/watch?v=3KqM8j_5bNc</link>
       <guid>https://www.youtube.com/watch?v=3KqM8j_5bNc</guid>
@@ -514,6 +493,34 @@ Telegram : @sophiachikirouParis</description>
       <channelTitle>SOPHIA CHIKIROU</channelTitle>
       <videoId>HV-xpiIWAcA</videoId>
       <enclosure url="https://i.ytimg.com/vi/HV-xpiIWAcA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Après l'affaire Moutouh, encore plus de pouvoirs aux préfets ?</title>
+      <link>https://www.youtube.com/watch?v=JvvgWB0JdCk</link>
+      <guid>https://www.youtube.com/watch?v=JvvgWB0JdCk</guid>
+      <pubDate>2026-12-01T16:31:20+00:00</pubDate>
+      <author>Ugo Bernalicis</author>
+      <description>Le 1er décembre 2026, en commission des Lois, j’ai dénoncé une nouvelle étape dans la préfectoralisation des pouvoirs en France.
+
+Dans une démocratie, les pouvoirs doivent être séparés et les contre-pouvoirs renforcés. Concentrer toujours davantage de compétences entre les mains des préfets, c’est prendre le risque d’affaiblir les garanties d’indépendance et de contrôle.
+
+Comment peut-on défendre le renforcement du pouvoir de dérogation des préfets, notamment aux règles qui protègent l’intérêt général, alors même que l’actualité autour du préfet Hugues Moutouh devrait nous conduire à renforcer les exigences de contrôle et de responsabilité ?
+
+Au lieu de multiplier les possibilités de dérogation et de contourner les garanties existantes, il faudrait renforcer les contrôles, le respect du principe de précaution et la protection de l’intérêt général.
+
+La simplification administrative ne peut pas devenir un prétexte à la concentration des pouvoirs et à l'affaiblissement des contre-pouvoirs.
+
+Suivez Ugo Bernalicis sur :
+👉 Facebook : https://www.facebook.com/ugobernalicis
+👉 Twitter : https://twitter.com/Ugobernalicis
+👉 Instagram : https://www.instagram.com/ugo_bernalicis/
+👉 YouTube : https://youtube.com/c/UgoBernalicisofficiel
+👉 Twitch : https://www.twitch.tv/deputwitch/
+👉 Telegram : https://t.me/ub_actu
+👉 Son blog : https://www.ugobernalicis.fr</description>
+      <channelTitle>Ugo Bernalicis</channelTitle>
+      <videoId>JvvgWB0JdCk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/JvvgWB0JdCk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
