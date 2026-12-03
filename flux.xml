@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 03 Dec 2026 02:45:54 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:01:20 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Échange avec un gardien de la prison Ducos. Nous rétablirons l'ordre et la sécurité en Martinique.</title>
@@ -252,29 +252,6 @@ TikTok : https://www.tiktok.com/@zemmour_eric
       <channelTitle>Éric Zemmour</channelTitle>
       <videoId>MKKLuVACoaw</videoId>
       <enclosure url="https://i.ytimg.com/vi/MKKLuVACoaw/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nous sommes des amis de l'industrie ! | Marine Le Pen face à l'industrie</title>
-      <link>https://www.youtube.com/watch?v=QaVGnywbPBM</link>
-      <guid>https://www.youtube.com/watch?v=QaVGnywbPBM</guid>
-      <pubDate>2026-12-02T14:37:13+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-Mercredi 2 décembre 2026, à Paris, Marine Le Pen est l'invitée de « 2027 : les candidats face à l'industrie », l'événement organisé par France Industrie, et répond aux questions des représentants du secteur.
-
-Au programme :
-• Une stratégie industrielle et technologique pluridécennale, un État stratège et des comités de filière
-• TVA sociale : pourquoi Marine Le Pen y est opposée
-• Baisse de 18 milliards d'euros des impôts de production (C3S, CVAE, CFE), pacte Dutreil à 100 % et suramortissement de 150 % pour la robotisation
-• Impôt sur les sociétés progressif pour les TPE et les PME
-• Un prix français de l'électricité : 20 % de baisse du coût pour les entreprises
-• Simplification, formation et apprentissage
-
-Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>QaVGnywbPBM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/QaVGnywbPBM/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>David Lisnard invité de L'Heure des Pros face à Pascal Praud sur Cnews</title>
@@ -540,6 +517,32 @@ Dans ce colloque, je reviens sur les mécanismes qui entretiennent cette dépend
       <channelTitle>Clémence Guetté</channelTitle>
       <videoId>8qHRhTjArEk</videoId>
       <enclosure url="https://i.ytimg.com/vi/8qHRhTjArEk/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>On ne bâtit pas une filière d'avenir sans donner de visibilité | Pascal Lecamp</title>
+      <link>https://www.youtube.com/watch?v=-haoSUTRVII</link>
+      <guid>https://www.youtube.com/watch?v=-haoSUTRVII</guid>
+      <pubDate>2026-12-01T15:46:45+00:00</pubDate>
+      <author>MoDem</author>
+      <description>On ne bâtit pas une filière d'avenir sans donner de visibilité à ceux qui y investissent | Pascal Lecamp
+
+Lors des questions au gouvernement de ce mardi 1er décembre, notre député de la Vienne, Pascal Lecamp, a interrogé le ministre de l'Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique sur la question de la résiliation anticipée des contrats d’achat d’électricité photovoltaïque S06-S10.
+
+🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/nos-parlementaires/pascal-lecamp-ne-batit-pas-une-filiere-davenir-sans-donner-de-visibilite-ceux
+
+🔴 S'ABONNER
+N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
+
+📲 RÉSEAUX SOCIAUX
+Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
+
+Site du MoDem : https://www.mouvementdemocrate.fr/
+Facebook : https://www.facebook.com/mouvementdemocrate
+Twitter : https://twitter.com/MoDem
+Instagram : https://www.instagram.com/mouvementdemocrate/</description>
+      <channelTitle>MoDem</channelTitle>
+      <videoId>-haoSUTRVII</videoId>
+      <enclosure url="https://i.ytimg.com/vi/-haoSUTRVII/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
