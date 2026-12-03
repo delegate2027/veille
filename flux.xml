@@ -4,8 +4,34 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 03 Dec 2026 16:46:07 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:01:53 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>CE 17 octobre - Retour sur les auditions de Limoges</title>
+      <link>https://www.youtube.com/watch?v=2ZmAqbRramA</link>
+      <guid>https://www.youtube.com/watch?v=2ZmAqbRramA</guid>
+      <pubDate>2026-12-03T17:01:32+00:00</pubDate>
+      <author>Ugo Bernalicis</author>
+      <description>🏛️ Retrouvez mon débrief des auditions du 3 décembre 2026 du préfet et du maire de Limoges, dans le cadre de la commission d’enquête sur le 17 octobre.
+
+Deux personnages qui fanfaronnent : le premier fait le malin en brandissant des pancartes de manifestants, le second lance des suspicions à tout-va.
+
+Triste pour Limoges. Les travaux de notre commission d’enquête se retrouvent ainsi parasités par des propos de tribune qui cherchent à masquer une perte de contrôle pourtant bien réelle et coupable.</description>
+      <channelTitle>Ugo Bernalicis</channelTitle>
+      <videoId>2ZmAqbRramA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/2ZmAqbRramA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Marie-Charlotte Garin : «C’est toujours l’alimentation qui trinque.»</title>
+      <link>https://www.youtube.com/watch?v=MqYWJlBz2HM</link>
+      <guid>https://www.youtube.com/watch?v=MqYWJlBz2HM</guid>
+      <pubDate>2026-12-03T16:54:09+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description />
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>MqYWJlBz2HM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/MqYWJlBz2HM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Inflation alimentaire : Boris Tavernier dénonce le mépris de la droite et du RN.</title>
       <link>https://www.youtube.com/watch?v=Pf1-Q52q1eM</link>
@@ -109,18 +135,6 @@ Adhérer à Nouvelle Énergie : https://soutenir.unenouvelleenergie.fr/adhesion<
       <channelTitle>David Lisnard</channelTitle>
       <videoId>BZnYuQdc1q0</videoId>
       <enclosure url="https://i.ytimg.com/vi/BZnYuQdc1q0/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sandra Regol : "Après l’abolition du code noir, écrivons la suite de notre histoire commune"</title>
-      <link>https://www.youtube.com/watch?v=D-vgKkP6VTc</link>
-      <guid>https://www.youtube.com/watch?v=D-vgKkP6VTc</guid>
-      <pubDate>2026-12-03T10:33:30+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Journée parlementaire du @Gpe_EcoloSocial
-Jeudi 3 décembre 2026</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>D-vgKkP6VTc</videoId>
-      <enclosure url="https://i.ytimg.com/vi/D-vgKkP6VTc/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Le projet de LFI décrypté | Au cœur de la campagne #6 avec Charles Alloncle et Julien Sanchez</title>
@@ -473,31 +487,6 @@ Chapitres :
       <channelTitle>Antoine Léaument</channelTitle>
       <videoId>hCpqCfb7ETg</videoId>
       <enclosure url="https://i.ytimg.com/vi/hCpqCfb7ETg/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Crypto-monnaies : combien de fraudeurs au fisc ?</title>
-      <link>https://www.youtube.com/watch?v=HV-xpiIWAcA</link>
-      <guid>https://www.youtube.com/watch?v=HV-xpiIWAcA</guid>
-      <pubDate>2026-12-01T17:00:18+00:00</pubDate>
-      <author>SOPHIA CHIKIROU</author>
-      <description>En commission des Affaires étrangères, je suis intervenu sur le projet de loi relatif à l’échange automatique de renseignements sur les cryptoactifs.
-
-Alors que 5 à 6,5 millions de Français détiennent des cryptoactifs, le contrôle fiscal ne comptait que 54 dossiers de contrôle dans ce domaine l’an dernier.
-
-Cet accord organise la circulation des données, mais ne renforce pas les moyens de contrôle. Nous défendons une autre approche : obliger les plateformes qui souhaitent accéder au marché français à s’enregistrer en France, renforcer les effectifs du contrôle fiscal et donner à l’État ses propres outils d’analyse.
-
-Pour ces raisons, notre groupe a voté contre ce texte.
-
-______
-Pour suivre mes prochaines interventions : 
-Twitter : https://x.com/chikirouparis
-Instagram :   / sophia.chikirou  
-Facebook :   / sophiachikirouparis  
-TikTok :   / sophiachikirou  
-Telegram : @sophiachikirouParis</description>
-      <channelTitle>SOPHIA CHIKIROU</channelTitle>
-      <videoId>HV-xpiIWAcA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/HV-xpiIWAcA/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
