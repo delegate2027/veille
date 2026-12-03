@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 03 Dec 2026 22:15:53 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:31:00 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Jordan Bardella sur LCI : « Le danger dans cette élection, c'est la France insoumise ! »</title>
+      <link>https://www.youtube.com/watch?v=e3553i-VK9w</link>
+      <guid>https://www.youtube.com/watch?v=e3553i-VK9w</guid>
+      <pubDate>2026-12-03T22:21:37+00:00</pubDate>
+      <author>Jordan Bardella</author>
+      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
+
+Suivez-moi sur mes réseaux sociaux ! ⤵️
+🔵 Facebook : https://www.facebook.com/JordanBardella
+📸 Instagram : https://www.instagram.com/jordanbardella/
+🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
+⚫️ X : https://x.com/J_Bardella
+📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
+
+🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
+      <channelTitle>Jordan Bardella</channelTitle>
+      <videoId>e3553i-VK9w</videoId>
+      <enclosure url="https://i.ytimg.com/vi/e3553i-VK9w/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>« Je suis le vote utile pour le monde du travail » | Fabien Roussel au 20h de France 2</title>
       <link>https://www.youtube.com/watch?v=YvQpUWzmxqI</link>
@@ -444,19 +464,6 @@ CHAPITRAGE :
       <channelTitle>Gabriel Attal</channelTitle>
       <videoId>1keBITybQ4Y</videoId>
       <enclosure url="https://i.ytimg.com/vi/1keBITybQ4Y/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Réunion publique à Besançon - Sophia Chikirou | Présidentielle 2027</title>
-      <link>https://www.youtube.com/watch?v=rOnZ8IZcArc</link>
-      <guid>https://www.youtube.com/watch?v=rOnZ8IZcArc</guid>
-      <pubDate>2026-12-02T07:30:16+00:00</pubDate>
-      <author>SOPHIA CHIKIROU</author>
-      <description>Retrouvez l’intervention complète de Sophia Chikirou, députée de Paris, lors du meeting de soutien à la candidature de Jean-Luc Mélenchon à l’élection présidentielle de 2027, organisé à Besançon le 1er décembre 2026.
-
-Aux côtés de Séverine Véziès, Bally Bagayoko et Mathilde Panot, elle revient sur les enjeux politiques du moment et les perspectives de la mobilisation autour de l’Avenir en commun.</description>
-      <channelTitle>SOPHIA CHIKIROU</channelTitle>
-      <videoId>rOnZ8IZcArc</videoId>
-      <enclosure url="https://i.ytimg.com/vi/rOnZ8IZcArc/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
