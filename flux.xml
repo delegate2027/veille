@@ -4,8 +4,20 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 03 Dec 2026 16:15:48 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:31:08 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Damien Girars est contraint de retirer sa proposition de loi sur le congé climatique</title>
+      <link>https://www.youtube.com/watch?v=_Q6FUH68nLU</link>
+      <guid>https://www.youtube.com/watch?v=_Q6FUH68nLU</guid>
+      <pubDate>2026-12-03T16:29:55+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Niche parlementaire du groupe écologiste et social 
+Jeudi 3 décembre 2026</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>_Q6FUH68nLU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/_Q6FUH68nLU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Jordan Bardella à Baie-Mahault : « Préserver votre pouvoir d’achat ce notre priorité ! »</title>
       <link>https://www.youtube.com/watch?v=RjEF-8pPBTk</link>
@@ -27,12 +39,12 @@ Suivez-moi sur mes réseaux sociaux ! ⤵️
       <enclosure url="https://i.ytimg.com/vi/RjEF-8pPBTk/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Sandrine Rousseau : mieux indemniser les sinistré·es des retraits-gonflement des argiles</title>
+      <title>Sandrine Rousseau : mieux indemniser les sinistré·es du retrait-gonflement des argiles</title>
       <link>https://www.youtube.com/watch?v=uHAVgPjl98Q</link>
       <guid>https://www.youtube.com/watch?v=uHAVgPjl98Q</guid>
       <pubDate>2026-12-03T12:16:40+00:00</pubDate>
       <author>Les Écologistes</author>
-      <description>Niche parlementaire du groupe écologiste et social 
+      <description>Journée parlementaire du @Gpe_EcoloSocial
 Jeudi 3 décembre 2026</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>uHAVgPjl98Q</videoId>
@@ -54,12 +66,12 @@ Jeudi 3 décembre 2026</description>
       <enclosure url="https://i.ytimg.com/vi/G15sdX-cFdU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Steevy Gustave : Victoire visant à réparer les préjudices de la traite et de l’esclavage</title>
+      <title>Steevy Gustave s'exprime après le vote pour réparer les préjudices de la traite et de l’esclavage</title>
       <link>https://www.youtube.com/watch?v=6Rc24DqWAeE</link>
       <guid>https://www.youtube.com/watch?v=6Rc24DqWAeE</guid>
       <pubDate>2026-12-03T11:39:07+00:00</pubDate>
       <author>Les Écologistes</author>
-      <description>Niche parlementaire du groupe écologiste et social 
+      <description>Journée parlementaire du @Gpe_EcoloSocial
 Jeudi 3 décembre 2026</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>6Rc24DqWAeE</videoId>
@@ -87,24 +99,24 @@ Adhérer à Nouvelle Énergie : https://soutenir.unenouvelleenergie.fr/adhesion<
       <enclosure url="https://i.ytimg.com/vi/BZnYuQdc1q0/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Sandra Regol : "Après l’abolition du code noir écrivons la suite de notre histoire commune"</title>
+      <title>Sandra Regol : "Après l’abolition du code noir, écrivons la suite de notre histoire commune"</title>
       <link>https://www.youtube.com/watch?v=D-vgKkP6VTc</link>
       <guid>https://www.youtube.com/watch?v=D-vgKkP6VTc</guid>
       <pubDate>2026-12-03T10:33:30+00:00</pubDate>
       <author>Les Écologistes</author>
-      <description>Niche parlementaire du groupe écologiste et social 
+      <description>Journée parlementaire du @Gpe_EcoloSocial
 Jeudi 3 décembre 2026</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>D-vgKkP6VTc</videoId>
       <enclosure url="https://i.ytimg.com/vi/D-vgKkP6VTc/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Steevy Gustave : propositions de loi visant à réparer les préjudices de la traite et de l’esclavage</title>
+      <title>Steevy Gustave : proposition de loi visant à réparer les préjudices de la traite et de l’esclavage</title>
       <link>https://www.youtube.com/watch?v=BSmeK72o1Sc</link>
       <guid>https://www.youtube.com/watch?v=BSmeK72o1Sc</guid>
       <pubDate>2026-12-03T10:24:37+00:00</pubDate>
       <author>Les Écologistes</author>
-      <description>Niche parlementaire du groupe écologiste et social 
+      <description>Journée parlementaire du @Gpe_EcoloSocial
 Jeudi 3 décembre 2026</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>BSmeK72o1Sc</videoId>
@@ -365,17 +377,6 @@ Rendez-vous sur https://attalpresident.fr/</description>
       <channelTitle>Gabriel Attal</channelTitle>
       <videoId>LDaARPG9CWY</videoId>
       <enclosure url="https://i.ytimg.com/vi/LDaARPG9CWY/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Amine Kessaci : "La narcocratie est en guerre contre la liberté, contre la liberté d'expression"</title>
-      <link>https://www.youtube.com/watch?v=cwMWS7FMcaI</link>
-      <guid>https://www.youtube.com/watch?v=cwMWS7FMcaI</guid>
-      <pubDate>2026-12-02T10:20:19+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Mercredi 2 décembre Amine Kessaci porte-parole des Écologistes était sur France Inter</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>cwMWS7FMcaI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/cwMWS7FMcaI/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>GABRIEL ATTAL DÉVOILE SON PROJET PRÉSIDENTIEL</title>
