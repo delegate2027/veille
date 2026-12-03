@@ -4,15 +4,27 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 03 Dec 2026 16:31:08 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:46:07 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
-      <title>Damien Girars est contraint de retirer sa proposition de loi sur le congé climatique</title>
+      <title>Inflation alimentaire : Boris Tavernier dénonce le mépris de la droite et du RN.</title>
+      <link>https://www.youtube.com/watch?v=Pf1-Q52q1eM</link>
+      <guid>https://www.youtube.com/watch?v=Pf1-Q52q1eM</guid>
+      <pubDate>2026-12-03T16:44:12+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Journée parlementaire du ‪@Gpe_EcoloSocial‬
+Jeudi 3 décembre 2026</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>Pf1-Q52q1eM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Pf1-Q52q1eM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Damien Girard est contraint de retirer sa proposition de loi sur le congé climatique</title>
       <link>https://www.youtube.com/watch?v=_Q6FUH68nLU</link>
       <guid>https://www.youtube.com/watch?v=_Q6FUH68nLU</guid>
       <pubDate>2026-12-03T16:29:55+00:00</pubDate>
       <author>Les Écologistes</author>
-      <description>Niche parlementaire du groupe écologiste et social 
+      <description>Journée parlementaire du @Gpe_EcoloSocial
 Jeudi 3 décembre 2026</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>_Q6FUH68nLU</videoId>
@@ -109,18 +121,6 @@ Jeudi 3 décembre 2026</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>D-vgKkP6VTc</videoId>
       <enclosure url="https://i.ytimg.com/vi/D-vgKkP6VTc/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Steevy Gustave : proposition de loi visant à réparer les préjudices de la traite et de l’esclavage</title>
-      <link>https://www.youtube.com/watch?v=BSmeK72o1Sc</link>
-      <guid>https://www.youtube.com/watch?v=BSmeK72o1Sc</guid>
-      <pubDate>2026-12-03T10:24:37+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Journée parlementaire du @Gpe_EcoloSocial
-Jeudi 3 décembre 2026</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>BSmeK72o1Sc</videoId>
-      <enclosure url="https://i.ytimg.com/vi/BSmeK72o1Sc/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Le projet de LFI décrypté | Au cœur de la campagne #6 avec Charles Alloncle et Julien Sanchez</title>
