@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 03 Dec 2026 18:15:50 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:31:05 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Marie Pochon : proposition de loi visant à encadrer les coupes rases</title>
+      <link>https://www.youtube.com/watch?v=HcvEeDYlN2Q</link>
+      <guid>https://www.youtube.com/watch?v=HcvEeDYlN2Q</guid>
+      <pubDate>2026-12-03T18:25:10+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Niche parlementaire du jeudi 3 décembre</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>HcvEeDYlN2Q</videoId>
+      <enclosure url="https://i.ytimg.com/vi/HcvEeDYlN2Q/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Cinq ans de France 2030.</title>
       <link>https://www.youtube.com/watch?v=q14MnOaS9z8</link>
@@ -93,18 +104,6 @@ Jeudi 3 décembre 2026</description>
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>G15sdX-cFdU</videoId>
       <enclosure url="https://i.ytimg.com/vi/G15sdX-cFdU/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Steevy Gustave s'exprime après le vote pour réparer les préjudices de la traite et de l’esclavage</title>
-      <link>https://www.youtube.com/watch?v=6Rc24DqWAeE</link>
-      <guid>https://www.youtube.com/watch?v=6Rc24DqWAeE</guid>
-      <pubDate>2026-12-03T11:39:07+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Journée parlementaire du @Gpe_EcoloSocial
-Jeudi 3 décembre 2026</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>6Rc24DqWAeE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/6Rc24DqWAeE/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>David Lisnard invité de France Industrie</title>
