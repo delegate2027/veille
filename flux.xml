@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 14:31:09 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:45:41 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Jordan Bardella sur Guadeloupe la 1ère : « Nous souhaitons supprimer l'octroi de mer ! »</title>
+      <link>https://www.youtube.com/watch?v=Cnd4cmS9nmI</link>
+      <guid>https://www.youtube.com/watch?v=Cnd4cmS9nmI</guid>
+      <pubDate>2026-12-04T14:28:40+00:00</pubDate>
+      <author>Jordan Bardella</author>
+      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
+
+Suivez-moi sur mes réseaux sociaux ! ⤵️
+🔵 Facebook : https://www.facebook.com/JordanBardella
+📸 Instagram : https://www.instagram.com/jordanbardella/
+🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
+⚫️ X : https://x.com/J_Bardella
+📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
+
+🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
+      <channelTitle>Jordan Bardella</channelTitle>
+      <videoId>Cnd4cmS9nmI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Cnd4cmS9nmI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>EN DIRECT | Je débats sur l'IA face à Le Pen, Glucksmann, Philippe et Retailleau.</title>
       <link>https://www.youtube.com/watch?v=qGaabFkthY8</link>
@@ -430,23 +450,6 @@ https://www.youtube.com/live/9YBEx3cB37g?is=eVysULOH2FNAbpkR</description>
       <channelTitle>Ugo Bernalicis</channelTitle>
       <videoId>VV94E6B814U</videoId>
       <enclosure url="https://i.ytimg.com/vi/VV94E6B814U/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Zolgensma : on paie 1 945 000€ pour un traitement que nos impôts ont déjà financé !</title>
-      <link>https://www.youtube.com/watch?v=c0ddGhAx1T8</link>
-      <guid>https://www.youtube.com/watch?v=c0ddGhAx1T8</guid>
-      <pubDate>2026-12-02T17:20:43+00:00</pubDate>
-      <author>DAMIEN MAUDET</author>
-      <description>Ce médicament soigne l’amyotrophie spinale infantile. Sans ce traitement, un enfant décède en moins de deux ans.
-
-Grace à ce médicament, Novartis a généré 1,35 milliards d'euros en 2021.
-
-Le prix est colossal. Mais le pire, c'est que nous payons ce traitement plusieurs fois. Il a été découvert grâce à la recherche publique (INSERM et CNRS) et au Généthon, financé par les dons du Téléthon.
-
-Mais le marché est passé par là. Et à coup de rachats face à des financements publics trop faibles, Novartis a mis la main sur ce traitement et a fait exploser ses profits.</description>
-      <channelTitle>DAMIEN MAUDET</channelTitle>
-      <videoId>c0ddGhAx1T8</videoId>
-      <enclosure url="https://i.ytimg.com/vi/c0ddGhAx1T8/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
