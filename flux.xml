@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 10:31:05 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:45:49 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Gabriel Attal au Grand Oral du Tourisme</title>
+      <link>https://www.youtube.com/watch?v=HuQ7vUhs-QA</link>
+      <guid>https://www.youtube.com/watch?v=HuQ7vUhs-QA</guid>
+      <pubDate>2026-12-04T10:36:49+00:00</pubDate>
+      <author>Gabriel Attal</author>
+      <description>Suivez l'action de Gabriel Attal sur les réseaux sociaux : 
+
+Facebook :   https://www.facebook.com/GabrielAttal
+Instagram : https://www.instagram.com/gabrielattal/
+TikTok : https://www.tiktok.com/@gabriel_attal
+X : https://x.com/GabrielAttal
+Sur WhatsApp : https://whatsapp.com/channel/0029VaEH...
+Sur Linkedin : https://www.linkedin.com/in/gabrielattal/
+Sur Threads : https://www.threads.com/@gabrielattal
+Sur Telegram : https://t.me/gabriel_attal</description>
+      <channelTitle>Gabriel Attal</channelTitle>
+      <videoId>HuQ7vUhs-QA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/HuQ7vUhs-QA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Mon intervention lors de la table ronde sur le service public</title>
       <link>https://www.youtube.com/watch?v=rO3-MlauLp4</link>
@@ -462,27 +482,6 @@ TikTok : https://www.tiktok.com/@zemmour_eric
       <channelTitle>Éric Zemmour</channelTitle>
       <videoId>MKKLuVACoaw</videoId>
       <enclosure url="https://i.ytimg.com/vi/MKKLuVACoaw/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>🏛️ Quel avenir pour nos SERVICES PUBLICS ?</title>
-      <link>https://www.youtube.com/watch?v=3KqM8j_5bNc</link>
-      <guid>https://www.youtube.com/watch?v=3KqM8j_5bNc</guid>
-      <pubDate>2026-12-02T12:00:29+00:00</pubDate>
-      <author>Danièle Obono</author>
-      <description>Table ronde organisée par Danièle Obono, vendredi 27 novembre 2026 à l'Assemblée nationale, à l'occasion du Festival « Vive les services publics ! », avec Ugo Bernalicis et Sandrine Nosbé, député·es LFI, Christophe Delecourt, coordinateur Fonction Publique et membre de la direction de la CGT, Nora Nidam, de la Fédération des employés et cadres FO, et Antonin Lezat du collectif « Nos services publics »
-
----
-Mes réseaux sociaux
-➡️ X : https://x.com/DanieleObono
-➡️ Instagram : https://www.instagram.com/deputee_obono
-➡️ Facebook : https://www.facebook.com/DanieleObono
-➡️ Bluesky : https://bsky.app/profile/danieleobono.bsky.social
-➡️ Threads : https://www.threads.com/@deputee_obono
-➡️ TikTok : https://www.tiktok.com/@danieleobono
-➡️ Telegram : https://t.me/DeputeeObono</description>
-      <channelTitle>Danièle Obono</channelTitle>
-      <videoId>3KqM8j_5bNc</videoId>
-      <enclosure url="https://i.ytimg.com/vi/3KqM8j_5bNc/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
