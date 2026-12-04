@@ -4,8 +4,45 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 11:15:45 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:31:14 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Je ferais tout pour que ça soit ni Marine Le Pen, ni Jean-Luc Mélenchon | Cyrille Isaac-Sibille</title>
+      <link>https://www.youtube.com/watch?v=x_XgoZZ7WGI</link>
+      <guid>https://www.youtube.com/watch?v=x_XgoZZ7WGI</guid>
+      <pubDate>2026-12-04T11:21:29+00:00</pubDate>
+      <author>MoDem</author>
+      <description>Je ferais tout pour que ça soit ni Marine Le Pen, ni Jean-Luc Mélenchon | Cyrille Isaac-Sibille
+
+À cinq mois de l’élection présidentielle, les candidatures affluent, les sondages s'affolent et la radicalité gagne du terrain. Sur Europe 1, notre député du Rhône Cyrille Isaac-Sibille a défendu une autre méthode : prendre le temps de faire le bilan, travailler sur des propositions et choisir un candidat en fonction de son projet.
+
+🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/dans-les-medias/cyrille-isaac-sibille-je-ferais-tout-pour-que-ca-soit-ni-marine-le-pen-ni-jean-luc
+
+🔴 S'ABONNER
+N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
+
+📲 RÉSEAUX SOCIAUX
+Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
+
+Site du MoDem : https://www.mouvementdemocrate.fr/
+Facebook : https://www.facebook.com/mouvementdemocrate
+Twitter : https://twitter.com/MoDem
+Instagram : https://www.instagram.com/mouvementdemocrate/</description>
+      <channelTitle>MoDem</channelTitle>
+      <videoId>x_XgoZZ7WGI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/x_XgoZZ7WGI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Jean-Louis Roumégas : “Comment pourrait-on placer une onusio-sceptique à  la tête de l’ONU ?”</title>
+      <link>https://www.youtube.com/watch?v=NDVxUJD_i_E</link>
+      <guid>https://www.youtube.com/watch?v=NDVxUJD_i_E</guid>
+      <pubDate>2026-12-04T11:02:24+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description />
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>NDVxUJD_i_E</videoId>
+      <enclosure url="https://i.ytimg.com/vi/NDVxUJD_i_E/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Retrait-Gonflement des Argiles : mieux indemniser les victimes - mon discours</title>
       <link>https://www.youtube.com/watch?v=JRmObrWLrC4</link>
@@ -280,18 +317,6 @@ Jeudi 3 décembre 2026</description>
       <enclosure url="https://i.ytimg.com/vi/_Q6FUH68nLU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Sandrine Rousseau : mieux indemniser les sinistré·es du retrait-gonflement des argiles</title>
-      <link>https://www.youtube.com/watch?v=uHAVgPjl98Q</link>
-      <guid>https://www.youtube.com/watch?v=uHAVgPjl98Q</guid>
-      <pubDate>2026-12-03T12:16:40+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Journée parlementaire du @Gpe_EcoloSocial
-Jeudi 3 décembre 2026</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>uHAVgPjl98Q</videoId>
-      <enclosure url="https://i.ytimg.com/vi/uHAVgPjl98Q/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Un budget catastrophe imposé par 49.3 ? - Eric Coquerel sur BFM</title>
       <link>https://www.youtube.com/watch?v=G15sdX-cFdU</link>
       <guid>https://www.youtube.com/watch?v=G15sdX-cFdU</guid>
@@ -448,21 +473,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Edouard Philippe</channelTitle>
       <videoId>l_7G_MMT0Ro</videoId>
       <enclosure url="https://i.ytimg.com/vi/l_7G_MMT0Ro/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Vous feriez quoi avec 7 euros ?</title>
-      <link>https://www.youtube.com/watch?v=i9AbVCeW4ko</link>
-      <guid>https://www.youtube.com/watch?v=i9AbVCeW4ko</guid>
-      <pubDate>2026-12-02T15:38:43+00:00</pubDate>
-      <author>Manon Aubry</author>
-      <description>Vous feriez quoi avec 7 euros ? 
-
-Ce sont les seules miettes que le gouvernement français daigne consentir face à la colère sociale. 
-
-Partout en Europe, les peuples se soulèvent. Et les gouvernement choisissent la répression plutôt que l'action.</description>
-      <channelTitle>Manon Aubry</channelTitle>
-      <videoId>i9AbVCeW4ko</videoId>
-      <enclosure url="https://i.ytimg.com/vi/i9AbVCeW4ko/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
