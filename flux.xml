@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 15:15:43 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:31:06 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>EN DIRECT | Grand débat BFMTV sur l'intelligence artificielle | Marine Le Pen</title>
+      <link>https://www.youtube.com/watch?v=Qh7u_HnpwzM</link>
+      <guid>https://www.youtube.com/watch?v=Qh7u_HnpwzM</guid>
+      <pubDate>2026-12-04T15:30:46+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
+
+Vendredi 4 décembre 2026 à 14h30, suivez en direct le grand débat BFMTV sur l'intelligence artificielle, avec Marine Le Pen.
+
+Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>Qh7u_HnpwzM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Qh7u_HnpwzM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Jordan Bardella sur Guadeloupe la 1ère : « Nous souhaitons supprimer l'octroi de mer ! »</title>
       <link>https://www.youtube.com/watch?v=Cnd4cmS9nmI</link>
@@ -27,7 +42,7 @@ Suivez-moi sur mes réseaux sociaux ! ⤵️
       <enclosure url="https://i.ytimg.com/vi/Cnd4cmS9nmI/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>EN DIRECT | Je débats sur l'IA face à Le Pen, Glucksmann, Philippe et Retailleau.</title>
+      <title>Gabriel Attal | Je débats sur l'IA face à Le Pen, Glucksmann, Philippe et Retailleau.</title>
       <link>https://www.youtube.com/watch?v=qGaabFkthY8</link>
       <guid>https://www.youtube.com/watch?v=qGaabFkthY8</guid>
       <pubDate>2026-12-04T13:25:31+00:00</pubDate>
@@ -374,8 +389,11 @@ Jeudi 3 décembre 2026</description>
       <guid>https://www.youtube.com/watch?v=_Q6FUH68nLU</guid>
       <pubDate>2026-12-03T16:29:55+00:00</pubDate>
       <author>Les Écologistes</author>
-      <description>Journée parlementaire du @Gpe_EcoloSocial
-Jeudi 3 décembre 2026</description>
+      <description>Journée parlementaire du  @Gpe_EcoloSocial  - Jeudi 3 décembre 2026
+
+Face à l'obstruction de l'extrême droite et du gouvernement, Damien Girard est contrait de retirer sa proposition de loi pour un congé climatique et une meilleure protection des salarié·es face aux risques climatiques au travail.
+
+➡️​ Plus d'infos : https://lc.cx/niche2026</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>_Q6FUH68nLU</videoId>
       <enclosure url="https://i.ytimg.com/vi/_Q6FUH68nLU/maxresdefault.jpg" type="image/jpeg" />
@@ -430,26 +448,6 @@ Il le réclamait, avec d’autres députés, depuis 7 ans, par de nombreux courr
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>EsSV4DNVx9w</videoId>
       <enclosure url="https://i.ytimg.com/vi/EsSV4DNVx9w/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Que s’est-il passé lors des manifestations contre la vie chère du 17 octobre ?</title>
-      <link>https://www.youtube.com/watch?v=VV94E6B814U</link>
-      <guid>https://www.youtube.com/watch?v=VV94E6B814U</guid>
-      <pubDate>2026-12-02T18:25:47+00:00</pubDate>
-      <author>Ugo Bernalicis</author>
-      <description>Merci à ces jeunes d’avoir témoigné devant la représentation nationale des violences qu’ils ont subies.
-
-Avec mes collègues Thomas Portes et Elisa Martin, nous leur apportons toute notre solidarité et leur assurons notre soutien dans leur reconstruction et leur parcours judiciaire.
-
-Que s’est-il passé lors des manifestations contre la vie chère du 17 octobre ?
-
-Avec la contre-commission, nous avons recueilli à l’Assemblée nationale des témoignages concordants sur les tirs de LBD et l’usage de grenades. Nous exigeons des réponses.
-
-Retrouvez l’intégralité de l’audition ici 👇
-https://www.youtube.com/live/9YBEx3cB37g?is=eVysULOH2FNAbpkR</description>
-      <channelTitle>Ugo Bernalicis</channelTitle>
-      <videoId>VV94E6B814U</videoId>
-      <enclosure url="https://i.ytimg.com/vi/VV94E6B814U/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
