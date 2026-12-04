@@ -4,8 +4,34 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 17:15:47 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:31:26 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Sainte-Barbe : pour les pompiers, pourquoi le Gouvernement est-il si amnésique ?</title>
+      <link>https://www.youtube.com/watch?v=lbelqq0PNbI</link>
+      <guid>https://www.youtube.com/watch?v=lbelqq0PNbI</guid>
+      <pubDate>2026-12-04T17:30:14+00:00</pubDate>
+      <author>DAMIEN MAUDET</author>
+      <description>Ce 4 décembre, c'est la Sainte-Barbe. C'est une journée en l'honneur de sapeurs-pompiers. Les hommages et les honneurs, c'est important.
+
+La reconnaissance concrète, c'est essentiel. Malgré l'été qui vient d'être traversé, la mise en danger des personnels, les centaines de milliers de personnes évacuées, les 4 sapeurs décédés : rien dans le budget. Rien de rien. Le Gouvernement ne prévoit aucune mesure pour renforcer les Services départementaux d'incendie et de secours.
+
+Ces irresponsables nous condamnent à vivre le même été, et mettent en danger les sapeurs-pompiers.</description>
+      <channelTitle>DAMIEN MAUDET</channelTitle>
+      <videoId>lbelqq0PNbI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/lbelqq0PNbI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Bally Bagayoko répond à vos questions en direct ! [#AlloBally n°8]</title>
+      <link>https://www.youtube.com/watch?v=GQLIDENioQI</link>
+      <guid>https://www.youtube.com/watch?v=GQLIDENioQI</guid>
+      <pubDate>2026-12-04T17:23:55+00:00</pubDate>
+      <author>Bally BAGAYOKO</author>
+      <description>Replay du AlloBally diffusé en direct sur les réseaux sociaux le 4 décembre 2026.</description>
+      <channelTitle>Bally BAGAYOKO</channelTitle>
+      <videoId>GQLIDENioQI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/GQLIDENioQI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>🇪🇸 Pourquoi SANCHEZ et PSOE ont PERDU face à la droite et l'extrême droite de VOX ?? - Interrègne</title>
       <link>https://www.youtube.com/watch?v=ebT0Cu8TIqA</link>
@@ -463,32 +489,6 @@ Triste pour Limoges. Les travaux de notre commission d’enquête se retrouvent 
       <channelTitle>Ugo Bernalicis</channelTitle>
       <videoId>2ZmAqbRramA</videoId>
       <enclosure url="https://i.ytimg.com/vi/2ZmAqbRramA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Un budget catastrophe imposé par 49.3 ? - Eric Coquerel sur BFM</title>
-      <link>https://www.youtube.com/watch?v=G15sdX-cFdU</link>
-      <guid>https://www.youtube.com/watch?v=G15sdX-cFdU</guid>
-      <pubDate>2026-12-03T11:49:10+00:00</pubDate>
-      <author>Eric Coquerel</author>
-      <description>Eric Coquerel était l'invité de Maxime Switek sur BFM le mercredi 2 décembre sur les suites du budget 2026 et la France entrée en récession.
-
-👍 Pensez à liker, commenter et partager cette vidéo !
-
-🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
-      <channelTitle>Eric Coquerel</channelTitle>
-      <videoId>G15sdX-cFdU</videoId>
-      <enclosure url="https://i.ytimg.com/vi/G15sdX-cFdU/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>JLM 2027 : Allez convaincre vos parents et grands-parents !</title>
-      <link>https://www.youtube.com/watch?v=IeKpwpUbgvo</link>
-      <guid>https://www.youtube.com/watch?v=IeKpwpUbgvo</guid>
-      <pubDate>2026-12-03T07:25:59+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Revivez l'interview de Mathilde Panot sur LCI, le jeudi 3 décembre 2026 à 7h40.</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>IeKpwpUbgvo</videoId>
-      <enclosure url="https://i.ytimg.com/vi/IeKpwpUbgvo/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
