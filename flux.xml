@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 20:31:09 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:45:43 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Conférence de presse pour l'arrestation d'Andreas Malm</title>
@@ -137,7 +137,7 @@ La présidente du groupe Écologiste et Social Cyrielle Chatelain adresse son di
       <enclosure url="https://i.ytimg.com/vi/P_QVbJz4BL0/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Le grand débat de BFMTV sur l'intelligence artificielle en intégralité | avec Marine Le Pen</title>
+      <title>Le grand débat de BFMTV sur l'intelligence artificielle en intégralité | Marine Le Pen</title>
       <link>https://www.youtube.com/watch?v=2_Ts_IQS4mU</link>
       <guid>https://www.youtube.com/watch?v=2_Ts_IQS4mU</guid>
       <pubDate>2026-12-04T16:46:47+00:00</pubDate>
