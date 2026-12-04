@@ -4,8 +4,25 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 20:15:47 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:31:09 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Conférence de presse pour l'arrestation d'Andreas Malm</title>
+      <link>https://www.youtube.com/watch?v=6dSQFNj3JGY</link>
+      <guid>https://www.youtube.com/watch?v=6dSQFNj3JGY</guid>
+      <pubDate>2026-12-04T20:24:26+00:00</pubDate>
+      <author>SOPHIA CHIKIROU</author>
+      <description>L’universitaire suédois Andreas Malm, présent cette semaine à Paris pour une série de conférences dont l’une devait se tenir à l’université Paris-1, a fait hier soir l’objet d’un véritable rapt policier : arrêté dans un restaurant par une dizaine de policiers déguisés en livreurs, glacières sous le bras, il a ensuite été placé en détention administrative, en cellule, privé de tous ses effets personnels et de ses lacets.
+
+Depuis une semaine, la fachosphère, des défenseurs fanatisés de la politique génocidaire israélienne et autres limiers de la pensée réactionnaire n’ont cessé de vociférer contre sa venue en France, calomniant ses positions sur l’écologie et la Palestine et multipliant les appels à la censure. Hier soir, la justice administrative a donc choisi de complaire à l’extrême droite, et pris le relais de cette campagne de la façon la plus brutale et la plus spectaculaire en étendant son bras armé pour empêcher Andreas Malm de parler et mettre en scène une arrestation humiliante. Rappelons qu’Andreas Malm, dont nous avons publié 7 ouvrages depuis 2016, est un chercheur de renommée internationale dont les livres sont traduits dans plus d’une dizaine de langues.
+
+C’est une attaque extrêmement grave contre la liberté d’expression, d’opinion et contre les libertés académiques. Nous dénonçons cette arrestation, exigeons la libération d’Andreas et la garantie de son droit de circuler et de s’exprimer librement durant son séjour. Toute la lumière doit être faite sur la chaîne de décisions et les motifs qui ont conduit à cette arrestation scandaleuse.
+
+Une conférence de presse s'est tenue ce vendredi 4 décembre à la Bourse du travail de Paris. Sophia Chikirou est revenue sur les circonstances de l’arrestation et de la rétention d’Andreas Malm.</description>
+      <channelTitle>SOPHIA CHIKIROU</channelTitle>
+      <videoId>6dSQFNj3JGY</videoId>
+      <enclosure url="https://i.ytimg.com/vi/6dSQFNj3JGY/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Besançon est insoumise ! – Discours de Mathilde Panot au meeting de Besançon</title>
       <link>https://www.youtube.com/watch?v=FiRii9sdzo8</link>
@@ -471,25 +488,6 @@ Ces auditions laissent donc penser qu’à Limoges, comme ailleurs en France, il
       <channelTitle>Emmanuel Macron</channelTitle>
       <videoId>q14MnOaS9z8</videoId>
       <enclosure url="https://i.ytimg.com/vi/q14MnOaS9z8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Mathilde Panot et Eric Coquerel à Matignon : nous censurerons ce mauvais budget !</title>
-      <link>https://www.youtube.com/watch?v=qDWvozflrSA</link>
-      <guid>https://www.youtube.com/watch?v=qDWvozflrSA</guid>
-      <pubDate>2026-12-03T18:58:57+00:00</pubDate>
-      <author>Eric Coquerel</author>
-      <description>Retrouvez le point presse de Mathilde Panot et Eric Coquerel, le jeudi 3 décembre 2026, à la suite de leur rencontre avec le Premier ministre à Matignon au sujet du budget.
-
-"Mathilde Panot et moi-même étions à Matignon pour rencontrer le Premier ministre au sujet du budget.
-En cas de recours au 49.3 ou aux ordonnances, nous déposerons une motion de censure pour refuser ce budget cruel, mais aussi le passage en force d'une politique minoritaire dans les urnes et à l'Assemblée.
-Il faut arrêter avec cette espèce de chantage : « Il n'y aura pas de budget ». Il y aura un budget. Le problème, c'est que ce sera un mauvais budget pour le pays. C'est pourquoi nous nous y opposerons jusqu'au bout."
-
-👍 Pensez à liker, commenter et partager cette vidéo !
-
-🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
-      <channelTitle>Eric Coquerel</channelTitle>
-      <videoId>qDWvozflrSA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/qDWvozflrSA/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
