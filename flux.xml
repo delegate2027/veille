@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 03:01:22 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:15:47 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Jordan Bardella sur LCI : « Le danger dans cette élection, c'est la France insoumise ! »</title>
@@ -181,23 +181,6 @@ Jeudi 3 décembre 2026</description>
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>G15sdX-cFdU</videoId>
       <enclosure url="https://i.ytimg.com/vi/G15sdX-cFdU/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Le projet de LFI décrypté | Au cœur de la campagne #6 avec Charles Alloncle et Julien Sanchez</title>
-      <link>https://www.youtube.com/watch?v=g65G0YqQRfo</link>
-      <guid>https://www.youtube.com/watch?v=g65G0YqQRfo</guid>
-      <pubDate>2026-12-03T10:13:35+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-Chaque mercredi, « Au cœur de la campagne » vous fait vivre de l’intérieur la campagne présidentielle de Marine Le Pen. Lancée le 25 octobre à Orléans, cette campagne porte un cap clair : rétablir l’ordre, rendre la parole au peuple et ouvrir la voie de la Renaissance de la France.
-
-Pour ce cinquième épisode, « Le projet de LFI décrypté », Charles Alloncle, député UDR de l’Hérault et porte-parole de campagne, et Julien Sanchez, directeur de campagne de Marine Le Pen, reviennent sur le programme de La France insoumise pour en révéler les dangers.
-
-Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>g65G0YqQRfo</videoId>
-      <enclosure url="https://i.ytimg.com/vi/g65G0YqQRfo/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>JLM 2027 : Allez convaincre vos parents et grands-parents !</title>
@@ -464,6 +447,19 @@ CHAPITRAGE :
       <channelTitle>Gabriel Attal</channelTitle>
       <videoId>1keBITybQ4Y</videoId>
       <enclosure url="https://i.ytimg.com/vi/1keBITybQ4Y/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Réunion publique à Besançon - Sophia Chikirou | Présidentielle 2027</title>
+      <link>https://www.youtube.com/watch?v=rOnZ8IZcArc</link>
+      <guid>https://www.youtube.com/watch?v=rOnZ8IZcArc</guid>
+      <pubDate>2026-12-02T07:30:16+00:00</pubDate>
+      <author>SOPHIA CHIKIROU</author>
+      <description>Retrouvez l’intervention complète de Sophia Chikirou, députée de Paris, lors du meeting de soutien à la candidature de Jean-Luc Mélenchon à l’élection présidentielle de 2027, organisé à Besançon le 1er décembre 2026.
+
+Aux côtés de Séverine Véziès, Bally Bagayoko et Mathilde Panot, elle revient sur les enjeux politiques du moment et les perspectives de la mobilisation autour de l’Avenir en commun.</description>
+      <channelTitle>SOPHIA CHIKIROU</channelTitle>
+      <videoId>rOnZ8IZcArc</videoId>
+      <enclosure url="https://i.ytimg.com/vi/rOnZ8IZcArc/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
