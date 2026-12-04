@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 10:01:38 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:15:43 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Mon intervention lors de la table ronde sur le service public</title>
+      <link>https://www.youtube.com/watch?v=rO3-MlauLp4</link>
+      <guid>https://www.youtube.com/watch?v=rO3-MlauLp4</guid>
+      <pubDate>2026-12-04T10:03:36+00:00</pubDate>
+      <author>Ugo Bernalicis</author>
+      <description>Retrouvez l’intégralité de mon intervention lors de la table ronde organisée à l’Assemblée nationale par ma camarade Danièle Obono, à l’occasion du festival « Vive les services publics ! ».
+
+Suivez Ugo Bernalicis sur :
+👉 Facebook : https://www.facebook.com/ugobernalicis
+👉 Twitter : https://twitter.com/Ugobernalicis
+👉 Instagram : https://www.instagram.com/ugo_bernalicis/
+👉 YouTube : https://youtube.com/c/UgoBernalicisofficiel
+👉 Twitch : https://www.twitch.tv/deputwitch/
+👉 Telegram : https://t.me/ub_actu
+👉 Son blog : https://www.ugobernalicis.fr</description>
+      <channelTitle>Ugo Bernalicis</channelTitle>
+      <videoId>rO3-MlauLp4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/rO3-MlauLp4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Le racisme tue. La violence des propos ouvre la voie à la violence des actes | Jean-Noël Barrot</title>
       <link>https://www.youtube.com/watch?v=1EJZdAtzn1A</link>
@@ -463,18 +483,6 @@ Mes réseaux sociaux
       <channelTitle>Danièle Obono</channelTitle>
       <videoId>3KqM8j_5bNc</videoId>
       <enclosure url="https://i.ytimg.com/vi/3KqM8j_5bNc/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ensemble, prenons un temps d'avance. 🇫🇷</title>
-      <link>https://www.youtube.com/watch?v=LDaARPG9CWY</link>
-      <guid>https://www.youtube.com/watch?v=LDaARPG9CWY</guid>
-      <pubDate>2026-12-02T10:36:20+00:00</pubDate>
-      <author>Gabriel Attal</author>
-      <description>Ensemble, prenons un temps d'avance. 🇫🇷
-Rendez-vous sur https://attalpresident.fr/</description>
-      <channelTitle>Gabriel Attal</channelTitle>
-      <videoId>LDaARPG9CWY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/LDaARPG9CWY/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
