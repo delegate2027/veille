@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 05 Dec 2026 17:45:51 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:01:09 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>📽️ VIVE « La Sociale » !</title>
+      <link>https://www.youtube.com/watch?v=X9c6-_uTV_U</link>
+      <guid>https://www.youtube.com/watch?v=X9c6-_uTV_U</guid>
+      <pubDate>2026-12-05T17:52:42+00:00</pubDate>
+      <author>Danièle Obono</author>
+      <description>Débat suite à la projection du film « La Sociale » de Gilles Perret, organisé samedi 28 novembre 2026 par Danièle Obono à l'occasion du festival « Vive les services publics », avec Olivier Milleron, médécin, et Hélène Quéau, directrice de la mission France d’Action contre la faim
+
+---
+Mes réseaux sociaux
+➡️ X : https://x.com/DanieleObono
+➡️ Instagram : https://www.instagram.com/deputee_obono
+➡️ Facebook : https://www.facebook.com/DanieleObono
+➡️ Bluesky : https://bsky.app/profile/danieleobono.bsky.social
+➡️ Threads : https://www.threads.com/@deputee_obono
+➡️ TikTok : https://www.tiktok.com/@danieleobono
+➡️ Telegram : https://t.me/DeputeeObono</description>
+      <channelTitle>Danièle Obono</channelTitle>
+      <videoId>X9c6-_uTV_U</videoId>
+      <enclosure url="https://i.ytimg.com/vi/X9c6-_uTV_U/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Jordan Bardella sur BFM : « Il y a ici en Guadeloupe une explosion de l'insécurité ! »</title>
       <link>https://www.youtube.com/watch?v=1M7EczwTZtk</link>
@@ -534,32 +555,6 @@ Suivez Ugo Bernalicis sur :
       <channelTitle>Ugo Bernalicis</channelTitle>
       <videoId>rO3-MlauLp4</videoId>
       <enclosure url="https://i.ytimg.com/vi/rO3-MlauLp4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Le racisme tue. La violence des propos ouvre la voie à la violence des actes | Jean-Noël Barrot</title>
-      <link>https://www.youtube.com/watch?v=1EJZdAtzn1A</link>
-      <guid>https://www.youtube.com/watch?v=1EJZdAtzn1A</guid>
-      <pubDate>2026-12-04T09:23:17+00:00</pubDate>
-      <author>MoDem</author>
-      <description>Le racisme tue. La violence des propos ouvre la voie à la violence des actes | Jean-Noël Barrot
-
-Notre ministre de l'Europe et des Affaires étrangères et vice-président, Jean-Noël Barrot, était l'invité d'Apolline de Malherbe sur BFMTV et RMC ce vendredi 4 décembre.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/dans-les-medias/jean-noel-barrot-la-violence-des-propos-ouvre-la-voie-la-violence-des-actes-video
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>1EJZdAtzn1A</videoId>
-      <enclosure url="https://i.ytimg.com/vi/1EJZdAtzn1A/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
