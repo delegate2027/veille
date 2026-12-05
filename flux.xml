@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 05 Dec 2026 08:01:06 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:15:55 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Nos propositions face à la crise du jeu vidéo</title>
+      <link>https://www.youtube.com/watch?v=fRVcOb31KS4</link>
+      <guid>https://www.youtube.com/watch?v=fRVcOb31KS4</guid>
+      <pubDate>2026-12-05T08:00:03+00:00</pubDate>
+      <author>Ugo Bernalicis</author>
+      <description>Nos propositions face à la crise du jeu vidéo
+
+Retrouvez un extrait de mon intervention aux Game Changers Awards 2026, aux côtés de ma camarade Nadège Abomangoli. J’y présente les solutions que nous portons à La France insoumise pour répondre à la crise du secteur.
+
+Merci à l’association Afrogameuses pour l’invitation et à Jennifer Lufau pour avoir animé les échanges.</description>
+      <channelTitle>Ugo Bernalicis</channelTitle>
+      <videoId>fRVcOb31KS4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/fRVcOb31KS4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Mélenchon : la semaine de tous les records</title>
       <link>https://www.youtube.com/watch?v=1cf3zjMxfc0</link>
@@ -539,25 +554,6 @@ Dimanche 6 décembre, je vous donne rendez-vous à Avion, dans le Pas-de-Calais,
       <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
       <videoId>YvQpUWzmxqI</videoId>
       <enclosure url="https://i.ytimg.com/vi/YvQpUWzmxqI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Incendie de la mairie : audition du préfet de la Haute-Vienne et du maire de Limoges.</title>
-      <link>https://www.youtube.com/watch?v=jkYHa6B9GFA</link>
-      <guid>https://www.youtube.com/watch?v=jkYHa6B9GFA</guid>
-      <pubDate>2026-12-03T20:51:52+00:00</pubDate>
-      <author>DAMIEN MAUDET</author>
-      <description>Ce 3 décembre 2026, la commission d’enquête parlementaire sur « les événements du 17 octobre » a auditionné M. Maurice Barate, préfet de la Haute-Vienne, et M. Guillaume Guérin, maire de Limoges.
-
-Ces auditions devaient nous permettre de comprendre le déroulement de la journée du 17 octobre et les circonstances dans lesquelles de tels événements, notamment l’incendie de la mairie de Limoges, ont pu se produire.
-
-À l’issue de trois heures d’audition, le constat est le suivant : le préfet comme le maire avaient connaissance des risques qui pouvaient peser sur la ville et l’hôtel de ville, mais ces risques ne semblent pas avoir été suffisamment anticipés.
-
-Le préfet a fait état de sa connaissance des risques, tandis que le maire a évoqué les menaces qui pesaient sur l’hôtel de ville. Pour autant, les dispositifs déployés ne semblent pas avoir été à la hauteur des risques identifiés. Dans le même temps, les deux personnes auditionnées n’ont apporté aucun élément de preuve permettant d’établir une éventuelle « préméditation » de ces actes.
-
-Ces auditions laissent donc penser qu’à Limoges, comme ailleurs en France, il y a eu un grave manque d’anticipation, dont notre ville a payé le plus lourd tribut.</description>
-      <channelTitle>DAMIEN MAUDET</channelTitle>
-      <videoId>jkYHa6B9GFA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/jkYHa6B9GFA/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
