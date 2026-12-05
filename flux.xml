@@ -4,8 +4,55 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 23:45:49 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:01:18 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>IA : « Il faut aussi apprendre à penser sans elle. » | Édouard Philippe</title>
+      <link>https://www.youtube.com/watch?v=a3yQIguDp1A</link>
+      <guid>https://www.youtube.com/watch?v=a3yQIguDp1A</guid>
+      <pubDate>2026-12-05T00:00:57+00:00</pubDate>
+      <author>Edouard Philippe</author>
+      <description>Édouard Philippe débattait de l'intelligence artificielle avec Marine Le Pen, Bruno Retailleau, Gabriel Attal et Raphaël Glucksmann.
+
+Pour lui, le danger pour l'emploi, ce n'est pas tant l'IA que le retard dans l'IA. Il faut en développer l'usage partout, à l'école, dans l'enseignement supérieur et dans l'entreprise, sans renoncer à apprendre à raisonner : on est bon avec l'IA quand on est bon sans l'IA.
+
+Il défend une retraite par capitalisation pour que l'épargne française finance des entreprises françaises, et pas le capital américain. Il veut des data centers plus petits et mieux répartis sur le territoire, en s'appuyant sur notre électricité abondante et décarbonée. Il plaide aussi pour une Europe capable de tenir tête aux États-Unis et à la Chine.
+
+« La transformation qu'on est en train de connaître est vertigineuse. »
+
+0:00 Introduction
+1:28 L'IA va-t-elle supprimer nos emplois ?
+7:14 Faut-il enseigner l'IA dès l'école ?
+17:04 L'IA dans l'État et la fonction publique
+27:11 Faut-il faire cotiser l'IA ?
+31:14 Capitalisation : que l'épargne française finance la France
+38:06 Comment financer nos champions de l'IA ?
+42:30 Plus ou moins d'Europe ?
+54:40 Data centers et puissance de calcul
+1:01:12 Faut-il moins réguler pour innover ?
+1:04:33 Bulle de l'IA et cybersécurité
+1:19:19 Puces et guerre commerciale avec les États-Unis
+1:26:31 TikTok, ingérences et rapport de force
+1:38:02 Reconnaissance faciale et sécurité
+1:42:35 Les conclusions des candidats
+
+#ÉdouardPhilippe #IntelligenceArtificielle #Présidentielle2027
+
+---
+Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux sociaux !
+
+→ Twitter : https://x.com/Avec_Edouard
+→ Facebook : https://www.facebook.com/share/1Eciiy77ca/?mibextid=wwXIfr
+→ Instagram : https://www.instagram.com/avecedouard?igsh=MTUweWc3M2M4a2Nneg%3D%3D&amp;amp;utm_source=qr
+→ Linkedin : https://www.linkedin.com/company/avecedouard
+→ YouTube : https://www.youtube.com/@AvecEdouard
+→ TikTok : https://www.tiktok.com/@avec_edouard
+→ Telegram : https://t.me/HorizonsOff
+→ WhatsApp : https://whatsapp.com/channel/0029Vb2lsUl1XquO5oXP803R</description>
+      <channelTitle>Edouard Philippe</channelTitle>
+      <videoId>a3yQIguDp1A</videoId>
+      <enclosure url="https://i.ytimg.com/vi/a3yQIguDp1A/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Conférence de presse pour l'arrestation d'Andreas Malm</title>
       <link>https://www.youtube.com/watch?v=6dSQFNj3JGY</link>
@@ -485,17 +532,6 @@ Ces auditions laissent donc penser qu’à Limoges, comme ailleurs en France, il
       <channelTitle>DAMIEN MAUDET</channelTitle>
       <videoId>jkYHa6B9GFA</videoId>
       <enclosure url="https://i.ytimg.com/vi/jkYHa6B9GFA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cinq ans de France 2030.</title>
-      <link>https://www.youtube.com/watch?v=q14MnOaS9z8</link>
-      <guid>https://www.youtube.com/watch?v=q14MnOaS9z8</guid>
-      <pubDate>2026-12-03T19:10:02+00:00</pubDate>
-      <author>Emmanuel Macron</author>
-      <description>France 2030 : un plan à 54 milliards d’euros, cinq ans d’investissement, de recherche, d’innovation et de projets.</description>
-      <channelTitle>Emmanuel Macron</channelTitle>
-      <videoId>q14MnOaS9z8</videoId>
-      <enclosure url="https://i.ytimg.com/vi/q14MnOaS9z8/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
