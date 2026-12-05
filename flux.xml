@@ -4,8 +4,38 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 05 Dec 2026 17:01:37 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:15:50 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Anasse 2027 : dans les coulisses du MEETING de lancement à Paris ! I Reportage</title>
+      <link>https://www.youtube.com/watch?v=Op3AMGUMnCE</link>
+      <guid>https://www.youtube.com/watch?v=Op3AMGUMnCE</guid>
+      <pubDate>2026-12-05T17:04:31+00:00</pubDate>
+      <author>Révolution Permanente</author>
+      <description>Le 21 novembre, Révolution Permanente a réuni 2000 personnes pour son premier meeting de campagne. Les participants en sont ressortis avec beaucoup d’enthousiasme, motivés à rejoindre la campagne et à faire exister une candidature révolutionnaire pour 2027 ! 
+
+Partant du mouvement en cours et de ses défis stratégiques, le meeting a mis au centre l'enjeu d'exprimer les aspirations révolutionnaires de la jeunesse dans la campagne présidentielle, et d'y faire peser la capacité de la nouvelle classe ouvrière à transformer la société. La question de la lutte contre l'extrême-droite et des limites des projets de la gauche institutionnelle ont été au coeur des discours.
+
+Retour sur la journée du 21 novembre : sur scène et dans les coulisses du grand meeting révolutionnaire Anasse 2027.
+
+➡️ Rejoignez les comités de campagne d'Anasse Kazib 2027 : anasse2027.fr
+
+Abonnez-vous à notre chaîne YouTube !
+➡️ Pour nous rejoindre : https://nousrejoindre.revolutionpermanente.fr/
+▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+★ Révolution Permanente, l'information du bon côté de la barricade : http://www.revolutionpermanente.fr/
+
+★ Retrouvez-nous sur les réseaux sociaux :
+▸Facebook ▸ https://www.facebook.com/RevolutionPermanente.fr
+▸Twitter ▸ https://twitter.com/@RevPermanente
+▸Instagram ▸ https://www.instagram.com/revolutionpermanente.fr/
+▸Telegram ▸ https://t.me/revolution_permanente
+▸Tiktok ▸ https://www.tiktok.com/@revpermanente</description>
+      <channelTitle>Révolution Permanente</channelTitle>
+      <videoId>Op3AMGUMnCE</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Op3AMGUMnCE/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Meeting de Jean-Luc Mélenchon au Havre</title>
       <link>https://www.youtube.com/watch?v=G_SLHQgnbGk</link>
@@ -554,25 +584,6 @@ Chapitres :
       <channelTitle>Antoine Léaument</channelTitle>
       <videoId>25g5TR1AlfE</videoId>
       <enclosure url="https://i.ytimg.com/vi/25g5TR1AlfE/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>« Je suis le vote utile pour le monde du travail » | Fabien Roussel au 20h de France 2</title>
-      <link>https://www.youtube.com/watch?v=YvQpUWzmxqI</link>
-      <guid>https://www.youtube.com/watch?v=YvQpUWzmxqI</guid>
-      <pubDate>2026-12-03T21:07:54+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Comment voulez-vous que les ouvriers qui fabriquent nos voitures puissent un jour se les acheter si leurs salaires restent aussi bas ? Au 20h de France 2, puis sur franceinfo, je défends un SMIC à 2 200 € brut et l’indexation des salaires sur les prix. Je veux aussi que les aides publiques aux grands groupes les engagent à produire en France. Et j’explique comment je compte nationaliser TotalEnergies pour reprendre la main sur les prix de l’énergie.
-
-Dimanche 6 décembre, je vous donne rendez-vous à Avion, dans le Pas-de-Calais, pour mon premier meeting de campagne. J’ai choisi le bassin minier, la terre où je suis né, pour parler de la vie chère, des usines qui ferment et m’adresser aussi à celles et ceux qui envisagent de voter RN.
-
-00:00 Pourquoi je lance ma campagne à Avion
-06:01 Présidentielle 2027 : pourquoi je suis candidat
-11:18 Ma lettre aux électeurs du RN et les droits des travailleurs immigrés
-16:05 Réindustrialiser la France et augmenter les salaires
-25:22 Nucléaire, prix de l’énergie et nationalisation de TotalEnergies</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>YvQpUWzmxqI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/YvQpUWzmxqI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
