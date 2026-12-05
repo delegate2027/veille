@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 05 Dec 2026 18:16:00 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:30:59 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🔴 EN DIRECT | Marine Le Pen à Rome avec Darius Rochebin (LCI)</title>
+      <link>https://www.youtube.com/watch?v=UQXaQ-Ox_eE</link>
+      <guid>https://www.youtube.com/watch?v=UQXaQ-Ox_eE</guid>
+      <pubDate>2026-12-05T18:20:08+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description />
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>UQXaQ-Ox_eE</videoId>
+      <enclosure url="https://i.ytimg.com/vi/UQXaQ-Ox_eE/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>📽️ VIVE « La Sociale » !</title>
       <link>https://www.youtube.com/watch?v=X9c6-_uTV_U</link>
@@ -535,26 +546,6 @@ Sur Telegram : https://t.me/gabriel_attal</description>
       <channelTitle>Gabriel Attal</channelTitle>
       <videoId>HuQ7vUhs-QA</videoId>
       <enclosure url="https://i.ytimg.com/vi/HuQ7vUhs-QA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Mon intervention lors de la table ronde sur le service public</title>
-      <link>https://www.youtube.com/watch?v=rO3-MlauLp4</link>
-      <guid>https://www.youtube.com/watch?v=rO3-MlauLp4</guid>
-      <pubDate>2026-12-04T10:03:36+00:00</pubDate>
-      <author>Ugo Bernalicis</author>
-      <description>Retrouvez l’intégralité de mon intervention lors de la table ronde organisée à l’Assemblée nationale par ma camarade Danièle Obono, à l’occasion du festival « Vive les services publics ! ».
-
-Suivez Ugo Bernalicis sur :
-👉 Facebook : https://www.facebook.com/ugobernalicis
-👉 Twitter : https://twitter.com/Ugobernalicis
-👉 Instagram : https://www.instagram.com/ugo_bernalicis/
-👉 YouTube : https://youtube.com/c/UgoBernalicisofficiel
-👉 Twitch : https://www.twitch.tv/deputwitch/
-👉 Telegram : https://t.me/ub_actu
-👉 Son blog : https://www.ugobernalicis.fr</description>
-      <channelTitle>Ugo Bernalicis</channelTitle>
-      <videoId>rO3-MlauLp4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/rO3-MlauLp4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
