@@ -4,8 +4,26 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 06 Dec 2026 08:45:56 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:01:07 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Décaler l'âge de départ à la retraite va créer une société de "vieux pauvres" - Alexis Corbière</title>
+      <link>https://www.youtube.com/watch?v=2D-uZYNEwZk</link>
+      <guid>https://www.youtube.com/watch?v=2D-uZYNEwZk</guid>
+      <pubDate>2026-12-06T08:48:08+00:00</pubDate>
+      <author>Alexis Corbière</author>
+      <description>Le député de l'Après Alexis Corbière était l'invité du Grand Débat du Samedi Soir sur BFMTV, présenté par Marc Fauvel.
+Ils sont revenus sur les thèmes d'actualité suivants :
+- Canon Français
+- Eric Zemmour hué à Reims
+- Affaire Deranque
+- Campagne la plus violente ?
+- Vote à 16 ans
+- Sondages Présidentielle</description>
+      <channelTitle>Alexis Corbière</channelTitle>
+      <videoId>2D-uZYNEwZk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/2D-uZYNEwZk/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lyon est insoumise ! – Discours de Mathilde Panot au meeting de Lyon</title>
       <link>https://www.youtube.com/watch?v=vIKpcz-zSlQ</link>
@@ -535,20 +553,6 @@ La France doit prendre ses responsabilités et s'opposer à cette candidature, e
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>NDVxUJD_i_E</videoId>
       <enclosure url="https://i.ytimg.com/vi/NDVxUJD_i_E/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Retrait-Gonflement des Argiles : mieux indemniser les victimes - mon discours</title>
-      <link>https://www.youtube.com/watch?v=JRmObrWLrC4</link>
-      <guid>https://www.youtube.com/watch?v=JRmObrWLrC4</guid>
-      <pubDate>2026-12-04T10:50:17+00:00</pubDate>
-      <author>Eric Coquerel</author>
-      <description>Retrouvez le discours d’Éric Coquerel le 3 décembre 2026, lors de la niche écologiste et de l’examen de la proposition de loi visant à mieux indemniser les dégâts liés au retrait-gonflement des argiles (RGA).
-
-61 % de l’habitat individuel est exposé à ce risque, soit près de 12 millions de maisons. Avec l’aggravation des sécheresses, les fissures et les dégâts aux habitations vont se multiplier. 
-Face à cette menace, il faut élargir la reconnaissance de l’état de catastrophe naturelle, mieux indemniser les sinistrés et donner à l’État les moyens de les protéger.</description>
-      <channelTitle>Eric Coquerel</channelTitle>
-      <videoId>JRmObrWLrC4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/JRmObrWLrC4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
