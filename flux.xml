@@ -4,8 +4,45 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 06 Dec 2026 13:15:51 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:30:56 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Meeting de Fabien Roussel à Avion</title>
+      <link>https://www.youtube.com/watch?v=8KqPUANypZ0</link>
+      <guid>https://www.youtube.com/watch?v=8KqPUANypZ0</guid>
+      <pubDate>2026-12-06T13:26:36+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>🔴 En direct · Meeting de Fabien Roussel à Avion
+
+Partout en France, on veut pouvoir vivre de son salaire, garder son emploi et trouver un médecin près de chez soi. Cet après-midi, parlons de ce qu’on peut changer ensemble pour y arriver.</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>8KqPUANypZ0</videoId>
+      <enclosure url="https://i.ytimg.com/vi/8KqPUANypZ0/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>GRAND MEETING de Raphaël Glucksmann</title>
+      <link>https://www.youtube.com/watch?v=4LUwfd8vfwU</link>
+      <guid>https://www.youtube.com/watch?v=4LUwfd8vfwU</guid>
+      <pubDate>2026-12-06T13:16:55+00:00</pubDate>
+      <author>PS - Parti socialiste</author>
+      <description>Suivez en direct le meeting de Raphaël Glucksmann sur les grands enjeux dans la course à la présidentielle de 2027.
+
+Quel passage de ce discours vous a le plus marqué ? Dites-le dans le chat ou en commentaire !
+---
+Suivez-nous sur les réseaux sociaux :
+➡️  https://x.com/partisocialiste
+➡️  https://bsky.app/profile/partisocialiste
+➡️    / partisocialiste   
+➡️    / partisocialiste   
+➡️    / partisocialiste  
+➡️  https://t.me/partisocialiste
+➡️  https://whatsapp.com/channel/0029VaDv...
+
+🌹✊ Retrouvez toute notre actualité : https://www.parti-socialiste.fr</description>
+      <channelTitle>PS - Parti socialiste</channelTitle>
+      <videoId>4LUwfd8vfwU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/4LUwfd8vfwU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Décaler l'âge de départ à la retraite va créer une société de "vieux pauvres" - Alexis Corbière</title>
       <link>https://www.youtube.com/watch?v=2D-uZYNEwZk</link>
@@ -507,40 +544,6 @@ La France doit prendre ses responsabilités et s'opposer à cette candidature, e
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>NDVxUJD_i_E</videoId>
       <enclosure url="https://i.ytimg.com/vi/NDVxUJD_i_E/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Retrait-Gonflement des Argiles : mieux indemniser les victimes - mon discours</title>
-      <link>https://www.youtube.com/watch?v=JRmObrWLrC4</link>
-      <guid>https://www.youtube.com/watch?v=JRmObrWLrC4</guid>
-      <pubDate>2026-12-04T10:50:17+00:00</pubDate>
-      <author>Eric Coquerel</author>
-      <description>Retrouvez le discours d’Éric Coquerel le 3 décembre 2026, lors de la niche écologiste et de l’examen de la proposition de loi visant à mieux indemniser les dégâts liés au retrait-gonflement des argiles (RGA).
-
-61 % de l’habitat individuel est exposé à ce risque, soit près de 12 millions de maisons. Avec l’aggravation des sécheresses, les fissures et les dégâts aux habitations vont se multiplier. 
-Face à cette menace, il faut élargir la reconnaissance de l’état de catastrophe naturelle, mieux indemniser les sinistrés et donner à l’État les moyens de les protéger.</description>
-      <channelTitle>Eric Coquerel</channelTitle>
-      <videoId>JRmObrWLrC4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/JRmObrWLrC4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gabriel Attal au Grand Oral du Tourisme</title>
-      <link>https://www.youtube.com/watch?v=HuQ7vUhs-QA</link>
-      <guid>https://www.youtube.com/watch?v=HuQ7vUhs-QA</guid>
-      <pubDate>2026-12-04T10:36:49+00:00</pubDate>
-      <author>Gabriel Attal</author>
-      <description>Suivez l'action de Gabriel Attal sur les réseaux sociaux : 
-
-Facebook :   https://www.facebook.com/GabrielAttal
-Instagram : https://www.instagram.com/gabrielattal/
-TikTok : https://www.tiktok.com/@gabriel_attal
-X : https://x.com/GabrielAttal
-Sur WhatsApp : https://whatsapp.com/channel/0029VaEH...
-Sur Linkedin : https://www.linkedin.com/in/gabrielattal/
-Sur Threads : https://www.threads.com/@gabrielattal
-Sur Telegram : https://t.me/gabriel_attal</description>
-      <channelTitle>Gabriel Attal</channelTitle>
-      <videoId>HuQ7vUhs-QA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/HuQ7vUhs-QA/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
