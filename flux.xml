@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 06 Dec 2026 18:31:15 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:45:48 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>En campagne #6 : Grève générale ! – L'édito de Mathilde Panot.</title>
+      <link>https://www.youtube.com/watch?v=p2_Fqrrxd-M</link>
+      <guid>https://www.youtube.com/watch?v=p2_Fqrrxd-M</guid>
+      <pubDate>2026-12-06T18:31:37+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/live/EsSV4DNVx9w</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>p2_Fqrrxd-M</videoId>
+      <enclosure url="https://i.ytimg.com/vi/p2_Fqrrxd-M/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>GRAND MEETING de Raphaël Glucksmann</title>
       <link>https://www.youtube.com/watch?v=EzNfR7bHND8</link>
@@ -587,25 +598,6 @@ Julie Laernoes défendait notre texte visant à adapter les critères de reconna
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>YXTUi1JmYIo</videoId>
       <enclosure url="https://i.ytimg.com/vi/YXTUi1JmYIo/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bruno Retailleau veut en finir avec la bureaucratie - Débat BFM</title>
-      <link>https://www.youtube.com/watch?v=I1IIrk0l_iY</link>
-      <guid>https://www.youtube.com/watch?v=I1IIrk0l_iY</guid>
-      <pubDate>2026-12-04T16:12:29+00:00</pubDate>
-      <author>Bruno Retailleau</author>
-      <description>Comment faire émerger des champions français de l’intelligence artificielle et transformer en profondeur notre administration ?
-
-À l’occasion du sommet Adopt AI au Grand Palais, Bruno Retailleau présente ses propositions lors d’un débat diffusé sur BFMTV.
-
-Financement des entreprises françaises, allègement des contraintes réglementaires européennes, souveraineté technologique et modernisation de l’État : Bruno Retailleau expose sa vision de l’intelligence artificielle.
-
-Il estime notamment que l’IA pourrait permettre de supprimer 150 000 postes de fonctionnaires et de redéployer 150 000 agents publics sur le terrain, en les libérant des tâches administratives.
-
-Retrouvez son intervention face à Édouard Philippe, Marine Le Pen, Gabriel Attal et Raphaël Glucksmann.</description>
-      <channelTitle>Bruno Retailleau</channelTitle>
-      <videoId>I1IIrk0l_iY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/I1IIrk0l_iY/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
