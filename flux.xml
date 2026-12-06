@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 06 Dec 2026 16:01:08 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:15:51 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🔴 EN DIRECT | Meeting de Lyon</title>
+      <link>https://www.youtube.com/watch?v=q-xGVHW5mRM</link>
+      <guid>https://www.youtube.com/watch?v=q-xGVHW5mRM</guid>
+      <pubDate>2026-12-06T15:54:14+00:00</pubDate>
+      <author>David Lisnard</author>
+      <description>Suivez en direct le meeting de David Lisnard à Lyon</description>
+      <channelTitle>David Lisnard</channelTitle>
+      <videoId>q-xGVHW5mRM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/q-xGVHW5mRM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Meeting de Fabien Roussel à Avion</title>
       <link>https://www.youtube.com/watch?v=8KqPUANypZ0</link>
@@ -586,21 +597,6 @@ Juste avant le gong de minuit, notre députée Christine Arrighi a pu présenter
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>Wyfo0qlu-U4</videoId>
       <enclosure url="https://i.ytimg.com/vi/Wyfo0qlu-U4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gabriel Attal | Je débats sur l'IA face à Le Pen, Glucksmann, Philippe et Retailleau.</title>
-      <link>https://www.youtube.com/watch?v=qGaabFkthY8</link>
-      <guid>https://www.youtube.com/watch?v=qGaabFkthY8</guid>
-      <pubDate>2026-12-04T15:32:25+00:00</pubDate>
-      <author>Gabriel Attal</author>
-      <description>L'IA transforme le travail, l'École et notre souveraineté. Gabriel Attal en a fait l'un des 4 chantiers capitaux de son projet.
-
-Cet après-midi, en direct du sommet Adopt AI, il débat face à Marine Le Pen, Raphaël Glucksmann, Édouard Philippe et Bruno Retailleau.
-
-Vous aussi rejoignez la dynamique sur attalpresident.fr</description>
-      <channelTitle>Gabriel Attal</channelTitle>
-      <videoId>qGaabFkthY8</videoId>
-      <enclosure url="https://i.ytimg.com/vi/qGaabFkthY8/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
