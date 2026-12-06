@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 06 Dec 2026 15:31:37 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:45:39 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Meeting de Fabien Roussel à Avion</title>
+      <link>https://www.youtube.com/watch?v=8KqPUANypZ0</link>
+      <guid>https://www.youtube.com/watch?v=8KqPUANypZ0</guid>
+      <pubDate>2026-12-06T15:45:26+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>🔴 En direct · Meeting de Fabien Roussel à Avion
+
+Partout en France, on veut pouvoir vivre de son salaire, garder son emploi et trouver un médecin près de chez soi. Cet après-midi, parlons de ce qu’on peut changer ensemble pour y arriver.</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>8KqPUANypZ0</videoId>
+      <enclosure url="https://i.ytimg.com/vi/8KqPUANypZ0/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>ANASSE KAZIB à TOULOUSE, pour porter une candidature OUVRIÈRE et RÉVOLUTIONNAIRE en 2027 !</title>
       <link>https://www.youtube.com/watch?v=S4Pt2_QMwhs</link>
@@ -128,19 +141,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Edouard Philippe</channelTitle>
       <videoId>3vjVL2M7PEs</videoId>
       <enclosure url="https://i.ytimg.com/vi/3vjVL2M7PEs/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Meeting de Fabien Roussel à Avion</title>
-      <link>https://www.youtube.com/watch?v=8KqPUANypZ0</link>
-      <guid>https://www.youtube.com/watch?v=8KqPUANypZ0</guid>
-      <pubDate>2026-12-06T13:26:36+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>🔴 En direct · Meeting de Fabien Roussel à Avion
-
-Partout en France, on veut pouvoir vivre de son salaire, garder son emploi et trouver un médecin près de chez soi. Cet après-midi, parlons de ce qu’on peut changer ensemble pour y arriver.</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>8KqPUANypZ0</videoId>
-      <enclosure url="https://i.ytimg.com/vi/8KqPUANypZ0/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>GRAND MEETING de Raphaël Glucksmann</title>
