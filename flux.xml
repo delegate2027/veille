@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 06 Dec 2026 22:16:26 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:30:57 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>En campagne #6 : Grève générale ! – L'édito de Mathilde Panot.</title>
@@ -16,6 +16,54 @@
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>p2_Fqrrxd-M</videoId>
       <enclosure url="https://i.ytimg.com/vi/p2_Fqrrxd-M/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>GRAND MEETING de Raphaël Glucksmann</title>
+      <link>https://www.youtube.com/watch?v=EzNfR7bHND8</link>
+      <guid>https://www.youtube.com/watch?v=EzNfR7bHND8</guid>
+      <pubDate>2026-12-06T16:22:24+00:00</pubDate>
+      <author>PS - Parti socialiste</author>
+      <description>Suivez en direct le meeting de Raphaël Glucksmann sur les grands enjeux dans la course à la présidentielle de 2027.
+
+Quel passage de ce discours vous a le plus marqué ? Dites-le dans le chat ou en commentaire !
+---
+Suivez-nous sur les réseaux sociaux :
+➡️  https://x.com/partisocialiste
+➡️  https://bsky.app/profile/partisocialiste
+➡️    / partisocialiste   
+➡️    / partisocialiste   
+➡️    / partisocialiste  
+➡️  https://t.me/partisocialiste
+➡️  https://whatsapp.com/channel/0029VaDv...
+
+🌹✊ Retrouvez toute notre actualité : https://www.parti-socialiste.fr</description>
+      <channelTitle>PS - Parti socialiste</channelTitle>
+      <videoId>EzNfR7bHND8</videoId>
+      <enclosure url="https://i.ytimg.com/vi/EzNfR7bHND8/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>GRAND MEETING de Raphaël Glucksmann</title>
+      <link>https://www.youtube.com/watch?v=4LUwfd8vfwU</link>
+      <guid>https://www.youtube.com/watch?v=4LUwfd8vfwU</guid>
+      <pubDate>2026-12-06T16:22:15+00:00</pubDate>
+      <author>PS - Parti socialiste</author>
+      <description>Suivez en direct le meeting de Raphaël Glucksmann sur les grands enjeux dans la course à la présidentielle de 2027.
+
+Quel passage de ce discours vous a le plus marqué ? Dites-le dans le chat ou en commentaire !
+---
+Suivez-nous sur les réseaux sociaux :
+➡️  https://x.com/partisocialiste
+➡️  https://bsky.app/profile/partisocialiste
+➡️    / partisocialiste   
+➡️    / partisocialiste   
+➡️    / partisocialiste  
+➡️  https://t.me/partisocialiste
+➡️  https://whatsapp.com/channel/0029VaDv...
+
+🌹✊ Retrouvez toute notre actualité : https://www.parti-socialiste.fr</description>
+      <channelTitle>PS - Parti socialiste</channelTitle>
+      <videoId>4LUwfd8vfwU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/4LUwfd8vfwU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>🔴 EN DIRECT | Meeting de Lyon</title>
@@ -550,40 +598,6 @@ Julie Laernoes défendait notre texte visant à adapter les critères de reconna
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>YXTUi1JmYIo</videoId>
       <enclosure url="https://i.ytimg.com/vi/YXTUi1JmYIo/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bruno Retailleau veut en finir avec la bureaucratie - Débat BFM</title>
-      <link>https://www.youtube.com/watch?v=I1IIrk0l_iY</link>
-      <guid>https://www.youtube.com/watch?v=I1IIrk0l_iY</guid>
-      <pubDate>2026-12-04T16:12:29+00:00</pubDate>
-      <author>Bruno Retailleau</author>
-      <description>Comment faire émerger des champions français de l’intelligence artificielle et transformer en profondeur notre administration ?
-
-À l’occasion du sommet Adopt AI au Grand Palais, Bruno Retailleau présente ses propositions lors d’un débat diffusé sur BFMTV.
-
-Financement des entreprises françaises, allègement des contraintes réglementaires européennes, souveraineté technologique et modernisation de l’État : Bruno Retailleau expose sa vision de l’intelligence artificielle.
-
-Il estime notamment que l’IA pourrait permettre de supprimer 150 000 postes de fonctionnaires et de redéployer 150 000 agents publics sur le terrain, en les libérant des tâches administratives.
-
-Retrouvez son intervention face à Édouard Philippe, Marine Le Pen, Gabriel Attal et Raphaël Glucksmann.</description>
-      <channelTitle>Bruno Retailleau</channelTitle>
-      <videoId>I1IIrk0l_iY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/I1IIrk0l_iY/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Christine Arrighi : « Voitures électriques : ce qui manque aux ménages c’est les moyens »</title>
-      <link>https://www.youtube.com/watch?v=Wyfo0qlu-U4</link>
-      <guid>https://www.youtube.com/watch?v=Wyfo0qlu-U4</guid>
-      <pubDate>2026-12-04T16:12:14+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Journée parlementaire du  @Gpe_EcoloSocial  - Jeudi 3 décembre 2026
-
-Juste avant le gong de minuit, notre députée Christine Arrighi a pu présenter sa proposition de loi pour rendre accessibles 1 million de voitures électriques aux ménages modestes.
-
-➡️​ Plus d'infos : https://lc.cx/niche2026</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>Wyfo0qlu-U4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Wyfo0qlu-U4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
