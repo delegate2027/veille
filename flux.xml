@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 07 Dec 2026 13:45:57 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:01:23 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Convainquez partout. En 2027 chaque voix comptera !</title>
@@ -63,6 +63,26 @@ Retrouvez le discours complet de Marine Le Pen lors de la convention Atreju, à 
       <channelTitle>Marine Le Pen</channelTitle>
       <videoId>Cf8Emr8N-nU</videoId>
       <enclosure url="https://i.ytimg.com/vi/Cf8Emr8N-nU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>EN DIRECT | Jordan Bardella est l'invité du JT de France 2 !</title>
+      <link>https://www.youtube.com/watch?v=IsK34z-n3mM</link>
+      <guid>https://www.youtube.com/watch?v=IsK34z-n3mM</guid>
+      <pubDate>2026-12-07T10:46:53+00:00</pubDate>
+      <author>Jordan Bardella</author>
+      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
+
+Suivez-moi sur mes réseaux sociaux ! ⤵️
+🔵 Facebook : https://www.facebook.com/JordanBardella
+📸 Instagram : https://www.instagram.com/jordanbardella/
+🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
+⚫️ X : https://x.com/J_Bardella
+📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
+
+🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
+      <channelTitle>Jordan Bardella</channelTitle>
+      <videoId>IsK34z-n3mM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/IsK34z-n3mM/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Éric Zemmour sur LCP : David Lisnard est le candidat du bloc central</title>
@@ -472,26 +492,6 @@ Mes réseaux sociaux
       <channelTitle>Danièle Obono</channelTitle>
       <videoId>X9c6-_uTV_U</videoId>
       <enclosure url="https://i.ytimg.com/vi/X9c6-_uTV_U/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Jordan Bardella sur BFM : « Il y a ici en Guadeloupe une explosion de l'insécurité ! »</title>
-      <link>https://www.youtube.com/watch?v=1M7EczwTZtk</link>
-      <guid>https://www.youtube.com/watch?v=1M7EczwTZtk</guid>
-      <pubDate>2026-12-05T17:22:45+00:00</pubDate>
-      <author>Jordan Bardella</author>
-      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
-
-Suivez-moi sur mes réseaux sociaux ! ⤵️
-🔵 Facebook : https://www.facebook.com/JordanBardella
-📸 Instagram : https://www.instagram.com/jordanbardella/
-🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
-⚫️ X : https://x.com/J_Bardella
-📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
-
-🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
-      <channelTitle>Jordan Bardella</channelTitle>
-      <videoId>1M7EczwTZtk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/1M7EczwTZtk/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Anasse 2027 : dans les coulisses du MEETING de lancement à Paris ! I Reportage</title>
