@@ -4,8 +4,35 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 07 Dec 2026 07:15:51 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:30:59 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Évasion fiscale : mettons fin à l’opacité des multinationales</title>
+      <link>https://www.youtube.com/watch?v=wwS7Da7gURk</link>
+      <guid>https://www.youtube.com/watch?v=wwS7Da7gURk</guid>
+      <pubDate>2026-12-07T07:30:30+00:00</pubDate>
+      <author>SOPHIA CHIKIROU</author>
+      <description>Pourquoi les multinationales peuvent-elles cacher leurs comptes et échapper à l’impôt sur leur activité réelle en France ?
+
+Sophia Chikirou défend en commission des Affaires européennes la proposition de résolution de notre camarade député insoumis Carlos Martens Bilongo.
+
+Près de quatre rapports fiscaux de grands groupes sur dix sont incomplets. En cause notamment : la clause de sauvegarde défendue par le gouvernement français lors des négociations européennes, qui permet aux multinationales de dissimuler pendant cinq ans les chiffres qu’elles jugent « sensibles ».
+
+Cette opacité doit prendre fin. Nous défendons une véritable transparence fiscale : publication des comptes pays par pays, déclaration des flux financiers internes et des aides publiques perçues, et sanctions à la hauteur du chiffre d’affaires mondial des groupes.
+
+Mille milliards de dollars de profits sont déplacés vers les paradis fiscaux en une seule année. Il est temps que les multinationales paient leurs impôts là où elles réalisent réellement leurs activités.
+
+______
+Pour suivre mes prochaines interventions : 
+Twitter : https://x.com/chikirouparis
+Instagram :   / sophia.chikirou  
+Facebook :   / sophiachikirouparis  
+TikTok :   / sophiachikirou  
+Telegram : @sophiachikirouParis</description>
+      <channelTitle>SOPHIA CHIKIROU</channelTitle>
+      <videoId>wwS7Da7gURk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/wwS7Da7gURk/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>En campagne #6 : Grève générale ! – L'édito de Mathilde Panot.</title>
       <link>https://www.youtube.com/watch?v=p2_Fqrrxd-M</link>
@@ -583,21 +610,6 @@ La présidente du groupe Écologiste et Social Cyrielle Chatelain adresse son di
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>P_QVbJz4BL0</videoId>
       <enclosure url="https://i.ytimg.com/vi/P_QVbJz4BL0/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Julie Laernoes : « Nous sommes face à une véritable bombe à retardement climatique ! »</title>
-      <link>https://www.youtube.com/watch?v=YXTUi1JmYIo</link>
-      <guid>https://www.youtube.com/watch?v=YXTUi1JmYIo</guid>
-      <pubDate>2026-12-04T16:25:08+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Journée parlementaire du  @Gpe_EcoloSocial  - Jeudi 3 décembre 2026
-
-Julie Laernoes défendait notre texte visant à adapter les critères de reconnaissance et d'indemnisation des sinistres liés au retrait-gonflement des argiles (RGA). Plus de 12 millions de maisons en France sont concernées et 6 foyers sur 10 pourraient voir leur habitation se fissurer. Le RGA est une conséquence directe du dérèglement climatique (sécheresses, variations d'humidité, écarts de températures, etc.) et il est grand temps d'adapter notre système d'indemnisation !
-
-➡️​ Plus d'infos : https://lc.cx/niche2026</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>YXTUi1JmYIo</videoId>
-      <enclosure url="https://i.ytimg.com/vi/YXTUi1JmYIo/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
