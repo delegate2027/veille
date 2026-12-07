@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 07 Dec 2026 21:01:43 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:15:45 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>EN DIRECT | Jordan Bardella est l'invité du JT de France 2 !</title>
@@ -128,26 +128,6 @@ Au programme :
       <channelTitle>Rassemblement National</channelTitle>
       <videoId>8I4PvZ3y-SU</videoId>
       <enclosure url="https://i.ytimg.com/vi/8I4PvZ3y-SU/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>EN DIRECT | Jordan Bardella est l'invité du JT de France 2 !</title>
-      <link>https://www.youtube.com/watch?v=IsK34z-n3mM</link>
-      <guid>https://www.youtube.com/watch?v=IsK34z-n3mM</guid>
-      <pubDate>2026-12-07T10:46:53+00:00</pubDate>
-      <author>Jordan Bardella</author>
-      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
-
-Suivez-moi sur mes réseaux sociaux ! ⤵️
-🔵 Facebook : https://www.facebook.com/JordanBardella
-📸 Instagram : https://www.instagram.com/jordanbardella/
-🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
-⚫️ X : https://x.com/J_Bardella
-📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
-
-🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
-      <channelTitle>Jordan Bardella</channelTitle>
-      <videoId>IsK34z-n3mM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/IsK34z-n3mM/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Éric Zemmour sur LCP : David Lisnard est le candidat du bloc central</title>
@@ -507,6 +487,24 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Edouard Philippe</channelTitle>
       <videoId>3vjVL2M7PEs</videoId>
       <enclosure url="https://i.ytimg.com/vi/3vjVL2M7PEs/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Décaler l'âge de départ à la retraite va créer une société de "vieux pauvres" - Alexis Corbière</title>
+      <link>https://www.youtube.com/watch?v=2D-uZYNEwZk</link>
+      <guid>https://www.youtube.com/watch?v=2D-uZYNEwZk</guid>
+      <pubDate>2026-12-06T08:48:08+00:00</pubDate>
+      <author>Alexis Corbière</author>
+      <description>Le député de l'Après Alexis Corbière était l'invité du Grand Débat du Samedi Soir sur BFMTV, présenté par Marc Fauvel.
+Ils sont revenus sur les thèmes d'actualité suivants :
+- Canon Français
+- Eric Zemmour hué à Reims
+- Affaire Deranque
+- Campagne la plus violente ?
+- Vote à 16 ans
+- Sondages Présidentielle</description>
+      <channelTitle>Alexis Corbière</channelTitle>
+      <videoId>2D-uZYNEwZk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/2D-uZYNEwZk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
