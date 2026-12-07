@@ -4,8 +4,27 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 07 Dec 2026 08:01:28 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:15:59 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Vie chère : indexer tous les salaires sur l’inflation | Fabien Roussel face à Apolline de Malherbe</title>
+      <link>https://www.youtube.com/watch?v=PtFPKVy-l5A</link>
+      <guid>https://www.youtube.com/watch?v=PtFPKVy-l5A</guid>
+      <pubDate>2026-12-07T08:06:47+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>Au lendemain de son meeting à Avion, Fabien Roussel était l’invité d’Apolline de Malherbe ce lundi 7 décembre sur BFMTV et RMC. Pour que les salaires suivent enfin les prix, il propose de porter le SMIC à 2 200 € brut et d’indexer tous les salaires sur l’inflation.
+
+Comment faire baisser les factures d’électricité ? Pourquoi nationaliser ArcelorMittal ? Le candidat communiste à la présidentielle défend ses propositions pour l’énergie et l’industrie. Il explique aussi son opposition au budget de la Sécurité sociale et revient sur les électeurs que la gauche doit reconquérir pour battre l’extrême droite.
+
+00:00 Après Avion, priorité aux salaires et à la lutte contre la vie chère
+04:33 Factures d’énergie, nucléaire et nationalisation d’ArcelorMittal
+09:03 Budget de la Sécurité sociale : qui va payer ?
+11:51 Présidentielle : comment la gauche peut-elle reconquérir des électeurs ?
+17:20 Rencontre avec les responsables religieux et débat sur les banquets du Canon français</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>PtFPKVy-l5A</videoId>
+      <enclosure url="https://i.ytimg.com/vi/PtFPKVy-l5A/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Évasion fiscale : mettons fin à l’opacité des multinationales</title>
       <link>https://www.youtube.com/watch?v=wwS7Da7gURk</link>
@@ -595,21 +614,6 @@ Abonnez-vous à notre chaîne YouTube !
       <channelTitle>Révolution Permanente</channelTitle>
       <videoId>ebT0Cu8TIqA</videoId>
       <enclosure url="https://i.ytimg.com/vi/ebT0Cu8TIqA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cyrielle Chatelain : « Nos colères, nos espoirs, organisés, sont une force »</title>
-      <link>https://www.youtube.com/watch?v=P_QVbJz4BL0</link>
-      <guid>https://www.youtube.com/watch?v=P_QVbJz4BL0</guid>
-      <pubDate>2026-12-04T16:47:39+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Journée parlementaire du  @Gpe_EcoloSocial  - Jeudi 3 décembre 2026
-
-La présidente du groupe Écologiste et Social Cyrielle Chatelain adresse son discours de clôture à l'issus de la journée parlementaire.
-
-➡️​ Plus d'infos : https://lc.cx/niche2026</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>P_QVbJz4BL0</videoId>
-      <enclosure url="https://i.ytimg.com/vi/P_QVbJz4BL0/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
