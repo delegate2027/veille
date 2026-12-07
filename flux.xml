@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 07 Dec 2026 15:45:59 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:01:49 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>J'étais en débat sur LCP pour parler du bilan des mobilisations lycéennes</title>
+      <link>https://www.youtube.com/watch?v=69Z9Z-xa3DU</link>
+      <guid>https://www.youtube.com/watch?v=69Z9Z-xa3DU</guid>
+      <pubDate>2026-12-07T15:56:12+00:00</pubDate>
+      <author>Aurélie Trouvé - Députée</author>
+      <description />
+      <channelTitle>Aurélie Trouvé - Députée</channelTitle>
+      <videoId>69Z9Z-xa3DU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/69Z9Z-xa3DU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nous allons gagner ! Le système a peur.</title>
       <link>https://www.youtube.com/watch?v=mEYCaurusUE</link>
@@ -494,17 +505,6 @@ Ils sont revenus sur les thèmes d'actualité suivants :
       <channelTitle>Alexis Corbière</channelTitle>
       <videoId>2D-uZYNEwZk</videoId>
       <enclosure url="https://i.ytimg.com/vi/2D-uZYNEwZk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Lyon est insoumise ! – Discours de Mathilde Panot au meeting de Lyon</title>
-      <link>https://www.youtube.com/watch?v=vIKpcz-zSlQ</link>
-      <guid>https://www.youtube.com/watch?v=vIKpcz-zSlQ</guid>
-      <pubDate>2026-12-06T08:00:38+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Revivez le discours de Mathilde Panot au meeting de Lyon, le 4 décembre 2026.</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>vIKpcz-zSlQ</videoId>
-      <enclosure url="https://i.ytimg.com/vi/vIKpcz-zSlQ/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
