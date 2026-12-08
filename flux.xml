@@ -4,8 +4,53 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 08 Dec 2026 12:31:07 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:45:56 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Crise du logement : 4 millions de logements en 10 ans | Édouard Philippe au congrès de la FNAIM</title>
+      <link>https://www.youtube.com/watch?v=fkHltmRDRFM</link>
+      <guid>https://www.youtube.com/watch?v=fkHltmRDRFM</guid>
+      <pubDate>2026-12-08T12:40:54+00:00</pubDate>
+      <author>Edouard Philippe</author>
+      <description>Édouard Philippe était l'invité du Congrès de l'immobilier FNAIM 2026, au Palais des Congrès de Paris.
+
+Face à la crise du logement, il se fixe un objectif : remettre 4 millions de logements sur le marché en 10 ans, en construisant et en transformant des bureaux en logements. Il propose une vingtaine de zones d'accélération du logement, là où de grands projets l'exigent. Il veut aussi qu'une partie de la TVA perçue lors de la première vente d'un logement neuf revienne à la commune, pour que les maires aient intérêt à construire.
+
+Pour aider les Français à devenir propriétaires, il propose un prêt à taux zéro à chaque enfant supplémentaire et la suppression des frais de notaire pour les moins de 35 ans. Il veut aussi remettre l'immobilier au même rang fiscal que les autres actifs : une flat tax sur les revenus locatifs, et les logements loués à long terme sortis de l'IFI.
+
+Sur les DPE, il le dit clairement : retirer autant de logements du marché en pleine crise du logement, c'est créer une bombe sociale qui frappera d'abord les plus modestes.
+
+0:00 Introduction
+0:56 Propriété, fiscalité, production : son état d'esprit
+2:04 Les objectifs chiffrés sont-ils crédibles ?
+2:26 4 millions de logements en 10 ans
+3:31 Des zones d'accélération du logement
+5:02 Donner aux maires intérêt à construire
+6:01 Logement social et RLS
+7:01 Devenir propriétaire : PTZ et frais de notaire
+9:18 Le logement au Havre
+9:58 DPE : « une bombe sociale »
+12:08 Faut-il encadrer les loyers ?
+13:08 Flat tax et IFI : remettre des logements sur le marché
+14:07 Taxe d'habitation : pas de retour
+15:44 Transmission : faire circuler le capital plus tôt
+
+#ÉdouardPhilippe #Logement #FNAIM
+---
+Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux sociaux !
+
+→ Twitter : https://x.com/Avec_Edouard
+→ Facebook : https://www.facebook.com/share/1Eciiy77ca/?mibextid=wwXIfr
+→ Instagram : https://www.instagram.com/avecedouard?igsh=MTUweWc3M2M4a2Nneg%3D%3D&amp;amp;utm_source=qr
+→ Linkedin : https://www.linkedin.com/company/avecedouard
+→ YouTube : https://www.youtube.com/@AvecEdouard
+→ TikTok : https://www.tiktok.com/@avec_edouard
+→ Telegram : https://t.me/HorizonsOff
+→ WhatsApp : https://whatsapp.com/channel/0029Vb2lsUl1XquO5oXP803R</description>
+      <channelTitle>Edouard Philippe</channelTitle>
+      <videoId>fkHltmRDRFM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/fkHltmRDRFM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Marine Tondelier défend l'encadrement des loyers et l'obligation de rénover les passoires thermiques</title>
       <link>https://www.youtube.com/watch?v=ycPHh-cojdQ</link>
@@ -442,25 +487,6 @@ Maintenant, en route vers le Sénat !</description>
       <channelTitle>Manuel Bompard</channelTitle>
       <videoId>w45uTqRh7LE</videoId>
       <enclosure url="https://i.ytimg.com/vi/w45uTqRh7LE/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Vie chère : indexer tous les salaires sur l’inflation | Fabien Roussel face à Apolline de Malherbe</title>
-      <link>https://www.youtube.com/watch?v=PtFPKVy-l5A</link>
-      <guid>https://www.youtube.com/watch?v=PtFPKVy-l5A</guid>
-      <pubDate>2026-12-07T08:06:47+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Au lendemain de son meeting à Avion, Fabien Roussel était l’invité d’Apolline de Malherbe ce lundi 7 décembre sur BFMTV et RMC. Pour que les salaires suivent enfin les prix, il propose de porter le SMIC à 2 200 € brut et d’indexer tous les salaires sur l’inflation.
-
-Comment faire baisser les factures d’électricité ? Pourquoi nationaliser ArcelorMittal ? Le candidat communiste à la présidentielle défend ses propositions pour l’énergie et l’industrie. Il explique aussi son opposition au budget de la Sécurité sociale et revient sur les électeurs que la gauche doit reconquérir pour battre l’extrême droite.
-
-00:00 Après Avion, priorité aux salaires et à la lutte contre la vie chère
-04:33 Factures d’énergie, nucléaire et nationalisation d’ArcelorMittal
-09:03 Budget de la Sécurité sociale : qui va payer ?
-11:51 Présidentielle : comment la gauche peut-elle reconquérir des électeurs ?
-17:20 Rencontre avec les responsables religieux et débat sur les banquets du Canon français</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>PtFPKVy-l5A</videoId>
-      <enclosure url="https://i.ytimg.com/vi/PtFPKVy-l5A/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
