@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 08 Dec 2026 17:15:52 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:31:01 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Pourquoi les pharmacies ferment ?</title>
+      <link>https://www.youtube.com/watch?v=i8uOoW-FMvg</link>
+      <guid>https://www.youtube.com/watch?v=i8uOoW-FMvg</guid>
+      <pubDate>2026-12-08T17:30:46+00:00</pubDate>
+      <author>DAMIEN MAUDET</author>
+      <description>À l'Assemblée, j'explique pourquoi les pharmacies ferment, mais ça ne plaît pas beaucoup à la droite. 
+
+Dans docteur en pharmacie, il y a docteur. Et il faut arrêter de les prendre uniquement pour des vendeurs de médicaments : il est temps de valoriser le travail de conseil et de prévention des pharmaciens, pour ne plus qu'ils soient uniquement dépendants de la vente de médicaments.</description>
+      <channelTitle>DAMIEN MAUDET</channelTitle>
+      <videoId>i8uOoW-FMvg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/i8uOoW-FMvg/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Sandrine Rousseau : « Les budgets manquent mais pour le nucléaire les milliards coulent à flots.»</title>
       <link>https://www.youtube.com/watch?v=Wvh64H5cXj8</link>
@@ -457,25 +470,6 @@ Youtube : https://www.youtube.com/@Boris_Vallaud</description>
       <channelTitle>BorisVallaud</channelTitle>
       <videoId>jm3jjUkUwxI</videoId>
       <enclosure url="https://i.ytimg.com/vi/jm3jjUkUwxI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Lycées bloqués : assez de laisser sacrifier l’avenir de nos jeunes</title>
-      <link>https://www.youtube.com/watch?v=0-8Fd91IUG0</link>
-      <guid>https://www.youtube.com/watch?v=0-8Fd91IUG0</guid>
-      <pubDate>2026-12-07T09:19:25+00:00</pubDate>
-      <author>François-Xavier Bellamy</author>
-      <description>François-Xavier Bellamy revient sur les grands sujets de l’actualité politique française et européenne :
-
-• Blocages des lycées et des universités : quelles sanctions et quelles mesures attendre des annonces de Sébastien Lecornu ?
-• Budget européen : quels enjeux et quelles priorités pour les prochaines années ?
-• Élection présidentielle : quelle organisation de la primaire et du débat entre les candidats de la droite pour préparer l’alternance ?
-
-Retrouvez l’intégralité de son intervention.
-
-#FrançoisXavierBellamy #Politique #Éducation #Europe #Présidentielle2027</description>
-      <channelTitle>François-Xavier Bellamy</channelTitle>
-      <videoId>0-8Fd91IUG0</videoId>
-      <enclosure url="https://i.ytimg.com/vi/0-8Fd91IUG0/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
