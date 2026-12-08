@@ -4,25 +4,8 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 08 Dec 2026 19:01:12 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:15:45 -0000</lastBuildDate>
     <feedCount>50</feedCount>
-    <item>
-      <title>🔴 Reportage sur la journée du 21 novembre : sur scène et dans les coulisses du grand meeting révolu</title>
-      <link>https://www.youtube.com/watch?v=oOxEr3F1_s4</link>
-      <guid>https://www.youtube.com/watch?v=oOxEr3F1_s4</guid>
-      <pubDate>2026-12-08T19:00:58+00:00</pubDate>
-      <author>Révolution Permanente</author>
-      <description>🔴 Reportage sur la journée du 21 novembre : sur scène et dans les coulisses du grand meeting révolutionnaire pour lancer la campagne Anasse 2027
-
-Le 21 novembre, Révolution Permanente a réuni 2000 personnes pour son premier meeting de campagne. Les participants en sont ressortis avec beaucoup d’enthousiasme, motivés à rejoindre la campagne et à faire exister une candidature révolutionnaire pour 2027 ! 
-
-Révolution Permanente lance des comités de campagne dans tout le pays pour défendre cette perspective, et faire entrer la lutte des classes dans la présidentielle. Rejoignez des comités partout en France !
-
-👉 Retrouve la vidéo complète sur Youtube !</description>
-      <channelTitle>Révolution Permanente</channelTitle>
-      <videoId>oOxEr3F1_s4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/oOxEr3F1_s4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
     <item>
       <title>Macron / Lecornu : Censure !</title>
       <link>https://www.youtube.com/watch?v=sy9Cz6VpiGI</link>
@@ -266,29 +249,6 @@ Un budget qui pénalisera le pouvoir d'achat et aggravera la récession. Nous vo
       <enclosure url="https://i.ytimg.com/vi/kQOI7pUbPoo/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Frais bancaires : cette dérive doit cesser | Marine Le Pen</title>
-      <link>https://www.youtube.com/watch?v=-o7jiXU-g-w</link>
-      <guid>https://www.youtube.com/watch?v=-o7jiXU-g-w</guid>
-      <pubDate>2026-12-08T09:56:09+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-Marine Le Pen s'engage à mettre fin à l'explosion des frais bancaires : « Les frais de tenue de compte ont bondi de plus de 200 % entre 2012 et 2024. Cette dérive doit cesser. »
-
-Ses engagements :
-• Des services bancaires essentiels gratuits
-• L'interdiction des frais abusifs
-• Le droit au petit découvert rétabli
-• Les prestations et les retraites versées le 1er du mois
-• Les frais indûment facturés sanctionnés
-• Les comptes courants rémunérés
-• Le Livret d'épargne populaire proposé automatiquement
-• Le taux d'usure limité sur les petits prêts</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>-o7jiXU-g-w</videoId>
-      <enclosure url="https://i.ytimg.com/vi/-o7jiXU-g-w/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>SÉBASTIEN CHENU est l'invité de BFMTV !</title>
       <link>https://www.youtube.com/watch?v=vsbzHvth3BE</link>
       <guid>https://www.youtube.com/watch?v=vsbzHvth3BE</guid>
@@ -440,6 +400,60 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>mEYCaurusUE</videoId>
       <enclosure url="https://i.ytimg.com/vi/mEYCaurusUE/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Jean-Luc Mélenchon face à la presse présidentielle</title>
+      <link>https://www.youtube.com/watch?v=VsjWaVmzTDk</link>
+      <guid>https://www.youtube.com/watch?v=VsjWaVmzTDk</guid>
+      <pubDate>2026-12-07T12:05:59+00:00</pubDate>
+      <author>JEAN-LUC MÉLENCHON</author>
+      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'un grand oral face à la presse présidentielle, le 7 décembre 2026.
+
+**SUIVEZ-MOI SUR**
+- Twitch : https://www.twitch.tv/jlmelenchon 
+- Tiktok : https://www.tiktok.com/@jlmelenchon  
+- Facebook : https://www.facebook.com/JLMelenchon/ 
+- Twitter :  https://twitter.com/JLMelenchon
+- Instagram : https://www.instagram.com/jlmelenchon/
+- Threads : https://www.threads.net/@jlmelenchon 
+- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
+- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
+      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
+      <videoId>VsjWaVmzTDk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/VsjWaVmzTDk/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Éric Zemmour sur LCP : David Lisnard est le candidat du bloc central</title>
+      <link>https://www.youtube.com/watch?v=pWnSVuHdxpo</link>
+      <guid>https://www.youtube.com/watch?v=pWnSVuHdxpo</guid>
+      <pubDate>2026-12-07T10:40:04+00:00</pubDate>
+      <author>Éric Zemmour</author>
+      <description>Éric Zemmour, candidat à l’élection présidentielle de 2027, était l’invité de LCP et Public Sénat, face à la presse présidentielle.
+
+Face à la presse présidentielle, Eric Zemmour a affirmé son attachement à la liberté de la presse et à la liberté d’expression. Eric Zemmour a aussi renouvelé son souhait de privatiser le service de l’audiovisuel public qui est une organe de propagande de la gauche.
+
+Pour finir, Eric Zemmour a souligné la proximité de David Lisnard avec la macronie et a déclaré qu’il était le candidat du bloc central.
+
+1️⃣ Likez la vidéo, abonnez-vous à ma chaîne YouTube en cliquant sur le bouton « S’abonner », et activez la cloche 🔔 et partagez cette vidéo à vos proches !
+2️⃣ Adhérez à RECONQUÊTE : https://www.parti-reconquete.fr/adhesions
+3️⃣ Faites un don : https://soutien.ericzemmour.fr
+
+#EricZemmour #election #liberté 
+
+📱 Suivez-moi sur les réseaux sociaux : 
+
+Facebook : https://www.facebook.com/ZemmourEric
+Twitter : https://twitter.com/ZemmourEric
+Instagram : https://www.instagram.com/ericzemmour_/
+LinkedIn : https://www.linkedin.com/in/eric-zemmour/
+WhatsApp : https://whatsapp.com/channel/0029Va8tObJE50UnrZc5c13h
+Telegram : https://t.me/EricZemmourOfficiel
+TikTok : https://www.tiktok.com/@zemmour_eric
+
+📖 Commandez la version augmentée de mon livre Le Suicide français : https://www.amazon.fr/suicide-français-Eric-Zemmour/dp/2818507928/ref=tmm_mmp_swatch_0?_encoding=UTF8&amp;amp;dib_tag=se&amp;amp;dib=eyJ2IjoiMSJ9.QHuIbjdvWA2uncNV0zlaju0WXY583mDf7emcwqB7FtL_TfQqKt_3JiXNJnmXYeDkHDQNONHP4dql9KQFUBqy0ISgUqLSQfVDY2JC9H1wi2lW7Zx-fjO5bjcUA7ulUiDh1L07Vr_bKBdea8snGZUWVA.9-Tjg4JBIAkQ_5nt-5pC1aOZRmdEIAt63SW00LnnFaI&amp;amp;qid=1789369244&amp;amp;sr=8-1</description>
+      <channelTitle>Éric Zemmour</channelTitle>
+      <videoId>pWnSVuHdxpo</videoId>
+      <enclosure url="https://i.ytimg.com/vi/pWnSVuHdxpo/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
