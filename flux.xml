@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 08 Dec 2026 14:31:06 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:45:44 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Nucléaire : Sandrine Rousseau alerte suite aux annonces de Macron sur les EPR2</title>
+      <link>https://www.youtube.com/watch?v=SoS6GVWeXhI</link>
+      <guid>https://www.youtube.com/watch?v=SoS6GVWeXhI</guid>
+      <pubDate>2026-12-08T14:44:49+00:00</pubDate>
+      <author>Sandrine Rousseau</author>
+      <description>Question au gouvernement du 8/12/2026</description>
+      <channelTitle>Sandrine Rousseau</channelTitle>
+      <videoId>SoS6GVWeXhI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/SoS6GVWeXhI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Mon discours sur le texte visant à "améliorer les moyens de l'Agence de gestion et de recouvrement"</title>
       <link>https://www.youtube.com/watch?v=SMSdTDQiOgs</link>
@@ -300,29 +311,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>mEYCaurusUE</videoId>
       <enclosure url="https://i.ytimg.com/vi/mEYCaurusUE/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Marine Le Pen face à la presse présidentielle en intégralité (LCP)</title>
-      <link>https://www.youtube.com/watch?v=2ZAmYT9vVQM</link>
-      <guid>https://www.youtube.com/watch?v=2ZAmYT9vVQM</guid>
-      <pubDate>2026-12-07T14:26:56+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-Lundi 7 décembre 2026, Marine Le Pen est l'invitée de l'Association de la presse présidentielle, « Les candidats face à la presse présidentielle », en direct sur LCP et Public Sénat. Elle répond aux questions des journalistes : « Je prends l'engagement qu'il y aura deux conférences de presse par an de la part du président de la République. »
-
-Au programme :
-• La relation avec la presse : le choix des journalistes du pool, la liberté de critiquer, la salle de presse de l'Élysée
-• Deux conférences de presse par an du président de la République
-• Le secret de l'enquête et de l'instruction : la législation britannique, la présomption d'innocence
-• Les fuites dans la presse, Mediapart et les « costumes en Kevlar »
-• L'audiovisuel public : privatisation, pluralisme, repreneurs français
-• Les réseaux sociaux et le contact direct avec les Français
-• Le budget et les retraites : la suppression de l'abattement de 10 %
-—</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>2ZAmYT9vVQM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/2ZAmYT9vVQM/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Convainquez partout. En 2027 chaque voix comptera !</title>
