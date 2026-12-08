@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 08 Dec 2026 09:01:21 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:15:50 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>JEAN-PHILIPPE TANGUY est l'invité de la matinale de LCI !</title>
+      <link>https://www.youtube.com/watch?v=qYurVjPT_oA</link>
+      <guid>https://www.youtube.com/watch?v=qYurVjPT_oA</guid>
+      <pubDate>2026-12-08T09:09:21+00:00</pubDate>
+      <author>Rassemblement National</author>
+      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
+
+💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Rassemblement National</channelTitle>
+      <videoId>qYurVjPT_oA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/qYurVjPT_oA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Jordan Bardella sur France 2 : « Je serai toujours du côté de l'ordre. »</title>
       <link>https://www.youtube.com/watch?v=hkfVL3PJrbM</link>
@@ -214,19 +227,6 @@ Au programme :
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>VsjWaVmzTDk</videoId>
       <enclosure url="https://i.ytimg.com/vi/VsjWaVmzTDk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>ANDRÉA KOTARAC est l'invité de FRANCE INFO !</title>
-      <link>https://www.youtube.com/watch?v=8I4PvZ3y-SU</link>
-      <guid>https://www.youtube.com/watch?v=8I4PvZ3y-SU</guid>
-      <pubDate>2026-12-07T11:30:37+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>8I4PvZ3y-SU</videoId>
-      <enclosure url="https://i.ytimg.com/vi/8I4PvZ3y-SU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Éric Zemmour sur LCP : David Lisnard est le candidat du bloc central</title>
