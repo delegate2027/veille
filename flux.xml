@@ -4,8 +4,25 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 08 Dec 2026 18:45:49 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:01:12 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🔴 Reportage sur la journée du 21 novembre : sur scène et dans les coulisses du grand meeting révolu</title>
+      <link>https://www.youtube.com/watch?v=oOxEr3F1_s4</link>
+      <guid>https://www.youtube.com/watch?v=oOxEr3F1_s4</guid>
+      <pubDate>2026-12-08T19:00:58+00:00</pubDate>
+      <author>Révolution Permanente</author>
+      <description>🔴 Reportage sur la journée du 21 novembre : sur scène et dans les coulisses du grand meeting révolutionnaire pour lancer la campagne Anasse 2027
+
+Le 21 novembre, Révolution Permanente a réuni 2000 personnes pour son premier meeting de campagne. Les participants en sont ressortis avec beaucoup d’enthousiasme, motivés à rejoindre la campagne et à faire exister une candidature révolutionnaire pour 2027 ! 
+
+Révolution Permanente lance des comités de campagne dans tout le pays pour défendre cette perspective, et faire entrer la lutte des classes dans la présidentielle. Rejoignez des comités partout en France !
+
+👉 Retrouve la vidéo complète sur Youtube !</description>
+      <channelTitle>Révolution Permanente</channelTitle>
+      <videoId>oOxEr3F1_s4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/oOxEr3F1_s4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Macron / Lecornu : Censure !</title>
       <link>https://www.youtube.com/watch?v=sy9Cz6VpiGI</link>
@@ -423,27 +440,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>mEYCaurusUE</videoId>
       <enclosure url="https://i.ytimg.com/vi/mEYCaurusUE/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Jean-Luc Mélenchon face à la presse présidentielle</title>
-      <link>https://www.youtube.com/watch?v=VsjWaVmzTDk</link>
-      <guid>https://www.youtube.com/watch?v=VsjWaVmzTDk</guid>
-      <pubDate>2026-12-07T12:05:59+00:00</pubDate>
-      <author>JEAN-LUC MÉLENCHON</author>
-      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'un grand oral face à la presse présidentielle, le 7 décembre 2026.
-
-**SUIVEZ-MOI SUR**
-- Twitch : https://www.twitch.tv/jlmelenchon 
-- Tiktok : https://www.tiktok.com/@jlmelenchon  
-- Facebook : https://www.facebook.com/JLMelenchon/ 
-- Twitter :  https://twitter.com/JLMelenchon
-- Instagram : https://www.instagram.com/jlmelenchon/
-- Threads : https://www.threads.net/@jlmelenchon 
-- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
-- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
-      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
-      <videoId>VsjWaVmzTDk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/VsjWaVmzTDk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
