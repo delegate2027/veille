@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 08 Dec 2026 17:31:01 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:46:04 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>La santé des femmes au cœur de notre politique de santé</title>
+      <link>https://www.youtube.com/watch?v=mPx9bJ-W-zM</link>
+      <guid>https://www.youtube.com/watch?v=mPx9bJ-W-zM</guid>
+      <pubDate>2026-12-08T17:32:08+00:00</pubDate>
+      <author>SOPHIA CHIKIROU</author>
+      <description>Sophia Chikirou a participé à une table ronde organisée par le Collège national des gynécologues et obstétriciens français (CNGOF) dans le cadre de son congrès. Elle y représentait Jean-Luc Mélenchon, face aux représentants des candidats Raphaël Glucksmann, Gabriel Attal et Édouard Philippe, devant un public de gynécologues-obstétriciens et de sages-femmes.
+
+Avec l’Avenir en commun, nous défendons 100 000 recrutements à l’hôpital et une Sécurité sociale qui rembourse les soins à 100 %, pour répondre aux besoins de santé de la population.
+
+La santé des femmes doit également être une priorité. Elle occupe une place centrale dans notre plan féministe comme dans notre plan santé. Dans cette vidéo, ses réponses pour garantir un droit effectif à IVG, assurer un suivi gynécologique pour toutes, contre la fermeture de lits dans les hôpitaux et les maternités, mais aussi la position de La France insoumise sur la PMA, le DPIA-A et la GPA.</description>
+      <channelTitle>SOPHIA CHIKIROU</channelTitle>
+      <videoId>mPx9bJ-W-zM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/mPx9bJ-W-zM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Pourquoi les pharmacies ferment ?</title>
       <link>https://www.youtube.com/watch?v=i8uOoW-FMvg</link>
@@ -449,27 +464,6 @@ TikTok : https://www.tiktok.com/@zemmour_eric
       <channelTitle>Éric Zemmour</channelTitle>
       <videoId>pWnSVuHdxpo</videoId>
       <enclosure url="https://i.ytimg.com/vi/pWnSVuHdxpo/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>"Raphaël Glucksmann va continuer à rassembler largement !" Boris Vallaud sur LCI et Le Parisien</title>
-      <link>https://www.youtube.com/watch?v=jm3jjUkUwxI</link>
-      <guid>https://www.youtube.com/watch?v=jm3jjUkUwxI</guid>
-      <pubDate>2026-12-07T10:36:44+00:00</pubDate>
-      <author>BorisVallaud</author>
-      <description>Boris Vallaud était l'invité de l'émission "Objectif 2027" ce dimanche 6 décembre 2026 matin, sur LCI et le Parisien, avant le meeting de lancement de campagne de Raphaël Glucksmann.
-
-_____________________________________
-
-Suivez-moi sur les réseaux sociaux
-
-Twitter :  https://x.com/BorisVallaud
-Facebook :  https://www.facebook.com/BVallaud
-Instagram :  https://www.instagram.com/borisvallaud/ 
-Tiktok : https://www.tiktok.com/@borisvallaud
-Youtube : https://www.youtube.com/@Boris_Vallaud</description>
-      <channelTitle>BorisVallaud</channelTitle>
-      <videoId>jm3jjUkUwxI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/jm3jjUkUwxI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
