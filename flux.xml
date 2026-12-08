@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 08 Dec 2026 18:01:52 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:16:14 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>La France qui lutte : le poison du chlordécone – En campagne #7</title>
+      <link>https://www.youtube.com/watch?v=jRUerMHihgQ</link>
+      <guid>https://www.youtube.com/watch?v=jRUerMHihgQ</guid>
+      <pubDate>2026-12-08T18:00:35+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Avec Lilith, Eli et Keziah Nuissier.
+
+Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=EsSV4DNVx9w</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>jRUerMHihgQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/jRUerMHihgQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>La santé des femmes au cœur de notre politique de santé</title>
       <link>https://www.youtube.com/watch?v=mPx9bJ-W-zM</link>
@@ -431,39 +444,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>VsjWaVmzTDk</videoId>
       <enclosure url="https://i.ytimg.com/vi/VsjWaVmzTDk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Éric Zemmour sur LCP : David Lisnard est le candidat du bloc central</title>
-      <link>https://www.youtube.com/watch?v=pWnSVuHdxpo</link>
-      <guid>https://www.youtube.com/watch?v=pWnSVuHdxpo</guid>
-      <pubDate>2026-12-07T10:40:04+00:00</pubDate>
-      <author>Éric Zemmour</author>
-      <description>Éric Zemmour, candidat à l’élection présidentielle de 2027, était l’invité de LCP et Public Sénat, face à la presse présidentielle.
-
-Face à la presse présidentielle, Eric Zemmour a affirmé son attachement à la liberté de la presse et à la liberté d’expression. Eric Zemmour a aussi renouvelé son souhait de privatiser le service de l’audiovisuel public qui est une organe de propagande de la gauche.
-
-Pour finir, Eric Zemmour a souligné la proximité de David Lisnard avec la macronie et a déclaré qu’il était le candidat du bloc central.
-
-1️⃣ Likez la vidéo, abonnez-vous à ma chaîne YouTube en cliquant sur le bouton « S’abonner », et activez la cloche 🔔 et partagez cette vidéo à vos proches !
-2️⃣ Adhérez à RECONQUÊTE : https://www.parti-reconquete.fr/adhesions
-3️⃣ Faites un don : https://soutien.ericzemmour.fr
-
-#EricZemmour #election #liberté 
-
-📱 Suivez-moi sur les réseaux sociaux : 
-
-Facebook : https://www.facebook.com/ZemmourEric
-Twitter : https://twitter.com/ZemmourEric
-Instagram : https://www.instagram.com/ericzemmour_/
-LinkedIn : https://www.linkedin.com/in/eric-zemmour/
-WhatsApp : https://whatsapp.com/channel/0029Va8tObJE50UnrZc5c13h
-Telegram : https://t.me/EricZemmourOfficiel
-TikTok : https://www.tiktok.com/@zemmour_eric
-
-📖 Commandez la version augmentée de mon livre Le Suicide français : https://www.amazon.fr/suicide-français-Eric-Zemmour/dp/2818507928/ref=tmm_mmp_swatch_0?_encoding=UTF8&amp;amp;dib_tag=se&amp;amp;dib=eyJ2IjoiMSJ9.QHuIbjdvWA2uncNV0zlaju0WXY583mDf7emcwqB7FtL_TfQqKt_3JiXNJnmXYeDkHDQNONHP4dql9KQFUBqy0ISgUqLSQfVDY2JC9H1wi2lW7Zx-fjO5bjcUA7ulUiDh1L07Vr_bKBdea8snGZUWVA.9-Tjg4JBIAkQ_5nt-5pC1aOZRmdEIAt63SW00LnnFaI&amp;amp;qid=1789369244&amp;amp;sr=8-1</description>
-      <channelTitle>Éric Zemmour</channelTitle>
-      <videoId>pWnSVuHdxpo</videoId>
-      <enclosure url="https://i.ytimg.com/vi/pWnSVuHdxpo/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
