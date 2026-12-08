@@ -4,8 +4,30 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 08 Dec 2026 11:45:43 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:01:45 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Marine Tondelier défend l'encadrement des loyers et l'obligation de rénover les passoires thermiques</title>
+      <link>https://www.youtube.com/watch?v=ycPHh-cojdQ</link>
+      <guid>https://www.youtube.com/watch?v=ycPHh-cojdQ</guid>
+      <pubDate>2026-12-08T11:51:58+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Le 8 décembre 2026, Marine Tondelier répondait aux questions de BFM Business sur l'immobilier au congrès de la FNAIM à Paris.</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>ycPHh-cojdQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/ycPHh-cojdQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Annonces importantes pour l’avenir.</title>
+      <link>https://www.youtube.com/watch?v=zHK1eoi3iz0</link>
+      <guid>https://www.youtube.com/watch?v=zHK1eoi3iz0</guid>
+      <pubDate>2026-12-08T11:47:15+00:00</pubDate>
+      <author>Emmanuel Macron</author>
+      <description>Produire plus d’électricité décarbonée, renforcer notre souveraineté et réindustrialiser la France. Après le tournant historique de Belfort en 2022, nous franchissons aujourd’hui une nouvelle étape.</description>
+      <channelTitle>Emmanuel Macron</channelTitle>
+      <videoId>zHK1eoi3iz0</videoId>
+      <enclosure url="https://i.ytimg.com/vi/zHK1eoi3iz0/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>2 millions de logements en 5 ans · Fabien Roussel au Grand Oral de la FNAIM</title>
       <link>https://www.youtube.com/watch?v=KquFHEuPa6U</link>
@@ -439,44 +461,6 @@ Comment faire baisser les factures d’électricité ? Pourquoi nationaliser Arc
       <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
       <videoId>PtFPKVy-l5A</videoId>
       <enclosure url="https://i.ytimg.com/vi/PtFPKVy-l5A/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Évasion fiscale : mettons fin à l’opacité des multinationales</title>
-      <link>https://www.youtube.com/watch?v=wwS7Da7gURk</link>
-      <guid>https://www.youtube.com/watch?v=wwS7Da7gURk</guid>
-      <pubDate>2026-12-07T07:30:30+00:00</pubDate>
-      <author>SOPHIA CHIKIROU</author>
-      <description>Pourquoi les multinationales peuvent-elles cacher leurs comptes et échapper à l’impôt sur leur activité réelle en France ?
-
-Sophia Chikirou défend en commission des Affaires européennes la proposition de résolution de notre camarade député insoumis Carlos Martens Bilongo.
-
-Près de quatre rapports fiscaux de grands groupes sur dix sont incomplets. En cause notamment : la clause de sauvegarde défendue par le gouvernement français lors des négociations européennes, qui permet aux multinationales de dissimuler pendant cinq ans les chiffres qu’elles jugent « sensibles ».
-
-Cette opacité doit prendre fin. Nous défendons une véritable transparence fiscale : publication des comptes pays par pays, déclaration des flux financiers internes et des aides publiques perçues, et sanctions à la hauteur du chiffre d’affaires mondial des groupes.
-
-Mille milliards de dollars de profits sont déplacés vers les paradis fiscaux en une seule année. Il est temps que les multinationales paient leurs impôts là où elles réalisent réellement leurs activités.
-
-______
-Pour suivre mes prochaines interventions : 
-Twitter : https://x.com/chikirouparis
-Instagram :   / sophia.chikirou  
-Facebook :   / sophiachikirouparis  
-TikTok :   / sophiachikirou  
-Telegram : @sophiachikirouParis</description>
-      <channelTitle>SOPHIA CHIKIROU</channelTitle>
-      <videoId>wwS7Da7gURk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/wwS7Da7gURk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>En campagne #6 : Grève générale ! – L'édito de Mathilde Panot.</title>
-      <link>https://www.youtube.com/watch?v=p2_Fqrrxd-M</link>
-      <guid>https://www.youtube.com/watch?v=p2_Fqrrxd-M</guid>
-      <pubDate>2026-12-06T18:31:37+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/live/EsSV4DNVx9w</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>p2_Fqrrxd-M</videoId>
-      <enclosure url="https://i.ytimg.com/vi/p2_Fqrrxd-M/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
