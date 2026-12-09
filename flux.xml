@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 09 Dec 2026 20:01:29 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:15:56 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Contre le racisme : 1 coup KO ! – En Campagne EP8</title>
+      <link>https://www.youtube.com/watch?v=7JNwWDkcyWM</link>
+      <guid>https://www.youtube.com/watch?v=7JNwWDkcyWM</guid>
+      <pubDate>2026-12-09T20:10:01+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>À suivre en direct et en public à 19h30 avec Mathilde Panot, Bally Bagayoko, Danièle Obono, Hadrien Clouet, Jonathan Ruff, Rania Hattabi, Seumboy et Ades The Planet !
+
+#EnCampagne</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>7JNwWDkcyWM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/7JNwWDkcyWM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>OLIVIER BESANCENOT : "IL Y A UNE SECESSION DES RICHES DANS NOTRE SOCIÉTÉ"</title>
       <link>https://www.youtube.com/watch?v=nCYegiTCPmI</link>
@@ -98,19 +111,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>0UjERdgju7Q</videoId>
       <enclosure url="https://i.ytimg.com/vi/0UjERdgju7Q/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Contre le racisme : 1 coup KO ! – En Campagne EP8</title>
-      <link>https://www.youtube.com/watch?v=7JNwWDkcyWM</link>
-      <guid>https://www.youtube.com/watch?v=7JNwWDkcyWM</guid>
-      <pubDate>2026-12-09T13:42:56+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>À suivre en direct et en public à 19h30 avec Mathilde Panot, Bally Bagayoko, Danièle Obono, Hadrien Clouet, Jonathan Ruff, Rania Hattabi, Seumboy et Ades The Planet !
-
-#EnCampagne</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>7JNwWDkcyWM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/7JNwWDkcyWM/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>JEAN-PHILIPPE TANGUY est l'invité des GRANDES GUEULES sur RMC !</title>
