@@ -4,8 +4,25 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 09 Dec 2026 21:15:47 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:31:05 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Bruno Retailleau face à Darius Rochebin sur LCI</title>
+      <link>https://www.youtube.com/watch?v=e3ytDdNExe4</link>
+      <guid>https://www.youtube.com/watch?v=e3ytDdNExe4</guid>
+      <pubDate>2026-12-09T21:26:30+00:00</pubDate>
+      <author>Bruno Retailleau</author>
+      <description>Retrouvez mon grand entretien avec Darius Rochebin sur LCI, ce mercredi 9 décembre 2026.
+
+Crise budgétaire, élection présidentielle de 2027, redressement économique, réduction des dépenses publiques, immigration, sécurité, avenir de la droite : je reviens sur les grands enjeux auxquels la France est confrontée et sur les réformes que je souhaite engager.
+
+L’occasion également d’évoquer plus personnellement mon parcours, mes racines vendéennes, mes convictions, mon attachement à l’histoire de France et les raisons de mon engagement politique.
+
+#BrunoRetailleau #Présidentielle2027 #LCI</description>
+      <channelTitle>Bruno Retailleau</channelTitle>
+      <videoId>e3ytDdNExe4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/e3ytDdNExe4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Contre le racisme : 1 coup KO ! – En Campagne EP8</title>
       <link>https://www.youtube.com/watch?v=7JNwWDkcyWM</link>
@@ -475,19 +492,6 @@ Retrouvez toutes les informations sur : https://actionpopulaire.fr/evenements/5a
       <channelTitle>Sandrine Rousseau</channelTitle>
       <videoId>SoS6GVWeXhI</videoId>
       <enclosure url="https://i.ytimg.com/vi/SoS6GVWeXhI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Mon discours sur le texte visant à "améliorer les moyens de l'Agence de gestion et de recouvrement"</title>
-      <link>https://www.youtube.com/watch?v=SMSdTDQiOgs</link>
-      <guid>https://www.youtube.com/watch?v=SMSdTDQiOgs</guid>
-      <pubDate>2026-12-08T12:51:27+00:00</pubDate>
-      <author>Gabrielle Cathala</author>
-      <description>🎙La bascule autoritaire s’installe. Il y a celles et ceux, comme vous et vos collègues, qui y contribuent directement. Et les autres, qui y concourent par leur silence.
-
-En 2027, nous mettrons fin à cette fuite en avant sécuritaire, au tout carcéral, nous sortirons de l’État d’urgence permanent et nous renforcerons l’indépendance de la Justice vis-à-vis de l’exécutif. Une Justice qui sera dotée de moyens humains et financiers pour être bien rendue, dans des délais raisonnables.</description>
-      <channelTitle>Gabrielle Cathala</channelTitle>
-      <videoId>SMSdTDQiOgs</videoId>
-      <enclosure url="https://i.ytimg.com/vi/SMSdTDQiOgs/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
