@@ -4,8 +4,24 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 09 Dec 2026 16:01:50 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:16:00 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Roubaix est fière d'accueillir Rima Hassan pour la présentation de son livre</title>
+      <link>https://www.youtube.com/watch?v=bsXOHlKxkDQ</link>
+      <guid>https://www.youtube.com/watch?v=bsXOHlKxkDQ</guid>
+      <pubDate>2026-12-09T16:08:32+00:00</pubDate>
+      <author>David Guiraud</author>
+      <description>Retrouvez David Guiraud sur ses réseaux sociaux : 
+
+Sur Tiktok : @davidguiraudlfi
+Twitter : https://twitter.com/guiraudind
+Instagram : https://www.instagram.com/guirauddavid/
+Facebook : https://www.facebook.com/david.guiraud.50</description>
+      <channelTitle>David Guiraud</channelTitle>
+      <videoId>bsXOHlKxkDQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/bsXOHlKxkDQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>L'IA bouleverse les pratiques médicales | Cyrille Isaac-Sibille</title>
       <link>https://www.youtube.com/watch?v=pnM8K24_xl4</link>
@@ -488,17 +504,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>ycPHh-cojdQ</videoId>
       <enclosure url="https://i.ytimg.com/vi/ycPHh-cojdQ/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Annonces importantes pour l’avenir.</title>
-      <link>https://www.youtube.com/watch?v=zHK1eoi3iz0</link>
-      <guid>https://www.youtube.com/watch?v=zHK1eoi3iz0</guid>
-      <pubDate>2026-12-08T11:47:15+00:00</pubDate>
-      <author>Emmanuel Macron</author>
-      <description>Produire plus d’électricité décarbonée, renforcer notre souveraineté et réindustrialiser la France. Après le tournant historique de Belfort en 2022, nous franchissons aujourd’hui une nouvelle étape.</description>
-      <channelTitle>Emmanuel Macron</channelTitle>
-      <videoId>zHK1eoi3iz0</videoId>
-      <enclosure url="https://i.ytimg.com/vi/zHK1eoi3iz0/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
