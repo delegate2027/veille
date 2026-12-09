@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 09 Dec 2026 14:15:48 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:31:18 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Sabrina Sebaihi : Palestine « La France condamne et les colonies s’étendent »</title>
+      <link>https://www.youtube.com/watch?v=0UjERdgju7Q</link>
+      <guid>https://www.youtube.com/watch?v=0UjERdgju7Q</guid>
+      <pubDate>2026-12-09T14:24:17+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>De retour de Palestine,  notre députée Sabrina Sebaihi demande des sanctions contre ceux qui arment et financent la colonisation.</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>0UjERdgju7Q</videoId>
+      <enclosure url="https://i.ytimg.com/vi/0UjERdgju7Q/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Contre le racisme : 1 coup KO ! – En Campagne EP8</title>
       <link>https://www.youtube.com/watch?v=7JNwWDkcyWM</link>
@@ -477,17 +488,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>ycPHh-cojdQ</videoId>
       <enclosure url="https://i.ytimg.com/vi/ycPHh-cojdQ/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Annonces importantes pour l’avenir.</title>
-      <link>https://www.youtube.com/watch?v=zHK1eoi3iz0</link>
-      <guid>https://www.youtube.com/watch?v=zHK1eoi3iz0</guid>
-      <pubDate>2026-12-08T11:47:15+00:00</pubDate>
-      <author>Emmanuel Macron</author>
-      <description>Produire plus d’électricité décarbonée, renforcer notre souveraineté et réindustrialiser la France. Après le tournant historique de Belfort en 2022, nous franchissons aujourd’hui une nouvelle étape.</description>
-      <channelTitle>Emmanuel Macron</channelTitle>
-      <videoId>zHK1eoi3iz0</videoId>
-      <enclosure url="https://i.ytimg.com/vi/zHK1eoi3iz0/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
