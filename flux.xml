@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 09 Dec 2026 13:45:54 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:01:38 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Contre le racisme : 1 coup KO ! – En Campagne EP8</title>
+      <link>https://www.youtube.com/watch?v=7JNwWDkcyWM</link>
+      <guid>https://www.youtube.com/watch?v=7JNwWDkcyWM</guid>
+      <pubDate>2026-12-09T13:42:56+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>À suivre en direct et en public à 19h30 avec Mathilde Panot, Bally Bagayoko, Danièle Obono, Hadrien Clouet, Jonathan Ruff, Rania Hattabi, Seumboy et Ades The Planet !
+
+#EnCampagne</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>7JNwWDkcyWM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/7JNwWDkcyWM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>JEAN-PHILIPPE TANGUY est l'invité des GRANDES GUEULES sur RMC !</title>
       <link>https://www.youtube.com/watch?v=wDfjrWX3lW4</link>
@@ -475,26 +488,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Emmanuel Macron</channelTitle>
       <videoId>zHK1eoi3iz0</videoId>
       <enclosure url="https://i.ytimg.com/vi/zHK1eoi3iz0/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>2 millions de logements en 5 ans · Fabien Roussel au Grand Oral de la FNAIM</title>
-      <link>https://www.youtube.com/watch?v=KquFHEuPa6U</link>
-      <guid>https://www.youtube.com/watch?v=KquFHEuPa6U</guid>
-      <pubDate>2026-12-08T11:24:24+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Construire deux millions de logements en cinq ans, un million dans le parc social et un million dans le privé. C’est l’objectif que Fabien Roussel a défendu ce 8 décembre au Grand Oral du logement de la FNAIM. Il propose aussi d’augmenter de 5 milliards d’euros par an l’enveloppe consacrée à la rénovation.
-
-Pourquoi un ouvrier qui travaille à temps plein peut-il si difficilement acheter sa maison ? Fabien Roussel défend la hausse des salaires et les prêts à taux zéro pour faciliter l’achat, ainsi que l’encadrement des loyers pour celles et ceux qui louent. Il répond aussi aux questions sur les factures d’énergie, le retour de l’ISF et la transmission du logement familial.
-
-00:00 Construire deux millions de logements en cinq ans
-03:23 Financer la rénovation et le logement social
-06:29 Salaires et prêts à taux zéro pour devenir propriétaire
-09:42 Réduire les factures d’énergie et rénover les passoires thermiques
-12:56 Encadrer les loyers dans les zones tendues
-14:12 ISF et successions · comment taxer les grandes fortunes ?</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>KquFHEuPa6U</videoId>
-      <enclosure url="https://i.ytimg.com/vi/KquFHEuPa6U/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
