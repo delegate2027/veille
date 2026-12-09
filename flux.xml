@@ -4,8 +4,41 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 09 Dec 2026 11:01:13 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:15:42 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Raphaël Glucksmann dans « la parole est à vous » sur France 3</title>
+      <link>https://www.youtube.com/watch?v=nVkd6fVSlIc</link>
+      <guid>https://www.youtube.com/watch?v=nVkd6fVSlIc</guid>
+      <pubDate>2026-12-09T11:05:38+00:00</pubDate>
+      <author>PS - Parti socialiste</author>
+      <description>Raphaël Glucksmann, invité de Carole Gaessler sur France 3 dans l’émission « la parole est à vous », a pu aborder des sujets comme la réindustrialisation de la France, la hausse des salaires, l'écologie, la mobilité, la régularisation des travailleurs immigrés ainsi que la défense des commerces face aux plateformes numériques. 
+
+L'industrie et l'économie : Raphaël Glucksmann appelle à rompre avec le libre-échange international et à instaurer un « Buy European Act » pour réserver les marchés européens aux productions européennes, afin de faire passer la part de l'industrie de 10 % à 12 % d'ici à la fin du quinquennat. 
+
+Pour répondre à la question du pouvoir d'achat et du SMIC :  il défend un dispositif combinant revalorisation salariale et baisse de la CSG progressive jusqu'à 4 000 euros dès le 1ᵉʳ septembre 2027, financé notamment par une taxation accrue des méga-héritages au-dessus de 2 millions d'euros et une extension de la CSG sur le capital. 
+
+Transition écologique et transport : Raphaël Glucksmann souhaite doubler la production d'énergies renouvelables d'ici à 2035 tout en plaidant pour un partage de la valeur et une concertation locale afin de rendre les projets acceptables pour les riverains. Face aux difficultés de déplacements et à la dépendance aux énergies fossiles, il propose de généraliser le leasing social sur les voitures électriques, de développer le covoiturage public, les bus électriques et un pass rail à 1 euro par jour pour les jeunes. 
+
+L'immigration et les travailleurs sans-papiers : Raphaël Glucksmann rejette l'idée d'une « immigration zéro » qu'il juge irréaliste et affirme que la France a besoin de travailleurs. Il défend la régularisation de 200 à 300 000 personnes qui travaillent déjà depuis plusieurs mois dans le pays, payent des cotisations et contribuent à la richesse nationale, estimant que cela permet de sortir de l'hypocrisie.
+
+Le capitalisme algorithmique : pour protéger les commerces de centre-ville et la démocratie face à ce qu'il appelle le capitalisme algorithmique et la concurrence des plateformes numériques et du e-commerce, il propose de taxer les petits colis à l'entrée du marché européen et d'interdire la publicité micro-ciblée. Il insiste également sur la nécessité de restaurer la confiance dans la parole politique en assumant des choix budgétaires transparents et financés.
+
+--
+Suivez-nous sur les réseaux sociaux :
+➡️  https://x.com/partisocialiste
+➡️  https://bsky.app/profile/partisocialiste
+➡️  https://www.instagram.com/partisocialiste 
+➡️  https://www.facebook.com/partisocialiste 
+➡️  https://www.tiktok.com/@partisocialiste
+➡️  https://t.me/partisocialiste
+➡️  https://whatsapp.com/channel/0029VaDvUzm9cDDdqPbhmj19
+
+🌹✊ Retrouvez toute notre actualité : https://www.parti-socialiste.fr</description>
+      <channelTitle>PS - Parti socialiste</channelTitle>
+      <videoId>nVkd6fVSlIc</videoId>
+      <enclosure url="https://i.ytimg.com/vi/nVkd6fVSlIc/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>GAËTAN DUSSAUSAYE est face à un MACRONISTE sur FRANCE INFO !</title>
       <link>https://www.youtube.com/watch?v=mwCexkmQM8k</link>
@@ -468,26 +501,6 @@ Un budget qui pénalisera le pouvoir d'achat et aggravera la récession. Nous vo
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>kQOI7pUbPoo</videoId>
       <enclosure url="https://i.ytimg.com/vi/kQOI7pUbPoo/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Jordan Bardella sur France 2 : « Je serai toujours du côté de l'ordre. »</title>
-      <link>https://www.youtube.com/watch?v=hkfVL3PJrbM</link>
-      <guid>https://www.youtube.com/watch?v=hkfVL3PJrbM</guid>
-      <pubDate>2026-12-08T08:52:37+00:00</pubDate>
-      <author>Jordan Bardella</author>
-      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
-
-Suivez-moi sur mes réseaux sociaux ! ⤵️
-🔵 Facebook : https://www.facebook.com/JordanBardella
-📸 Instagram : https://www.instagram.com/jordanbardella/
-🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
-⚫️ X : https://x.com/J_Bardella
-📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
-
-🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
-      <channelTitle>Jordan Bardella</channelTitle>
-      <videoId>hkfVL3PJrbM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/hkfVL3PJrbM/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
