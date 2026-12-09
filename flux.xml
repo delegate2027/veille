@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 09 Dec 2026 09:45:50 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:01:09 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>GAËTAN DUSSAUSAYE est face à un MACRONISTE sur FRANCE INFO !</title>
+      <link>https://www.youtube.com/watch?v=mwCexkmQM8k</link>
+      <guid>https://www.youtube.com/watch?v=mwCexkmQM8k</guid>
+      <pubDate>2026-12-09T10:00:33+00:00</pubDate>
+      <author>Rassemblement National</author>
+      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
+
+💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Rassemblement National</channelTitle>
+      <videoId>mwCexkmQM8k</videoId>
+      <enclosure url="https://i.ytimg.com/vi/mwCexkmQM8k/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>YOANN GILLET : « Justice pour Valentin ! » (BFMTV)</title>
       <link>https://www.youtube.com/watch?v=UwAtX6FDAKo</link>
@@ -455,19 +468,6 @@ Un budget qui pénalisera le pouvoir d'achat et aggravera la récession. Nous vo
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>kQOI7pUbPoo</videoId>
       <enclosure url="https://i.ytimg.com/vi/kQOI7pUbPoo/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SÉBASTIEN CHENU est l'invité de BFMTV !</title>
-      <link>https://www.youtube.com/watch?v=vsbzHvth3BE</link>
-      <guid>https://www.youtube.com/watch?v=vsbzHvth3BE</guid>
-      <pubDate>2026-12-08T09:45:32+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>vsbzHvth3BE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/vsbzHvth3BE/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Jordan Bardella sur France 2 : « Je serai toujours du côté de l'ordre. »</title>
