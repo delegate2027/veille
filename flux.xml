@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 09 Dec 2026 14:31:18 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:45:58 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Sabrina Sebaihi : Palestine « La France condamne et les colonies s’étendent »</title>
@@ -88,32 +88,6 @@ Suivez-nous sur les réseaux sociaux :
       <channelTitle>PS - Parti socialiste</channelTitle>
       <videoId>nVkd6fVSlIc</videoId>
       <enclosure url="https://i.ytimg.com/vi/nVkd6fVSlIc/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>GAËTAN DUSSAUSAYE est face à un MACRONISTE sur FRANCE INFO !</title>
-      <link>https://www.youtube.com/watch?v=mwCexkmQM8k</link>
-      <guid>https://www.youtube.com/watch?v=mwCexkmQM8k</guid>
-      <pubDate>2026-12-09T10:00:33+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>mwCexkmQM8k</videoId>
-      <enclosure url="https://i.ytimg.com/vi/mwCexkmQM8k/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>YOANN GILLET : « Justice pour Valentin ! » (BFMTV)</title>
-      <link>https://www.youtube.com/watch?v=UwAtX6FDAKo</link>
-      <guid>https://www.youtube.com/watch?v=UwAtX6FDAKo</guid>
-      <pubDate>2026-12-09T09:30:11+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>UwAtX6FDAKo</videoId>
-      <enclosure url="https://i.ytimg.com/vi/UwAtX6FDAKo/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Gabriel Attal sur France Info | Changer un modèle qui sacrifie l’avenir au présent</title>
@@ -488,6 +462,37 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>ycPHh-cojdQ</videoId>
       <enclosure url="https://i.ytimg.com/vi/ycPHh-cojdQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Annonces importantes pour l’avenir.</title>
+      <link>https://www.youtube.com/watch?v=zHK1eoi3iz0</link>
+      <guid>https://www.youtube.com/watch?v=zHK1eoi3iz0</guid>
+      <pubDate>2026-12-08T11:47:15+00:00</pubDate>
+      <author>Emmanuel Macron</author>
+      <description>Produire plus d’électricité décarbonée, renforcer notre souveraineté et réindustrialiser la France. Après le tournant historique de Belfort en 2022, nous franchissons aujourd’hui une nouvelle étape.</description>
+      <channelTitle>Emmanuel Macron</channelTitle>
+      <videoId>zHK1eoi3iz0</videoId>
+      <enclosure url="https://i.ytimg.com/vi/zHK1eoi3iz0/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>2 millions de logements en 5 ans · Fabien Roussel au Grand Oral de la FNAIM</title>
+      <link>https://www.youtube.com/watch?v=KquFHEuPa6U</link>
+      <guid>https://www.youtube.com/watch?v=KquFHEuPa6U</guid>
+      <pubDate>2026-12-08T11:24:24+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>Construire deux millions de logements en cinq ans, un million dans le parc social et un million dans le privé. C’est l’objectif que Fabien Roussel a défendu ce 8 décembre au Grand Oral du logement de la FNAIM. Il propose aussi d’augmenter de 5 milliards d’euros par an l’enveloppe consacrée à la rénovation.
+
+Pourquoi un ouvrier qui travaille à temps plein peut-il si difficilement acheter sa maison ? Fabien Roussel défend la hausse des salaires et les prêts à taux zéro pour faciliter l’achat, ainsi que l’encadrement des loyers pour celles et ceux qui louent. Il répond aussi aux questions sur les factures d’énergie, le retour de l’ISF et la transmission du logement familial.
+
+00:00 Construire deux millions de logements en cinq ans
+03:23 Financer la rénovation et le logement social
+06:29 Salaires et prêts à taux zéro pour devenir propriétaire
+09:42 Réduire les factures d’énergie et rénover les passoires thermiques
+12:56 Encadrer les loyers dans les zones tendues
+14:12 ISF et successions · comment taxer les grandes fortunes ?</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>KquFHEuPa6U</videoId>
+      <enclosure url="https://i.ytimg.com/vi/KquFHEuPa6U/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
