@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 10 Dec 2026 17:01:23 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:15:54 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🎙Mon discours sur la loi « protection des enfants ».</title>
+      <link>https://www.youtube.com/watch?v=qikj6ejO2hU</link>
+      <guid>https://www.youtube.com/watch?v=qikj6ejO2hU</guid>
+      <pubDate>2026-12-10T17:11:38+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>« Les seules solutions qui vaillent sont l’entretien annuel individuel de détection des violences pour tous les enfants, des séances d’EVARS trois fois par an pour tous les élèves avec des adultes formés, la renationalisation de l’ASE, et 2 milliards a minima pour lutter contre toutes les violences faites aux enfants, s’ajoutant aux 3 milliards a minima pour lutter contre les violences faites aux femmes.
+
+C’est ce que le gouvernement insoumis fera. Car nous faisons un travail sérieux, comme les enfants font un travail sérieux parce que les enfants sont des gens sérieux. Dès 2027, ils pourront vivre leur vie sérieusement »
+
+🎙Mon discours sur la loi « protection des enfants ».</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>qikj6ejO2hU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/qikj6ejO2hU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Avec Jean-Luc Mélenchon, nous ferons la 6e République</title>
       <link>https://www.youtube.com/watch?v=mS0WZjbZg3g</link>
@@ -509,19 +524,6 @@ La santé des femmes doit également être une priorité. Elle occupe une place 
       <channelTitle>SOPHIA CHIKIROU</channelTitle>
       <videoId>mPx9bJ-W-zM</videoId>
       <enclosure url="https://i.ytimg.com/vi/mPx9bJ-W-zM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Pourquoi les pharmacies ferment ?</title>
-      <link>https://www.youtube.com/watch?v=i8uOoW-FMvg</link>
-      <guid>https://www.youtube.com/watch?v=i8uOoW-FMvg</guid>
-      <pubDate>2026-12-08T17:30:46+00:00</pubDate>
-      <author>DAMIEN MAUDET</author>
-      <description>À l'Assemblée, j'explique pourquoi les pharmacies ferment, mais ça ne plaît pas beaucoup à la droite. 
-
-Dans docteur en pharmacie, il y a docteur. Et il faut arrêter de les prendre uniquement pour des vendeurs de médicaments : il est temps de valoriser le travail de conseil et de prévention des pharmaciens, pour ne plus qu'ils soient uniquement dépendants de la vente de médicaments.</description>
-      <channelTitle>DAMIEN MAUDET</channelTitle>
-      <videoId>i8uOoW-FMvg</videoId>
-      <enclosure url="https://i.ytimg.com/vi/i8uOoW-FMvg/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
