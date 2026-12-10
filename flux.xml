@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 10 Dec 2026 09:15:45 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:31:09 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>LAURE LAVALETTE est l'invitée de FRANCE 2 !</title>
+      <link>https://www.youtube.com/watch?v=Pbh0XMsXKgw</link>
+      <guid>https://www.youtube.com/watch?v=Pbh0XMsXKgw</guid>
+      <pubDate>2026-12-10T09:24:49+00:00</pubDate>
+      <author>Rassemblement National</author>
+      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
+
+💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Rassemblement National</channelTitle>
+      <videoId>Pbh0XMsXKgw</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Pbh0XMsXKgw/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Bruno Retailleau face à Darius Rochebin sur LCI</title>
       <link>https://www.youtube.com/watch?v=e3ytDdNExe4</link>
@@ -141,19 +154,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>Rassemblement National</channelTitle>
       <videoId>wDfjrWX3lW4</videoId>
       <enclosure url="https://i.ytimg.com/vi/wDfjrWX3lW4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>LAURENT JACOBELLI est l'invité de LCI !</title>
-      <link>https://www.youtube.com/watch?v=4kr9sX2yuow</link>
-      <guid>https://www.youtube.com/watch?v=4kr9sX2yuow</guid>
-      <pubDate>2026-12-09T11:30:37+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>4kr9sX2yuow</videoId>
-      <enclosure url="https://i.ytimg.com/vi/4kr9sX2yuow/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Raphaël Glucksmann dans « la parole est à vous » sur France 3</title>
