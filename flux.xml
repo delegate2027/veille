@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 10 Dec 2026 09:45:47 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:01:18 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Un budget qui appauvrit les Français sans réduire le déficit ? Éric Coquerel sur Public Sénat</title>
@@ -156,19 +156,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>0UjERdgju7Q</videoId>
       <enclosure url="https://i.ytimg.com/vi/0UjERdgju7Q/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>JEAN-PHILIPPE TANGUY est l'invité des GRANDES GUEULES sur RMC !</title>
-      <link>https://www.youtube.com/watch?v=wDfjrWX3lW4</link>
-      <guid>https://www.youtube.com/watch?v=wDfjrWX3lW4</guid>
-      <pubDate>2026-12-09T12:00:21+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>wDfjrWX3lW4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/wDfjrWX3lW4/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Raphaël Glucksmann dans « la parole est à vous » sur France 3</title>
@@ -496,6 +483,17 @@ Retrouvez toutes les informations sur : https://actionpopulaire.fr/evenements/5a
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>WlG_valGL0A</videoId>
       <enclosure url="https://i.ytimg.com/vi/WlG_valGL0A/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Nucléaire : Sandrine Rousseau alerte suite aux annonces de Macron sur les EPR2</title>
+      <link>https://www.youtube.com/watch?v=SoS6GVWeXhI</link>
+      <guid>https://www.youtube.com/watch?v=SoS6GVWeXhI</guid>
+      <pubDate>2026-12-08T14:44:49+00:00</pubDate>
+      <author>Sandrine Rousseau</author>
+      <description>Question au gouvernement du 8/12/2026</description>
+      <channelTitle>Sandrine Rousseau</channelTitle>
+      <videoId>SoS6GVWeXhI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/SoS6GVWeXhI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
