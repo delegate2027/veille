@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 10 Dec 2026 14:45:53 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:01:18 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🏛️ CATASTROPHES climatiques : protégeons les réfugié·es que nous serons peut-être demain</title>
+      <link>https://www.youtube.com/watch?v=Pf7PP1EosD4</link>
+      <guid>https://www.youtube.com/watch?v=Pf7PP1EosD4</guid>
+      <pubDate>2026-12-10T14:59:13+00:00</pubDate>
+      <author>Danièle Obono</author>
+      <description>Intervention de Danièle Obono, mercredi 9 décembre 2026 en commission des Affaires Européennes, lors de la discussion générale sur la proposition de résolution du groupe « Ecologiste et social »  visant à la création d'un statut de réfugié climatique
+
+---
+Mes réseaux sociaux
+➡️ X : https://x.com/DanieleObono
+➡️ Instagram :   / danieleobono  
+➡️ Facebook :   / danieleobono  
+➡️ Bluesky : https://bsky.app/profile/danieleobono...
+➡️ Threads : https://www.threads.com/@danieleobono
+➡️ TikTok :   / danieleobono  
+➡️ Telegram : https://t.me/DeputeeObono</description>
+      <channelTitle>Danièle Obono</channelTitle>
+      <videoId>Pf7PP1EosD4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Pf7PP1EosD4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Vie chère · Fabien Roussel défend le SMIC à 2 200 € brut sur RCF Radio Notre-Dame</title>
       <link>https://www.youtube.com/watch?v=gSWMPRYhUu4</link>
@@ -468,32 +489,6 @@ Dans docteur en pharmacie, il y a docteur. Et il faut arrêter de les prendre un
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>Wvh64H5cXj8</videoId>
       <enclosure url="https://i.ytimg.com/vi/Wvh64H5cXj8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Les tentatives de réécriture de l'histoire se multiplient | Louise Morel</title>
-      <link>https://www.youtube.com/watch?v=arKdv_4QiWI</link>
-      <guid>https://www.youtube.com/watch?v=arKdv_4QiWI</guid>
-      <pubDate>2026-12-08T15:35:08+00:00</pubDate>
-      <author>MoDem</author>
-      <description>Les tentatives de réécriture de l'histoire se multiplient et les discours de haine refont surface | Louise Morel
-
-Lors des questions au gouvernement de ce mardi 8 décembre, notre député du Bas-Rhin a interrogé la ministre des Armées sur le travail de mémoire à la suite du décès du dernier survivant du camp de concentration de Struthof.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/nos-parlementaires/louise-morel-les-tentatives-de-reecriture-de-lhistoire-se-multiplient-et-les
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>arKdv_4QiWI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/arKdv_4QiWI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
