@@ -4,8 +4,27 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 10 Dec 2026 19:16:11 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:31:43 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Adresse exceptionelle de Fabien Roussel aux croyants.</title>
+      <link>https://www.youtube.com/watch?v=2tQ_B2vEv-U</link>
+      <guid>https://www.youtube.com/watch?v=2tQ_B2vEv-U</guid>
+      <pubDate>2026-12-10T19:18:28+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>« Nous avons beaucoup à apprendre les uns des autres, beaucoup à accomplir ensemble. »
+
+Fabien Roussel tend la main à tous les croyants. 
+
+Quand des voisins se mobilisent pour une famille menacée d’expulsion, qui leur demande s’ils croient en Dieu ?
+
+C’est dans ces gestes, dans nos combats communs pour la justice et la paix, que la fraternité prend vie.
+
+Retrouvez son intervention en clôture de la soirée « Fraternité humaine et communauté de vie », présidée par André Chassaigne.</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>2tQ_B2vEv-U</videoId>
+      <enclosure url="https://i.ytimg.com/vi/2tQ_B2vEv-U/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Budget : 6/8 groupes opposés à la version du Sénat en commission</title>
       <link>https://www.youtube.com/watch?v=AzGjEDBsVOc</link>
@@ -507,19 +526,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>sy9Cz6VpiGI</videoId>
       <enclosure url="https://i.ytimg.com/vi/sy9Cz6VpiGI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La France qui lutte : le poison du chlordécone – En campagne #7</title>
-      <link>https://www.youtube.com/watch?v=jRUerMHihgQ</link>
-      <guid>https://www.youtube.com/watch?v=jRUerMHihgQ</guid>
-      <pubDate>2026-12-08T18:00:35+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Avec Lilith, Eli et Keziah Nuissier.
-
-Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=EsSV4DNVx9w</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>jRUerMHihgQ</videoId>
-      <enclosure url="https://i.ytimg.com/vi/jRUerMHihgQ/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
