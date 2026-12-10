@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 10 Dec 2026 20:01:12 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:16:03 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Conférence de Jean-Luc Mélenchon sur le moment politique</title>
+      <link>https://www.youtube.com/watch?v=Bl8cvGoHOgE</link>
+      <guid>https://www.youtube.com/watch?v=Bl8cvGoHOgE</guid>
+      <pubDate>2026-12-10T20:13:44+00:00</pubDate>
+      <author>JEAN-LUC MÉLENCHON</author>
+      <description>Ce jeudi 10 décembre, rendez-vous à 19h15 pour suivre en direct une conférence de Jean-Luc Mélenchon sur le moment politique.
+
+**SUIVEZ-MOI SUR**
+- Twitch : https://www.twitch.tv/jlmelenchon 
+- Tiktok : https://www.tiktok.com/@jlmelenchon  
+- Facebook : https://www.facebook.com/JLMelenchon/ 
+- Twitter :  https://twitter.com/JLMelenchon
+- Instagram : https://www.instagram.com/jlmelenchon/
+- Threads : https://www.threads.net/@jlmelenchon 
+- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
+- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
+      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
+      <videoId>Bl8cvGoHOgE</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Bl8cvGoHOgE/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Adresse exceptionelle de Fabien Roussel aux croyants.</title>
       <link>https://www.youtube.com/watch?v=2tQ_B2vEv-U</link>
@@ -449,27 +470,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>mHK1VB9G8XE</videoId>
       <enclosure url="https://i.ytimg.com/vi/mHK1VB9G8XE/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Conférence de Jean-Luc Mélenchon sur le moment politique</title>
-      <link>https://www.youtube.com/watch?v=Bl8cvGoHOgE</link>
-      <guid>https://www.youtube.com/watch?v=Bl8cvGoHOgE</guid>
-      <pubDate>2026-12-09T07:19:22+00:00</pubDate>
-      <author>JEAN-LUC MÉLENCHON</author>
-      <description>Ce jeudi 10 décembre, rendez-vous à 19h15 pour suivre en direct une conférence de Jean-Luc Mélenchon sur le moment politique.
-
-**SUIVEZ-MOI SUR**
-- Twitch : https://www.twitch.tv/jlmelenchon 
-- Tiktok : https://www.tiktok.com/@jlmelenchon  
-- Facebook : https://www.facebook.com/JLMelenchon/ 
-- Twitter :  https://twitter.com/JLMelenchon
-- Instagram : https://www.instagram.com/jlmelenchon/
-- Threads : https://www.threads.net/@jlmelenchon 
-- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
-- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
-      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
-      <videoId>Bl8cvGoHOgE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Bl8cvGoHOgE/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>« Je ne vais pas gagner sur la démagogie » | Édouard Philippe dans C à vous</title>
