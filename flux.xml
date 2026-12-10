@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 10 Dec 2026 09:31:09 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:45:47 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Un budget qui appauvrit les Français sans réduire le déficit ? Éric Coquerel sur Public Sénat</title>
+      <link>https://www.youtube.com/watch?v=uUb_zLkmbTo</link>
+      <guid>https://www.youtube.com/watch?v=uUb_zLkmbTo</guid>
+      <pubDate>2026-12-10T09:32:34+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Éric Coquerel était l'invité de Public Sénat, jeudi 10 décembre 2026, pour revenir sur l'échec de la CMP et le passage en force du Gouvernement sur le budget 2027. 
+
+👍 Pensez à liker, commenter et partager cette vidéo !
+
+🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>uUb_zLkmbTo</videoId>
+      <enclosure url="https://i.ytimg.com/vi/uUb_zLkmbTo/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>LAURE LAVALETTE est l'invitée de FRANCE 2 !</title>
       <link>https://www.youtube.com/watch?v=Pbh0XMsXKgw</link>
@@ -481,17 +496,6 @@ Retrouvez toutes les informations sur : https://actionpopulaire.fr/evenements/5a
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>WlG_valGL0A</videoId>
       <enclosure url="https://i.ytimg.com/vi/WlG_valGL0A/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nucléaire : Sandrine Rousseau alerte suite aux annonces de Macron sur les EPR2</title>
-      <link>https://www.youtube.com/watch?v=SoS6GVWeXhI</link>
-      <guid>https://www.youtube.com/watch?v=SoS6GVWeXhI</guid>
-      <pubDate>2026-12-08T14:44:49+00:00</pubDate>
-      <author>Sandrine Rousseau</author>
-      <description>Question au gouvernement du 8/12/2026</description>
-      <channelTitle>Sandrine Rousseau</channelTitle>
-      <videoId>SoS6GVWeXhI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/SoS6GVWeXhI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
