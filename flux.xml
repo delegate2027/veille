@@ -4,8 +4,25 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 11 Dec 2026 15:01:12 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:15:53 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>"Dans ce budget vous ne réglez aucun problème, vous les aggravez" – mon discours</title>
+      <link>https://www.youtube.com/watch?v=VzOh7qp9xto</link>
+      <guid>https://www.youtube.com/watch?v=VzOh7qp9xto</guid>
+      <pubDate>2026-12-11T15:06:47+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Retrouvez le discours d’Éric Coquerel à l’Assemblée nationale, lors de l’examen du projet de loi de finances pour 2027, le 11 décembre 2026.
+
+Pour la cinquième année consécutive, le gouvernement impose son budget par 49.3. Une forfaiture démocratique au service d’une politique d’austérité qui aggrave la récession, fait reculer le pouvoir d’achat et affaiblit les services publics, tout en préservant l’accaparement des richesses par une minorité.
+
+Il est temps de s’y attaquer plutôt que de faire payer la note à la population.
+
+Dans 6 mois, il faudra réparer péniblement la désolation que vous aurez semée.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>VzOh7qp9xto</videoId>
+      <enclosure url="https://i.ytimg.com/vi/VzOh7qp9xto/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>PHILIPPE BALLARD est face à CHARLES CONSIGNY sur BFMTV !</title>
       <link>https://www.youtube.com/watch?v=YfwvdPWPv1E</link>
@@ -484,17 +501,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Edouard Philippe</channelTitle>
       <videoId>suRJpef7UGA</videoId>
       <enclosure url="https://i.ytimg.com/vi/suRJpef7UGA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>L'avenir en commun et les Outre-mer, avec Perceval Gaillard – En campagne #7</title>
-      <link>https://www.youtube.com/watch?v=mHK1VB9G8XE</link>
-      <guid>https://www.youtube.com/watch?v=mHK1VB9G8XE</guid>
-      <pubDate>2026-12-09T08:00:16+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=EsSV4DNVx9w</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>mHK1VB9G8XE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/mHK1VB9G8XE/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
