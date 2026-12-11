@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 11 Dec 2026 11:15:48 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:31:02 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>David Lisnard dans L'Heure de vérité sur France 2.</title>
+      <link>https://www.youtube.com/watch?v=pyY5BPgxbXA</link>
+      <guid>https://www.youtube.com/watch?v=pyY5BPgxbXA</guid>
+      <pubDate>2026-12-11T11:21:02+00:00</pubDate>
+      <author>David Lisnard</author>
+      <description>David Lisnard était l’invité ce jeudi 10 décembre de l’émission L’Heure de vérité, présentée par Caroline Roux sur France 2.
+
+Suivez @david_lisnard sur ses réseaux sociaux : 
+
+Instagram : https://www.instagram.com/davidlisnard/
+X : https://x.com/davidlisnard
+Facebook : https://www.facebook.com/lisnard.david
+Tik Tok : https://www.tiktok.com/@david.lisnard
+LinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/
+
+Adhérer à Nouvelle Énergie : https://soutenir.unenouvelleenergie.fr/adhesion</description>
+      <channelTitle>David Lisnard</channelTitle>
+      <videoId>pyY5BPgxbXA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/pyY5BPgxbXA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Refuser le duel LFI-RN ne nous oblige pas à nous livrer au premier venu | Marc Fesneau</title>
       <link>https://www.youtube.com/watch?v=xebY0nQlwbA</link>
@@ -496,51 +517,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>mHK1VB9G8XE</videoId>
       <enclosure url="https://i.ytimg.com/vi/mHK1VB9G8XE/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>« Je ne vais pas gagner sur la démagogie » | Édouard Philippe dans C à vous</title>
-      <link>https://www.youtube.com/watch?v=MYozcVk_16w</link>
-      <guid>https://www.youtube.com/watch?v=MYozcVk_16w</guid>
-      <pubDate>2026-12-08T19:43:06+00:00</pubDate>
-      <author>Edouard Philippe</author>
-      <description>Édouard Philippe était l'invité de C à vous sur France 5, à la veille de la sortie de son livre Le pari de la vérité.
-
-Les sondages n'y changent rien : il ne changera pas ses convictions pour séduire. Il sera toujours moins séduisant que ceux qui disent aux Français ce qu'ils ont envie d'entendre, mais il fait le pari que les Français respectent ceux qui les prennent au sérieux.
-
-Face à une crise financière toute proche, il propose d'agir vite : une vingtaine de textes préparés en amont, adoptés par ordonnances dans les 180 premiers jours. Il l'annonce avant l'élection pour pouvoir le faire après.
-
-Sur l'immigration, il veut reprendre le contrôle, sans promettre une immigration zéro qu'il juge irréaliste. Sur l'école et la Sécurité sociale, il défend une transformation radicale de ce qui ne fonctionne pas, sans tout casser.
-
-0:00 Introduction
-0:30 Sondages : « Je ne changerai pas mes convictions »
-1:35 S'effacer pour un candidat mieux placé ?
-2:43 L'édito de Patrick Cohen sur « Le pari de la vérité »
-5:23 Marine Le Pen : « Elle fera beaucoup de mal au pays »
-6:03 Redresser la France en 180 jours par ordonnances
-8:05 « Je ne vais pas gagner sur la démagogie »
-8:52 Ce que le Covid a appris aux Français sur lui
-10:04 80 km/h : « J'aurais dû m'y prendre autrement »
-11:24 Immigration et sécurité : reprendre le contrôle
-14:30 Changer ce qui ne va pas, sans tout casser
-17:38 David Lisnard et l'extrême droite
-19:46 Emmanuel Macron : un regard nuancé
-21:44 « Notre époque n'accepte pas les nuances »
-
-#ÉdouardPhilippe #CàVous #Présidentielle2027
----
-Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux sociaux !
-
-→ Twitter : https://x.com/Avec_Edouard
-→ Facebook : https://www.facebook.com/share/1Eciiy77ca/?mibextid=wwXIfr
-→ Instagram : https://www.instagram.com/avecedouard?igsh=MTUweWc3M2M4a2Nneg%3D%3D&amp;amp;utm_source=qr
-→ Linkedin : https://www.linkedin.com/company/avecedouard
-→ YouTube : https://www.youtube.com/@AvecEdouard
-→ TikTok : https://www.tiktok.com/@avec_edouard
-→ Telegram : https://t.me/HorizonsOff
-→ WhatsApp : https://whatsapp.com/channel/0029Vb2lsUl1XquO5oXP803R</description>
-      <channelTitle>Edouard Philippe</channelTitle>
-      <videoId>MYozcVk_16w</videoId>
-      <enclosure url="https://i.ytimg.com/vi/MYozcVk_16w/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
