@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 11 Dec 2026 19:01:38 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:16:11 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Nationalisation d'ArcelorMittal : on ne lâche rien ! - Aurélien LE COQ (LFI)</title>
@@ -80,27 +80,6 @@ Ceux que vous appelez « les gens qui ne sont rien » viendront vous sanctionn
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>ZfsQxpmkvIA</videoId>
       <enclosure url="https://i.ytimg.com/vi/ZfsQxpmkvIA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>David Lisnard dans L'Heure de vérité sur France 2.</title>
-      <link>https://www.youtube.com/watch?v=pyY5BPgxbXA</link>
-      <guid>https://www.youtube.com/watch?v=pyY5BPgxbXA</guid>
-      <pubDate>2026-12-11T11:21:02+00:00</pubDate>
-      <author>David Lisnard</author>
-      <description>David Lisnard était l’invité ce jeudi 10 décembre de l’émission L’Heure de vérité, présentée par Caroline Roux sur France 2.
-
-Suivez @david_lisnard sur ses réseaux sociaux : 
-
-Instagram : https://www.instagram.com/davidlisnard/
-X : https://x.com/davidlisnard
-Facebook : https://www.facebook.com/lisnard.david
-Tik Tok : https://www.tiktok.com/@david.lisnard
-LinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/
-
-Adhérer à Nouvelle Énergie : https://soutenir.unenouvelleenergie.fr/adhesion</description>
-      <channelTitle>David Lisnard</channelTitle>
-      <videoId>pyY5BPgxbXA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/pyY5BPgxbXA/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Refuser le duel LFI-RN ne nous oblige pas à nous livrer au premier venu | Marc Fesneau</title>
@@ -469,6 +448,55 @@ Il évoque également les motions de censure, notamment celle déposée par les 
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>_RAYpKZZt9I</videoId>
       <enclosure url="https://i.ytimg.com/vi/_RAYpKZZt9I/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>« Une présidentielle, ce n'est pas un combat de catch » | Édouard Philippe sur BFMTV</title>
+      <link>https://www.youtube.com/watch?v=suRJpef7UGA</link>
+      <guid>https://www.youtube.com/watch?v=suRJpef7UGA</guid>
+      <pubDate>2026-12-09T08:25:18+00:00</pubDate>
+      <author>Edouard Philippe</author>
+      <description>Édouard Philippe était l'invité d'Apolline de Malherbe dans le Face à face de BFMTV et RMC, le jour de la sortie de son livre Le pari de la vérité.
+
+Pour lui, une campagne présidentielle peut être un combat de catch ou une conversation entre des citoyens qui aiment leur pays. Il choisit la seconde : prendre le temps d'expliquer, plutôt que faire du clash et du trash.
+
+Il assume d'avoir été le Premier ministre d'Emmanuel Macron et défend son bilan : la baisse du déficit et du chômage, la réforme du marché du travail, l'apprentissage. Son programme repose sur deux notions, l'ordre et le progrès. Il commence par l'ordre dans nos comptes pour éviter une crise financière qui frapperait d'abord les plus modestes, avec une réforme des retraites et une règle d'or dès les premiers mois.
+
+Il propose aussi d'associer davantage les Français aux grandes décisions : des référendums sur des lois-cadres et des votations régulières, en créant un article 11 bis dans la Constitution.
+
+0:00 Introduction : pourquoi un livre ?
+1:55 Manque-t-il d'efficacité dans cette campagne ?
+2:48 Sa réforme des retraites en 25 secondes
+3:16 Une présidentielle, catch ou conversation ?
+4:19 Les sondages et l'urgence
+4:45 Les auditeurs de RMC l'interpellent
+5:40 Premier ministre d'Emmanuel Macron : « Je ne m'en excuse pas »
+6:43 Que dire aux électeurs tentés par David Lisnard ?
+7:34 Ordre et progrès : éviter la crise financière
+8:57 Ses premières décisions
+9:28 Référendums et votations : associer les Français
+12:38 Plus de sélection à l'université
+14:16 Budget, 49.3 et règle des 3 %
+16:17 Faut-il censurer le budget ?
+17:02 RN et LFI : « Les extrêmes sont mes deux adversaires »
+19:00 Le financement de sa campagne
+21:00 « Je continuerai à défendre mes idées »
+
+#ÉdouardPhilippe #FaceàFace #Présidentielle2027
+
+---
+Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux sociaux !
+
+→ Twitter : https://x.com/Avec_Edouard
+→ Facebook : https://www.facebook.com/share/1Eciiy77ca/?mibextid=wwXIfr
+→ Instagram : https://www.instagram.com/avecedouard?igsh=MTUweWc3M2M4a2Nneg%3D%3D&amp;amp;utm_source=qr
+→ Linkedin : https://www.linkedin.com/company/avecedouard
+→ YouTube : https://www.youtube.com/@AvecEdouard
+→ TikTok : https://www.tiktok.com/@avec_edouard
+→ Telegram : https://t.me/HorizonsOff
+→ WhatsApp : https://whatsapp.com/channel/0029Vb2lsUl1XquO5oXP803R</description>
+      <channelTitle>Edouard Philippe</channelTitle>
+      <videoId>suRJpef7UGA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/suRJpef7UGA/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
