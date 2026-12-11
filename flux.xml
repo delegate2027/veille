@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 11 Dec 2026 09:31:02 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:45:58 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>JEAN-PHILIPPE TANGUY est l'invité de BFMTV !</title>
+      <link>https://www.youtube.com/watch?v=hSZmA7bU8FQ</link>
+      <guid>https://www.youtube.com/watch?v=hSZmA7bU8FQ</guid>
+      <pubDate>2026-12-11T09:28:06+00:00</pubDate>
+      <author>Rassemblement National</author>
+      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
+
+💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Rassemblement National</channelTitle>
+      <videoId>hSZmA7bU8FQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/hSZmA7bU8FQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Conférence de Jean-Luc Mélenchon sur le moment politique</title>
       <link>https://www.youtube.com/watch?v=Bl8cvGoHOgE</link>
@@ -170,19 +183,6 @@ Participez à la campagne de Marine Le Pen : https://marinelepen.com/</descripti
       <channelTitle>Marine Le Pen</channelTitle>
       <videoId>RYR72Oa_Z4I</videoId>
       <enclosure url="https://i.ytimg.com/vi/RYR72Oa_Z4I/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SÉBASTIEN CHENU est l'invité de LCI !</title>
-      <link>https://www.youtube.com/watch?v=XuyY0WEWvuw</link>
-      <guid>https://www.youtube.com/watch?v=XuyY0WEWvuw</guid>
-      <pubDate>2026-12-10T10:29:56+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>XuyY0WEWvuw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/XuyY0WEWvuw/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Un budget qui appauvrit les Français sans réduire le déficit ? Éric Coquerel sur Public Sénat</title>
