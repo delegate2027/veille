@@ -4,8 +4,34 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 11 Dec 2026 11:01:25 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:15:48 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Refuser le duel LFI-RN ne nous oblige pas à nous livrer au premier venu | Marc Fesneau</title>
+      <link>https://www.youtube.com/watch?v=xebY0nQlwbA</link>
+      <guid>https://www.youtube.com/watch?v=xebY0nQlwbA</guid>
+      <pubDate>2026-12-11T11:08:41+00:00</pubDate>
+      <author>MoDem</author>
+      <description>Refuser le duel LFI-RN ne nous oblige pas à nous livrer au premier venu | Marc Fesneau
+
+Invité des 4V sur France 2 ce vendredi 11 décembre, notre président du groupe Les Démocrates à l’Assemblée nationale et premier vice-président du MoDem, Marc Fesneau, a défendu le choix de la responsabilité face aux enjeux budgétaires. Il est également revenu sur le calendrier et les candidatures de la présidentielle.
+
+🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/dans-les-medias/marc-fesneau-ce-nest-pas-parce-que-nous-ne-voulons-pas-du-duel-melenchon-le-pen
+
+🔴 S'ABONNER
+N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
+
+📲 RÉSEAUX SOCIAUX
+Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
+
+Site du MoDem : https://www.mouvementdemocrate.fr/
+Facebook : https://www.facebook.com/mouvementdemocrate
+Twitter : https://twitter.com/MoDem
+Instagram : https://www.instagram.com/mouvementdemocrate/</description>
+      <channelTitle>MoDem</channelTitle>
+      <videoId>xebY0nQlwbA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/xebY0nQlwbA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>JEAN-PHILIPPE TANGUY est l'invité de BFMTV !</title>
       <link>https://www.youtube.com/watch?v=hSZmA7bU8FQ</link>
@@ -515,17 +541,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Edouard Philippe</channelTitle>
       <videoId>MYozcVk_16w</videoId>
       <enclosure url="https://i.ytimg.com/vi/MYozcVk_16w/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Macron / Lecornu : Censure !</title>
-      <link>https://www.youtube.com/watch?v=sy9Cz6VpiGI</link>
-      <guid>https://www.youtube.com/watch?v=sy9Cz6VpiGI</guid>
-      <pubDate>2026-12-08T18:18:21+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Revivez l'interview de Mathilde Panot sur RFI, le mardi 8 décembre 2026 à 18h30.</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>sy9Cz6VpiGI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/sy9Cz6VpiGI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
