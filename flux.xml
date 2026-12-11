@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 11 Dec 2026 14:01:17 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:15:52 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>David Lisnard dans L'Heure de vérité sur France 2.</title>
@@ -213,23 +213,6 @@ Je reviens aussi sur la rencontre au siège du PCF avec le recteur de la Grande 
       <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
       <videoId>gSWMPRYhUu4</videoId>
       <enclosure url="https://i.ytimg.com/vi/gSWMPRYhUu4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>6ème puissance mondiale et des Français sans eau potable | Au cœur de la campagne #7 avec A. Rougé</title>
-      <link>https://www.youtube.com/watch?v=RYR72Oa_Z4I</link>
-      <guid>https://www.youtube.com/watch?v=RYR72Oa_Z4I</guid>
-      <pubDate>2026-12-10T11:00:22+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-Chaque mercredi, « Au cœur de la campagne » vous fait vivre de l’intérieur la campagne présidentielle de Marine Le Pen. Lancée le 25 octobre à Orléans, cette campagne porte un cap clair : rétablir l’ordre, rendre la parole au peuple et ouvrir la voie de la Renaissance de la France.
-
-Pour ce septième épisode, « Le projet de Marine Le Pen pour les Outre-Mer », André Rougé, député européen et coordinateur du pôle outre-mer (à l'exception des Antilles et Guyane), et Julien Sanchez, directeur de campagne de Marine Le Pen, reviennent sur les propositions de Marine Le Pen pour nos compatriotes ultramarins : la vie chère et la réforme de l'octroi de mer, l'accès à l'eau potable, l'emploi, le logement, l'insécurité et l'immigration à Mayotte, ainsi que la création d'un grand ministère d'État de l'Outre-mer.
-
-Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>RYR72Oa_Z4I</videoId>
-      <enclosure url="https://i.ytimg.com/vi/RYR72Oa_Z4I/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Un budget qui appauvrit les Français sans réduire le déficit ? Éric Coquerel sur Public Sénat</title>
@@ -529,6 +512,17 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Edouard Philippe</channelTitle>
       <videoId>MYozcVk_16w</videoId>
       <enclosure url="https://i.ytimg.com/vi/MYozcVk_16w/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Macron / Lecornu : Censure !</title>
+      <link>https://www.youtube.com/watch?v=sy9Cz6VpiGI</link>
+      <guid>https://www.youtube.com/watch?v=sy9Cz6VpiGI</guid>
+      <pubDate>2026-12-08T18:18:21+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Revivez l'interview de Mathilde Panot sur RFI, le mardi 8 décembre 2026 à 18h30.</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>sy9Cz6VpiGI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/sy9Cz6VpiGI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
