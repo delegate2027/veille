@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 12 Dec 2026 10:45:51 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:01:12 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>En campagne #8 – Contre le racisme : 1 coup KO ! – L'édito de Mathilde Panot.</title>
+      <link>https://www.youtube.com/watch?v=Hc37uh0V8r4</link>
+      <guid>https://www.youtube.com/watch?v=Hc37uh0V8r4</guid>
+      <pubDate>2026-12-12T11:00:36+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>Hc37uh0V8r4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Hc37uh0V8r4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Je souhaite bonne chance à Macron pour sa tournée d'excuses aux territoires dits d’Outre-mer</title>
       <link>https://www.youtube.com/watch?v=qElkTczcPJ0</link>
@@ -489,17 +500,6 @@ Sur Telegram : https://t.me/gabriel_attal
       <channelTitle>Gabriel Attal</channelTitle>
       <videoId>Us7wCMMqvP4</videoId>
       <enclosure url="https://i.ytimg.com/vi/Us7wCMMqvP4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Marine Tondelier : "ce budget instaure la préférence nationale avec la complicité du RN" (LCI)</title>
-      <link>https://www.youtube.com/watch?v=1W3pLGeWWWQ</link>
-      <guid>https://www.youtube.com/watch?v=1W3pLGeWWWQ</guid>
-      <pubDate>2026-12-09T08:42:16+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Matinale du 9 décembre 2026 sur LCI au moment des négociations du budget 2027.</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>1W3pLGeWWWQ</videoId>
-      <enclosure url="https://i.ytimg.com/vi/1W3pLGeWWWQ/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
