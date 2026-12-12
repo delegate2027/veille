@@ -4,8 +4,20 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 12 Dec 2026 13:15:44 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:31:32 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🔴 ACHARNEMENT POLITIQUE CONTRE EUSTACHE</title>
+      <link>https://www.youtube.com/watch?v=UQZyWop9KtM</link>
+      <guid>https://www.youtube.com/watch?v=UQZyWop9KtM</guid>
+      <pubDate>2026-12-12T13:30:48+00:00</pubDate>
+      <author>Révolution Permanente</author>
+      <description>🔴 ACHARNEMENT POLITIQUE CONTRE EUSTACHE
+Mathilde Lanté, avocate d'Eustache et militante au Collectif d'Action Judiciaire et à Révolution Permanente revient sur la répression subit par Eustache, sur le plateau de BFMTV Provence</description>
+      <channelTitle>Révolution Permanente</channelTitle>
+      <videoId>UQZyWop9KtM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/UQZyWop9KtM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>En campagne #8 – Contre le racisme : 1 coup KO ! – L'édito de Mathilde Panot.</title>
       <link>https://www.youtube.com/watch?v=Hc37uh0V8r4</link>
@@ -471,35 +483,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>0UjERdgju7Q</videoId>
       <enclosure url="https://i.ytimg.com/vi/0UjERdgju7Q/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gabriel Attal sur France Info | Changer un modèle qui sacrifie l’avenir au présent</title>
-      <link>https://www.youtube.com/watch?v=Us7wCMMqvP4</link>
-      <guid>https://www.youtube.com/watch?v=Us7wCMMqvP4</guid>
-      <pubDate>2026-12-09T08:57:27+00:00</pubDate>
-      <author>Gabriel Attal</author>
-      <description>Invité du 8h30 franceinfo ce mercredi 9 décembre 2026 face à Agathe Lambret et Simon Lebaron, Gabriel Attal, revient sur le recours au 49.3 pour le budget de la Sécurité sociale. Tout en confirmant que son groupe ne censurera pas le gouvernement pour doter le pays d’un budget, il critique un texte qui « sacrifie l’avenir au présent » et défend ses propositions phares : la suppression de la CSG jusqu’à 270 € net par mois pour ceux qui travaillent, le gel des dépenses sociales pour rompre avec un modèle « gérontocratique » et des mesures fortes pour l’accès des jeunes à la propriété. En seconde partie d’interview, il aborde la campagne présidentielle de 2027, les sondages, son projet de coalition européenne allant des sociaux-démocrates à la droite républicaine ainsi que l’affaire Raphaël Arnault.
-
-Vous aussi rejoignez la dynamique sur attalpresident.fr
-
-Suivez son action sur les réseaux sociaux : 
-
-Facebook :   https://www.facebook.com/GabrielAttal
-Instagram : https://www.instagram.com/gabrielattal/
-TikTok : https://www.tiktok.com/@gabriel_attal
-X : https://x.com/GabrielAttal
-Sur WhatsApp : https://whatsapp.com/channel/0029VaEH...
-Sur Linkedin : https://www.linkedin.com/in/gabrielattal/
-Sur Threads : https://www.threads.com/@gabrielattal
-Sur Telegram : https://t.me/gabriel_attal
-
-00:00 - 13:16 Budget
-14:24 - 16:04 Sondages
-16:04 - 23:00 Coalition et présidentielle 2027
-23:00 - 24:51 Affaire Raphaël Arnault</description>
-      <channelTitle>Gabriel Attal</channelTitle>
-      <videoId>Us7wCMMqvP4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Us7wCMMqvP4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
