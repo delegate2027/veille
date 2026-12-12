@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 12 Dec 2026 19:15:42 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:31:00 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Mayotte : tenez bon, on arrive ! | Marine Le Pen en meeting à Mtsamboro</title>
+      <link>https://www.youtube.com/watch?v=m1PKnbpdva8</link>
+      <guid>https://www.youtube.com/watch?v=m1PKnbpdva8</guid>
+      <pubDate>2026-12-12T19:28:53+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
+
+À Mtsamboro, à Mayotte, le 12 décembre 2026, Marine Le Pen s'adresse aux Mahorais lors d'un meeting.
+
+• L'immigration clandestine et l'insécurité : « tant qu'on ne réglera pas ces problèmes, il n'y aura pas de développement possible pour l'île de Mayotte. »
+• L'eau, les déchets : des problèmes qu'« aucun département français n'accepterait ».
+• Un message aux Mahorais : « Tenez bon, continuez à vous battre, la France va vous le rendre. »
+• Les élections présidentielles : « cette fois-ci, on va gagner. »
+
+#MarineLePen #Mayotte #OutreMer #Meeting</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>m1PKnbpdva8</videoId>
+      <enclosure url="https://i.ytimg.com/vi/m1PKnbpdva8/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Mayotte : l'urgence, c'est l'insécurité, l'immigration, l'eau et les déchets | Marine Le Pen</title>
       <link>https://www.youtube.com/watch?v=Gwr4bKbU0Jg</link>
@@ -479,32 +499,6 @@ Facebook : https://www.facebook.com/david.guiraud.50</description>
       <channelTitle>David Guiraud</channelTitle>
       <videoId>bsXOHlKxkDQ</videoId>
       <enclosure url="https://i.ytimg.com/vi/bsXOHlKxkDQ/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>L'IA bouleverse les pratiques médicales | Cyrille Isaac-Sibille</title>
-      <link>https://www.youtube.com/watch?v=pnM8K24_xl4</link>
-      <guid>https://www.youtube.com/watch?v=pnM8K24_xl4</guid>
-      <pubDate>2026-12-09T15:07:49+00:00</pubDate>
-      <author>MoDem</author>
-      <description>L'IA bouleverse les pratiques médicales | Cyrille Isaac-Sibille
-
-Lors des questions au gouvernement de ce mercredi 9 décembre, notre député du Rhône a interrogé la ministre de la Santé sur les données de santé, Doctolib et le DMP.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/nos-parlementaires/cyrille-isaac-sibille-lia-bouleverse-les-pratiques-medicales-video-8621-video
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>pnM8K24_xl4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/pnM8K24_xl4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
