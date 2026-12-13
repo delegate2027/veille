@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 13 Dec 2026 05:15:48 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:30:53 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Marine Le Pen invitée du JT de Mayotte la 1ère | Interview complète</title>
+      <link>https://www.youtube.com/watch?v=tstbnId2B7c</link>
+      <guid>https://www.youtube.com/watch?v=tstbnId2B7c</guid>
+      <pubDate>2026-12-13T05:09:33+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
+
+Le 12 décembre 2026, en déplacement à Mayotte, Marine Le Pen est l'invitée du journal de Mayotte la 1ère. L'interview complète :
+
+• Insécurité et violences : « il faut reprendre la maîtrise du territoire ».
+• Immigration clandestine : fermeté vis-à-vis des Comores, et mesures de rétorsion si elles refusent de reprendre leurs ressortissants.
+• L'eau et les déchets : l'urgence pour les Mahorais, alors que « nous sommes la sixième puissance du monde ».
+• Le financement des mesures pour les Outre-mer, le droit d'asile et la reconstruction après le cyclone Chido.
+• Sa visite à l'îlot de Mtsamboro et sa rencontre avec les habitants.
+
+#MarineLePen #Mayotte #OutreMer #Interview</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>tstbnId2B7c</videoId>
+      <enclosure url="https://i.ytimg.com/vi/tstbnId2B7c/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>📺 LFI est en première ligne de la lutte contre le RACISME</title>
       <link>https://www.youtube.com/watch?v=CB7lGplJDg0</link>
@@ -483,17 +504,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>MoDem</channelTitle>
       <videoId>pnM8K24_xl4</videoId>
       <enclosure url="https://i.ytimg.com/vi/pnM8K24_xl4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sabrina Sebaihi : Palestine « La France condamne et les colonies s’étendent »</title>
-      <link>https://www.youtube.com/watch?v=0UjERdgju7Q</link>
-      <guid>https://www.youtube.com/watch?v=0UjERdgju7Q</guid>
-      <pubDate>2026-12-09T14:24:17+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>De retour de Palestine,  notre députée Sabrina Sebaihi demande des sanctions contre ceux qui arment et financent la colonisation.</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>0UjERdgju7Q</videoId>
-      <enclosure url="https://i.ytimg.com/vi/0UjERdgju7Q/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
