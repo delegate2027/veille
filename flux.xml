@@ -4,15 +4,47 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 13 Dec 2026 10:01:26 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:15:44 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
-      <title>Allocution de Marine Tondelier annonçant que la coalition avec LFI est votée par Les Écologistes</title>
+      <title>Marine Le Pen : le problème numéro un des services publics à Mayotte, c'est l'immigration</title>
+      <link>https://www.youtube.com/watch?v=VSM3adjW4dU</link>
+      <guid>https://www.youtube.com/watch?v=VSM3adjW4dU</guid>
+      <pubDate>2026-12-13T10:09:14+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen :
+https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
+
+Le 12 décembre 2026, en déplacement à Mayotte, Marine Le Pen répond aux journalistes à la sortie de l'hôpital, micro tendu :
+
+• Une situation de sous-dotation manifeste, et la proposition de supprimer l'ARS et de responsabiliser les préfets.
+• Un hôpital pédiatrique avec des urgences pédiatriques, et du logement pour les soignants.
+• « Le problème numéro un de tous les services publics, c'est l'immigration » : des services conçus pour 320 000 personnes qui en accueillent 500 000.
+
+#MarineLePen #Mayotte #Immigration #Hôpital</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>VSM3adjW4dU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/VSM3adjW4dU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Marine Tondelier annonce que la coalition avec La France insoumise est votée par Les Écologistes</title>
       <link>https://www.youtube.com/watch?v=0L2ayraogas</link>
       <guid>https://www.youtube.com/watch?v=0L2ayraogas</guid>
       <pubDate>2026-12-13T09:25:42+00:00</pubDate>
       <author>Les Écologistes</author>
-      <description>Allocution du 13 décembre 2026.</description>
+      <description>Aujourd'hui, les Ecologistes ont décidé de rejoindre la coalition autour de la candidature de Jean-Luc Mélenchon.
+
+Je quitte la course à l'Élysée, pas le débat présidentiel.
+
+Quel que soit notre âge, notre ancienneté dans le mouvement, chacun·e a conscience de vivre l'élection la plus dangereuse de nos vies.
+
+Et nous allons mettre toutes nos forces dans la bataille.
+
+Parce que la politique, ce n'est pas seulement une affaire de savoir avec qui l'on se bat. C'est d'abord une affaire de savoir pour qui l'on se bat.
+
+Ce matin, les Écologistes changent de rôle. Ils ne changent ni de convictions, ni de détermination.
+
+Rejoignez nous ! http://pourlecologie.fr</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>0L2ayraogas</videoId>
       <enclosure url="https://i.ytimg.com/vi/0L2ayraogas/maxresdefault.jpg" type="image/jpeg" />
@@ -495,17 +527,6 @@ Threads : http://www.threads.net/@l_anticapitaliste</description>
       <channelTitle>NPA - L’Anticapitaliste</channelTitle>
       <videoId>nCYegiTCPmI</videoId>
       <enclosure url="https://i.ytimg.com/vi/nCYegiTCPmI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Akli Mellouli : « La réindustrialisation ne peut pas être un simple slogan. »</title>
-      <link>https://www.youtube.com/watch?v=ta6AjW--jGQ</link>
-      <guid>https://www.youtube.com/watch?v=ta6AjW--jGQ</guid>
-      <pubDate>2026-12-09T16:30:53+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Notre sénateur Akli Mellouli interpelle le gouvernement concernant la supression de post de SDG Pharma à Sucy-en-Brie.</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>ta6AjW--jGQ</videoId>
-      <enclosure url="https://i.ytimg.com/vi/ta6AjW--jGQ/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
