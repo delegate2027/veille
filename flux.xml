@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 13 Dec 2026 14:01:09 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:15:59 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>« En s'alliant à LFI, les écologistes sont disqualifiés à jamais pour nous parler de morale »</title>
+      <link>https://www.youtube.com/watch?v=VHQ5l8Vbp34</link>
+      <guid>https://www.youtube.com/watch?v=VHQ5l8Vbp34</guid>
+      <pubDate>2026-12-13T14:09:04+00:00</pubDate>
+      <author>François-Xavier Bellamy</author>
+      <description>Invité de Guillaume Daret dans BFM Politique, François-Xavier Bellamy revient sur les grands sujets de l’actualité : le ralliement des écologistes à Jean-Luc Mélenchon, les renoncements de la gauche, le bilan d’Emmanuel Macron, la faillite du système éducatif, la déchéance de nationalité, la politique migratoire, ou encore la polémique autour des vitraux de Notre-Dame.
+
+Une heure de débat pour défendre une autre vision de l’avenir de la France, renouer avec le bon sens et sortir de l’impuissance politique.
+
+Retrouvez ici l’intégralité de l’émission du dimanche 13 décembre 2026.</description>
+      <channelTitle>François-Xavier Bellamy</channelTitle>
+      <videoId>VHQ5l8Vbp34</videoId>
+      <enclosure url="https://i.ytimg.com/vi/VHQ5l8Vbp34/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>La création d'un groupe d'étude sur le racisme à l'Assemblée nationale – En campagne #8</title>
       <link>https://www.youtube.com/watch?v=ZKiqvj-qrK8</link>
@@ -498,19 +513,6 @@ L’occasion également d’évoquer plus personnellement mon parcours, mes raci
       <channelTitle>Bruno Retailleau</channelTitle>
       <videoId>e3ytDdNExe4</videoId>
       <enclosure url="https://i.ytimg.com/vi/e3ytDdNExe4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Contre le racisme : 1 coup KO ! – En Campagne EP8</title>
-      <link>https://www.youtube.com/watch?v=7JNwWDkcyWM</link>
-      <guid>https://www.youtube.com/watch?v=7JNwWDkcyWM</guid>
-      <pubDate>2026-12-09T20:10:01+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>À suivre en direct et en public à 19h30 avec Mathilde Panot, Bally Bagayoko, Danièle Obono, Hadrien Clouet, Jonathan Ruff, Rania Hattabi, Seumboy et Ades The Planet !
-
-#EnCampagne</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>7JNwWDkcyWM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/7JNwWDkcyWM/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
