@@ -4,10 +4,36 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 13 Dec 2026 18:31:24 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:45:43 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
-      <title>Jean-Luc Mélenchon au JT de RCI Martinique</title>
+      <title>François Bayrou invité de LCI</title>
+      <link>https://www.youtube.com/watch?v=H2mRuXnzyi4</link>
+      <guid>https://www.youtube.com/watch?v=H2mRuXnzyi4</guid>
+      <pubDate>2026-12-13T18:42:57+00:00</pubDate>
+      <author>MoDem</author>
+      <description>[TITRE]
+
+[Description]
+
+🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 [Lien vers l'article]
+
+🔴 S'ABONNER
+N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
+
+📲 RÉSEAUX SOCIAUX
+Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
+
+Site du MoDem : https://www.mouvementdemocrate.fr/
+Facebook : https://www.facebook.com/mouvementdemocrate
+Twitter : https://twitter.com/MoDem
+Instagram : https://www.instagram.com/mouvementdemocrate/</description>
+      <channelTitle>MoDem</channelTitle>
+      <videoId>H2mRuXnzyi4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/H2mRuXnzyi4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La vie moins chère est possible</title>
       <link>https://www.youtube.com/watch?v=mbixLv56gGs</link>
       <guid>https://www.youtube.com/watch?v=mbixLv56gGs</guid>
       <pubDate>2026-12-13T18:30:01+00:00</pubDate>
@@ -483,27 +509,6 @@ Chapitres :
       <channelTitle>Antoine Léaument</channelTitle>
       <videoId>mS0WZjbZg3g</videoId>
       <enclosure url="https://i.ytimg.com/vi/mS0WZjbZg3g/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>🏛️ CATASTROPHES climatiques : protégeons les réfugié·es que nous serons peut-être demain</title>
-      <link>https://www.youtube.com/watch?v=Pf7PP1EosD4</link>
-      <guid>https://www.youtube.com/watch?v=Pf7PP1EosD4</guid>
-      <pubDate>2026-12-10T14:59:13+00:00</pubDate>
-      <author>Danièle Obono</author>
-      <description>Intervention de Danièle Obono, mercredi 9 décembre 2026 en commission des Affaires Européennes, lors de la discussion générale sur la proposition de résolution du groupe « Ecologiste et social »  visant à la création d'un statut de réfugié climatique
-
----
-Mes réseaux sociaux
-➡️ X : https://x.com/DanieleObono
-➡️ Instagram :   / danieleobono  
-➡️ Facebook :   / danieleobono  
-➡️ Bluesky : https://bsky.app/profile/danieleobono...
-➡️ Threads : https://www.threads.com/@danieleobono
-➡️ TikTok :   / danieleobono  
-➡️ Telegram : https://t.me/DeputeeObono</description>
-      <channelTitle>Danièle Obono</channelTitle>
-      <videoId>Pf7PP1EosD4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Pf7PP1EosD4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
