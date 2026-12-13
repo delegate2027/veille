@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 13 Dec 2026 21:15:44 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:31:00 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>D'ici quelques semaines, j'aurai mon candidat pour l'élection présidentielle 2027 | François Bayrou</title>
@@ -221,27 +221,6 @@ TikTok : https://www.tiktok.com/@zemmour_eric
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>GM4wOffhdOo</videoId>
       <enclosure url="https://i.ytimg.com/vi/GM4wOffhdOo/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Marine Le Pen invitée du JT de Mayotte la 1ère | Interview complète</title>
-      <link>https://www.youtube.com/watch?v=tstbnId2B7c</link>
-      <guid>https://www.youtube.com/watch?v=tstbnId2B7c</guid>
-      <pubDate>2026-12-13T05:09:33+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-Le 12 décembre 2026, en déplacement à Mayotte, Marine Le Pen est l'invitée du journal de Mayotte la 1ère. L'interview complète :
-
-• Insécurité et violences : « il faut reprendre la maîtrise du territoire ».
-• Immigration clandestine : fermeté vis-à-vis des Comores, et mesures de rétorsion si elles refusent de reprendre leurs ressortissants.
-• L'eau et les déchets : l'urgence pour les Mahorais, alors que « nous sommes la sixième puissance du monde ».
-• Le financement des mesures pour les Outre-mer, le droit d'asile et la reconstruction après le cyclone Chido.
-• Sa visite à l'îlot de Mtsamboro et sa rencontre avec les habitants.
-
-#MarineLePen #Mayotte #OutreMer #Interview</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>tstbnId2B7c</videoId>
-      <enclosure url="https://i.ytimg.com/vi/tstbnId2B7c/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>📺 LFI est en première ligne de la lutte contre le RACISME</title>
@@ -509,6 +488,27 @@ Chapitres :
       <channelTitle>Antoine Léaument</channelTitle>
       <videoId>mS0WZjbZg3g</videoId>
       <enclosure url="https://i.ytimg.com/vi/mS0WZjbZg3g/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>🏛️ CATASTROPHES climatiques : protégeons les réfugié·es que nous serons peut-être demain</title>
+      <link>https://www.youtube.com/watch?v=Pf7PP1EosD4</link>
+      <guid>https://www.youtube.com/watch?v=Pf7PP1EosD4</guid>
+      <pubDate>2026-12-10T14:59:13+00:00</pubDate>
+      <author>Danièle Obono</author>
+      <description>Intervention de Danièle Obono, mercredi 9 décembre 2026 en commission des Affaires Européennes, lors de la discussion générale sur la proposition de résolution du groupe « Ecologiste et social »  visant à la création d'un statut de réfugié climatique
+
+---
+Mes réseaux sociaux
+➡️ X : https://x.com/DanieleObono
+➡️ Instagram :   / danieleobono  
+➡️ Facebook :   / danieleobono  
+➡️ Bluesky : https://bsky.app/profile/danieleobono...
+➡️ Threads : https://www.threads.com/@danieleobono
+➡️ TikTok :   / danieleobono  
+➡️ Telegram : https://t.me/DeputeeObono</description>
+      <channelTitle>Danièle Obono</channelTitle>
+      <videoId>Pf7PP1EosD4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Pf7PP1EosD4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
