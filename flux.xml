@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 13 Dec 2026 16:01:15 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:16:05 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>« En s'alliant à LFI, les écologistes sont disqualifiés à jamais pour nous parler de morale »</title>
@@ -185,27 +185,6 @@ Mes réseaux sociaux
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>Hc37uh0V8r4</videoId>
       <enclosure url="https://i.ytimg.com/vi/Hc37uh0V8r4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Je souhaite bonne chance à Macron pour sa tournée d'excuses aux territoires dits d’Outre-mer</title>
-      <link>https://www.youtube.com/watch?v=qElkTczcPJ0</link>
-      <guid>https://www.youtube.com/watch?v=qElkTczcPJ0</guid>
-      <pubDate>2026-12-12T07:21:08+00:00</pubDate>
-      <author>JEAN-LUC MÉLENCHON</author>
-      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'un point presse à son arrivée en Martinique, le 11 décembre 2026.
-
-**SUIVEZ-MOI SUR**
-- Twitch : https://www.twitch.tv/jlmelenchon 
-- Tiktok : https://www.tiktok.com/@jlmelenchon  
-- Facebook : https://www.facebook.com/JLMelenchon/ 
-- Twitter :  https://twitter.com/JLMelenchon
-- Instagram : https://www.instagram.com/jlmelenchon/
-- Threads : https://www.threads.net/@jlmelenchon 
-- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
-- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
-      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
-      <videoId>qElkTczcPJ0</videoId>
-      <enclosure url="https://i.ytimg.com/vi/qElkTczcPJ0/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>France-Allemagne : « Ce qui se joue, c'est la paix future » | Édouard Philippe depuis Berlin</title>
@@ -513,6 +492,19 @@ L’occasion également d’évoquer plus personnellement mon parcours, mes raci
       <channelTitle>Bruno Retailleau</channelTitle>
       <videoId>e3ytDdNExe4</videoId>
       <enclosure url="https://i.ytimg.com/vi/e3ytDdNExe4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Contre le racisme : 1 coup KO ! – En Campagne EP8</title>
+      <link>https://www.youtube.com/watch?v=7JNwWDkcyWM</link>
+      <guid>https://www.youtube.com/watch?v=7JNwWDkcyWM</guid>
+      <pubDate>2026-12-09T20:10:01+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>À suivre en direct et en public à 19h30 avec Mathilde Panot, Bally Bagayoko, Danièle Obono, Hadrien Clouet, Jonathan Ruff, Rania Hattabi, Seumboy et Ades The Planet !
+
+#EnCampagne</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>7JNwWDkcyWM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/7JNwWDkcyWM/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
