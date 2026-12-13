@@ -4,8 +4,41 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 13 Dec 2026 16:16:05 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:31:14 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Mayotte est la France ! | Marine Le Pen en meeting à Bouéni</title>
+      <link>https://www.youtube.com/watch?v=KhhZB_bCrbQ</link>
+      <guid>https://www.youtube.com/watch?v=KhhZB_bCrbQ</guid>
+      <pubDate>2026-12-13T16:28:08+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>Deux ans après le passage du cyclone Chido, Marine Le Pen s'adresse aux Mahorais à Bouéni, à Mayotte. Retrouvez son discours en intégralité.
+
+Au programme :
+• Un référendum national sur l'immigration et la fin du droit du sol
+• Une frégate de la Marine nationale déployée entre Mtsamboro et Anjouan
+• L'eau potable partout en 18 mois, un plan déchets et un plan santé pour Mayotte
+
+🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>KhhZB_bCrbQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/KhhZB_bCrbQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Accord avec les Écologistes, présidentielle, budget : Éric Coquerel invité de LCI</title>
+      <link>https://www.youtube.com/watch?v=txdgqvryGB0</link>
+      <guid>https://www.youtube.com/watch?v=txdgqvryGB0</guid>
+      <pubDate>2026-12-13T16:23:43+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Éric Coquerel était l’invité de LCI, dimanche 13 décembre 2026, pour revenir sur l'accord avec les Écologistes et la France insoumise, l’élection présidentielle et le budget 2027.
+
+👍 Pensez à liker, commenter et partager cette vidéo !
+
+🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>txdgqvryGB0</videoId>
+      <enclosure url="https://i.ytimg.com/vi/txdgqvryGB0/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>« En s'alliant à LFI, les écologistes sont disqualifiés à jamais pour nous parler de morale »</title>
       <link>https://www.youtube.com/watch?v=VHQ5l8Vbp34</link>
@@ -475,36 +508,6 @@ Je reviens aussi sur la rencontre au siège du PCF avec le recteur de la Grande 
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>uUb_zLkmbTo</videoId>
       <enclosure url="https://i.ytimg.com/vi/uUb_zLkmbTo/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bruno Retailleau face à Darius Rochebin sur LCI</title>
-      <link>https://www.youtube.com/watch?v=e3ytDdNExe4</link>
-      <guid>https://www.youtube.com/watch?v=e3ytDdNExe4</guid>
-      <pubDate>2026-12-09T21:26:30+00:00</pubDate>
-      <author>Bruno Retailleau</author>
-      <description>Retrouvez mon grand entretien avec Darius Rochebin sur LCI, ce mercredi 9 décembre 2026.
-
-Crise budgétaire, élection présidentielle de 2027, redressement économique, réduction des dépenses publiques, immigration, sécurité, avenir de la droite : je reviens sur les grands enjeux auxquels la France est confrontée et sur les réformes que je souhaite engager.
-
-L’occasion également d’évoquer plus personnellement mon parcours, mes racines vendéennes, mes convictions, mon attachement à l’histoire de France et les raisons de mon engagement politique.
-
-#BrunoRetailleau #Présidentielle2027 #LCI</description>
-      <channelTitle>Bruno Retailleau</channelTitle>
-      <videoId>e3ytDdNExe4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/e3ytDdNExe4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Contre le racisme : 1 coup KO ! – En Campagne EP8</title>
-      <link>https://www.youtube.com/watch?v=7JNwWDkcyWM</link>
-      <guid>https://www.youtube.com/watch?v=7JNwWDkcyWM</guid>
-      <pubDate>2026-12-09T20:10:01+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>À suivre en direct et en public à 19h30 avec Mathilde Panot, Bally Bagayoko, Danièle Obono, Hadrien Clouet, Jonathan Ruff, Rania Hattabi, Seumboy et Ades The Planet !
-
-#EnCampagne</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>7JNwWDkcyWM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/7JNwWDkcyWM/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
