@@ -4,8 +4,40 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 14 Dec 2026 10:45:52 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:01:14 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Marine Tondelier : "Je ne suis plus candidate, mais je reste en campagne pour l'écologie !"</title>
+      <link>https://www.youtube.com/watch?v=bo9aCi6rR2s</link>
+      <guid>https://www.youtube.com/watch?v=bo9aCi6rR2s</guid>
+      <pubDate>2026-12-14T10:53:11+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Le 13 décembre 2026, Marine Tondelier est revenue sur la coalition avec la France insoumise et s'est exprimée sur les suites de la campagne présidentielle.</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>bo9aCi6rR2s</videoId>
+      <enclosure url="https://i.ytimg.com/vi/bo9aCi6rR2s/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Meeting de Jean-Luc Mélenchon au Robert en Martinique</title>
+      <link>https://www.youtube.com/watch?v=xx7gmi4k5tg</link>
+      <guid>https://www.youtube.com/watch?v=xx7gmi4k5tg</guid>
+      <pubDate>2026-12-14T10:48:40+00:00</pubDate>
+      <author>JEAN-LUC MÉLENCHON</author>
+      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'un meeting au Robert, en Martinique, le 13 décembre 2026.
+
+**SUIVEZ-MOI SUR**
+- Twitch : https://www.twitch.tv/jlmelenchon 
+- Tiktok : https://www.tiktok.com/@jlmelenchon  
+- Facebook : https://www.facebook.com/JLMelenchon/ 
+- Twitter :  https://twitter.com/JLMelenchon
+- Instagram : https://www.instagram.com/jlmelenchon/
+- Threads : https://www.threads.net/@jlmelenchon 
+- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
+- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
+      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
+      <videoId>xx7gmi4k5tg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/xx7gmi4k5tg/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>ALEKSANDAR NIKOLIC est SEUL CONTRE TOUS sur LCI !</title>
       <link>https://www.youtube.com/watch?v=YM19NSAkHtA</link>
@@ -25,7 +57,9 @@
       <guid>https://www.youtube.com/watch?v=gIk3omfGWns</guid>
       <pubDate>2026-12-14T10:01:17+00:00</pubDate>
       <author>Les Écologistes</author>
-      <description>Dimanche 13 décembre 2026, Marine Tondelier était l'invitée du Grand Jury RTL après le vote des adhérent·es écologistes sur l'accord de coalition avec La France Insoumise.</description>
+      <description>Dimanche 13 décembre 2026, Marine Tondelier était l'invitée du Grand Jury RTL après le vote des adhérent·es écologistes sur l'accord de coalition avec La France Insoumise.
+
+Rejoignez-nous : https://pourlecologie.fr</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>gIk3omfGWns</videoId>
       <enclosure url="https://i.ytimg.com/vi/gIk3omfGWns/maxresdefault.jpg" type="image/jpeg" />
@@ -264,27 +298,6 @@ TikTok : https://www.tiktok.com/@zemmour_eric
       <enclosure url="https://i.ytimg.com/vi/imuElUD1RiM/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Jean-Luc Mélenchon au JT de Martinique La 1ère</title>
-      <link>https://www.youtube.com/watch?v=GM4wOffhdOo</link>
-      <guid>https://www.youtube.com/watch?v=GM4wOffhdOo</guid>
-      <pubDate>2026-12-13T07:06:10+00:00</pubDate>
-      <author>JEAN-LUC MÉLENCHON</author>
-      <description>Jean-Luc Mélenchon est intervenu à l'occasion du JT de Martinique La 1ère, le 12 décembre 2026. 
-
-**SUIVEZ-MOI SUR**
-- Twitch : https://www.twitch.tv/jlmelenchon 
-- Tiktok : https://www.tiktok.com/@jlmelenchon  
-- Facebook : https://www.facebook.com/JLMelenchon/ 
-- Twitter :  https://twitter.com/JLMelenchon
-- Instagram : https://www.instagram.com/jlmelenchon/
-- Threads : https://www.threads.net/@jlmelenchon 
-- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
-- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
-      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
-      <videoId>GM4wOffhdOo</videoId>
-      <enclosure url="https://i.ytimg.com/vi/GM4wOffhdOo/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>📺 LFI est en première ligne de la lutte contre le RACISME</title>
       <link>https://www.youtube.com/watch?v=CB7lGplJDg0</link>
       <guid>https://www.youtube.com/watch?v=CB7lGplJDg0</guid>
@@ -471,17 +484,6 @@ Retrouvez son intervention en clôture de la soirée « Fraternité humaine et c
       <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
       <videoId>2tQ_B2vEv-U</videoId>
       <enclosure url="https://i.ytimg.com/vi/2tQ_B2vEv-U/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Budget : 6/8 groupes opposés à la version du Sénat en commission</title>
-      <link>https://www.youtube.com/watch?v=AzGjEDBsVOc</link>
-      <guid>https://www.youtube.com/watch?v=AzGjEDBsVOc</guid>
-      <pubDate>2026-12-10T17:51:04+00:00</pubDate>
-      <author>Eric Coquerel</author>
-      <description>La commission des finances a permis ce jeudi d’entendre chaque groupe sur la version du projet de loi de finances issue du Sénat : sur les huit présents (RN, LFI, PS, LR, Démocrates, Horizons, Ecologistes, GDR), six se sont déclarés défavorables, les démocrates (favorable) et Horizons (abstention) s’étant distingués.</description>
-      <channelTitle>Eric Coquerel</channelTitle>
-      <videoId>AzGjEDBsVOc</videoId>
-      <enclosure url="https://i.ytimg.com/vi/AzGjEDBsVOc/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
