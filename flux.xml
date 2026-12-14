@@ -4,8 +4,34 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 14 Dec 2026 08:31:34 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:45:48 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Les RDV de l'UDR avec Pierre Ménat : L'Europe entre Poutine &amp; Trump !</title>
+      <link>https://www.youtube.com/watch?v=GLmFooI7RYw</link>
+      <guid>https://www.youtube.com/watch?v=GLmFooI7RYw</guid>
+      <pubDate>2026-12-14T08:42:22+00:00</pubDate>
+      <author>UDR</author>
+      <description>Crédits Vidéo : UDR
+
+----------------------------------------------
+
+► Rejoignez l'UDR ici :
+https://www.udr.fr/
+https://www.instagram.com/partiudr
+https://www.tiktok.com/@partiudr
+https://www.facebook.com/udrofficiel
+https://twitter.com/partiudr
+
+----------------------------------------------
+
+► Rejoindre notre chaîne YouTube : https://www.youtube.com/@partiudr
+
+#UDR #EricCiotti</description>
+      <channelTitle>UDR</channelTitle>
+      <videoId>GLmFooI7RYw</videoId>
+      <enclosure url="https://i.ytimg.com/vi/GLmFooI7RYw/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Je ne suis pas pour qu'on passe le Code du travail à la broyeuse | François Bayrou</title>
       <link>https://www.youtube.com/watch?v=-DR7NzRymGE</link>
@@ -497,27 +523,6 @@ Mes réseaux sociaux
       <channelTitle>Danièle Obono</channelTitle>
       <videoId>Pf7PP1EosD4</videoId>
       <enclosure url="https://i.ytimg.com/vi/Pf7PP1EosD4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Vie chère · Fabien Roussel défend le SMIC à 2 200 € brut sur RCF Radio Notre-Dame</title>
-      <link>https://www.youtube.com/watch?v=gSWMPRYhUu4</link>
-      <guid>https://www.youtube.com/watch?v=gSWMPRYhUu4</guid>
-      <pubDate>2026-12-10T11:26:57+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Comment augmenter les salaires quand un artisan peine déjà à payer sa facture d’électricité ? Sur RCF Radio Notre-Dame, je défends deux mesures qui vont de pair. Porter le SMIC à 2 200 € brut et baisser de 30 % la facture d’énergie des entreprises qui créent des emplois en France.
-
-Je reviens aussi sur la rencontre au siège du PCF avec le recteur de la Grande Mosquée de Paris, le grand rabbin de France et l’évêque de Nanterre. Dans cette campagne présidentielle, je tiens à ce qu’on puisse défendre ses convictions et continuer à se parler. C’est aussi ça, la fraternité.
-
-00:00 Fraternité et dialogue en pleine campagne présidentielle
-02:59 Budget de la Sécu, 49.3 et pouvoir d’achat des retraités
-04:19 SMIC à 2 200 € brut · comment accompagner les PME ?
-06:16 Produire en France · emplois, voiture électrique et nucléaire
-09:04 Vote utile · comment la gauche peut-elle gagner ?
-11:09 Violences politiques · la question sur Raphaël Arnault
-12:05 Le repas partagé après la rencontre au PCF</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>gSWMPRYhUu4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/gSWMPRYhUu4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
