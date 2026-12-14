@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 13 Dec 2026 23:45:49 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:01:13 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>D'ici quelques semaines, j'aurai mon candidat pour l'élection présidentielle 2027 | François Bayrou</title>
@@ -124,26 +124,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>ZKiqvj-qrK8</videoId>
       <enclosure url="https://i.ytimg.com/vi/ZKiqvj-qrK8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Marine Le Pen : le problème numéro un des services publics à Mayotte, c'est l'immigration</title>
-      <link>https://www.youtube.com/watch?v=VSM3adjW4dU</link>
-      <guid>https://www.youtube.com/watch?v=VSM3adjW4dU</guid>
-      <pubDate>2026-12-13T10:09:14+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen :
-https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-Le 12 décembre 2026, en déplacement à Mayotte, Marine Le Pen répond aux journalistes à la sortie de l'hôpital, micro tendu :
-
-• Une situation de sous-dotation manifeste, et la proposition de supprimer l'ARS et de responsabiliser les préfets.
-• Un hôpital pédiatrique avec des urgences pédiatriques, et du logement pour les soignants.
-• « Le problème numéro un de tous les services publics, c'est l'immigration » : des services conçus pour 320 000 personnes qui en accueillent 500 000.
-
-#MarineLePen #Mayotte #Immigration #Hôpital</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>VSM3adjW4dU</videoId>
-      <enclosure url="https://i.ytimg.com/vi/VSM3adjW4dU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Marine Tondelier annonce que la coalition avec La France insoumise est votée par Les Écologistes</title>
@@ -509,6 +489,27 @@ Mes réseaux sociaux
       <channelTitle>Danièle Obono</channelTitle>
       <videoId>Pf7PP1EosD4</videoId>
       <enclosure url="https://i.ytimg.com/vi/Pf7PP1EosD4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Vie chère · Fabien Roussel défend le SMIC à 2 200 € brut sur RCF Radio Notre-Dame</title>
+      <link>https://www.youtube.com/watch?v=gSWMPRYhUu4</link>
+      <guid>https://www.youtube.com/watch?v=gSWMPRYhUu4</guid>
+      <pubDate>2026-12-10T11:26:57+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>Comment augmenter les salaires quand un artisan peine déjà à payer sa facture d’électricité ? Sur RCF Radio Notre-Dame, je défends deux mesures qui vont de pair. Porter le SMIC à 2 200 € brut et baisser de 30 % la facture d’énergie des entreprises qui créent des emplois en France.
+
+Je reviens aussi sur la rencontre au siège du PCF avec le recteur de la Grande Mosquée de Paris, le grand rabbin de France et l’évêque de Nanterre. Dans cette campagne présidentielle, je tiens à ce qu’on puisse défendre ses convictions et continuer à se parler. C’est aussi ça, la fraternité.
+
+00:00 Fraternité et dialogue en pleine campagne présidentielle
+02:59 Budget de la Sécu, 49.3 et pouvoir d’achat des retraités
+04:19 SMIC à 2 200 € brut · comment accompagner les PME ?
+06:16 Produire en France · emplois, voiture électrique et nucléaire
+09:04 Vote utile · comment la gauche peut-elle gagner ?
+11:09 Violences politiques · la question sur Raphaël Arnault
+12:05 Le repas partagé après la rencontre au PCF</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>gSWMPRYhUu4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/gSWMPRYhUu4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
