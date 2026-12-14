@@ -4,8 +4,31 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 14 Dec 2026 22:46:06 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:01:38 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Meeting de David Lisnard à Lyon 🇫🇷</title>
+      <link>https://www.youtube.com/watch?v=AyUk1aeKjAg</link>
+      <guid>https://www.youtube.com/watch?v=AyUk1aeKjAg</guid>
+      <pubDate>2026-12-14T22:46:57+00:00</pubDate>
+      <author>David Lisnard</author>
+      <description>Revivez le meeting de David Lisnard à Eurexpo Lyon, le 13 décembre 2026.
+
+15 000 Français réunis pour un nouvel espoir !
+
+Suivez moi sur mes réseaux 👇
+
+Instagram : https://www.instagram.com/davidlisnard/
+X : https://x.com/davidlisnard
+Facebook : https://www.facebook.com/lisnard.david
+Tik Tok : https://www.tiktok.com/@david.lisnard
+LinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/
+
+Adhérer à Nouvelle Énergie 👉: https://soutenir.unenouvelleenergie.fr/adhesion</description>
+      <channelTitle>David Lisnard</channelTitle>
+      <videoId>AyUk1aeKjAg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/AyUk1aeKjAg/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Budget, retraite et censure du gouvernement Lecornu : Eric Coquerel invité de LCP</title>
       <link>https://www.youtube.com/watch?v=2WrXNUxDSUs</link>
@@ -451,25 +474,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Edouard Philippe</channelTitle>
       <videoId>PYqrtOdYY2M</videoId>
       <enclosure url="https://i.ytimg.com/vi/PYqrtOdYY2M/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nationalisation d'ArcelorMittal : on ne lâche rien ! - Aurélien LE COQ (LFI)</title>
-      <link>https://www.youtube.com/watch?v=p3K_bpAF9vo</link>
-      <guid>https://www.youtube.com/watch?v=p3K_bpAF9vo</guid>
-      <pubDate>2026-12-11T18:31:41+00:00</pubDate>
-      <author>Aurélien Le Coq</author>
-      <description>Aurélien Le Coq, député LFIdu Nord, a pris la parole ce jeudi 11 décembre 2026 devant le Sénat. Il s'adressait aux salarié·es d'ArcelorMittal rassemblé·es pour exiger la nationalisation du groupe, alors que la Haute Assemblée examine en deuxième lecture la proposition de loi portée par La France insoumise.
-
-M. Le Coq salue le combat des ouvrières et des ouvriers d'Arcelor, mobilisés depuis près de deux ans avec la CGT, et rappelle ce qui est en jeu. Ce sont 15 000 emplois directs dans la sidérurgie française, dont 4 000 à Dunkerque, et près de 80 000 emplois qui en dépendent dans tout le pays, chez les sous-traitants comme chez les commerçants. Pour lui, cette lutte va au-delà de la défense de l'emploi et relève de l'intérêt général. Sans acier, la France ne peut pas construire les 200 000 logements sociaux par an dont elle a besoin, ni les rails et les trains qui permettraient de sortir les camions des routes. Elle ne peut pas non plus réussir la planification écologique ni rester une puissance souveraine.
-
-Le député du Nord accuse Monsieur Mittal de mentir sur la situation du groupe. Il affirme manquer d'argent pour investir, mais il a reversé 10 milliards d'euros à ses actionnaires en trois ans et dégagé plus de 800 millions d'euros de bénéfices sur le seul dernier trimestre. Il préfère aussi investir un milliard d'euros en Chine plutôt que de sauver les hauts fourneaux de Dunkerque. Aurélien Le Coq qualifie le patron d'ArcelorMittal de « voyou » dont le seul objectif est de « s'en mettre toujours plus dans les poches ». Il dénonce aussi les fausses annonces d'Emmanuel Macron : en février, le président avait promis 1,3 milliard d'euros pour un four électrique à Dunkerque, mais aucun chantier n'a commencé. Pendant ce temps, la cokerie, privée d'investissements et de réparations, est tombée en panne et un haut fourneau est à l'arrêt depuis près de trois semaines.
-
-Il rappelle que l'Assemblée nationale a voté à deux reprises la nationalisation d'ArcelorMittal France, une première depuis 1982. Il exige d'Emmanuel Macron, qui « fait l'autruche », qu'il respecte enfin ce vote démocratique et la mobilisation des travailleurs. Il prévient que sans passage à l'acier électrique d'ici 2030, les 15 000 sidérurgistes se retrouveront « sur le carreau ».
-
-Aurélien Le Coq le dit sans détour : la nationalisation est « la seule solution qui vaille » pour sauver l'acier français. Il assure les salarié·es du soutien des insoumis jusqu'à la victoire, c'est-à-dire la nationalisation définitive d'ArcelorMittal et sa gestion directe par celles et ceux qui y travaillent.</description>
-      <channelTitle>Aurélien Le Coq</channelTitle>
-      <videoId>p3K_bpAF9vo</videoId>
-      <enclosure url="https://i.ytimg.com/vi/p3K_bpAF9vo/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
