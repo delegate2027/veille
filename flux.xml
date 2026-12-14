@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 14 Dec 2026 01:15:44 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:31:13 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>D'ici quelques semaines, j'aurai mon candidat pour l'élection présidentielle 2027 | François Bayrou</title>
@@ -63,24 +63,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>David Lisnard</channelTitle>
       <videoId>q-xGVHW5mRM</videoId>
       <enclosure url="https://i.ytimg.com/vi/q-xGVHW5mRM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Mayotte est la France ! | Marine Le Pen en meeting à Bouéni</title>
-      <link>https://www.youtube.com/watch?v=KhhZB_bCrbQ</link>
-      <guid>https://www.youtube.com/watch?v=KhhZB_bCrbQ</guid>
-      <pubDate>2026-12-13T16:28:08+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>Deux ans après le passage du cyclone Chido, Marine Le Pen s'adresse aux Mahorais à Bouéni, à Mayotte. Retrouvez son discours en intégralité.
-
-Au programme :
-• Un référendum national sur l'immigration et la fin du droit du sol
-• Une frégate de la Marine nationale déployée entre Mtsamboro et Anjouan
-• L'eau potable partout en 18 mois, un plan déchets et un plan santé pour Mayotte
-
-🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>KhhZB_bCrbQ</videoId>
-      <enclosure url="https://i.ytimg.com/vi/KhhZB_bCrbQ/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Accord avec les Écologistes, présidentielle, budget : Éric Coquerel invité de LCI</title>
@@ -510,6 +492,21 @@ Je reviens aussi sur la rencontre au siège du PCF avec le recteur de la Grande 
       <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
       <videoId>gSWMPRYhUu4</videoId>
       <enclosure url="https://i.ytimg.com/vi/gSWMPRYhUu4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Un budget qui appauvrit les Français sans réduire le déficit ? Éric Coquerel sur Public Sénat</title>
+      <link>https://www.youtube.com/watch?v=uUb_zLkmbTo</link>
+      <guid>https://www.youtube.com/watch?v=uUb_zLkmbTo</guid>
+      <pubDate>2026-12-10T09:32:34+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Éric Coquerel était l'invité de Public Sénat, jeudi 10 décembre 2026, pour revenir sur l'échec de la CMP et le passage en force du Gouvernement sur le budget 2027. 
+
+👍 Pensez à liker, commenter et partager cette vidéo !
+
+🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>uUb_zLkmbTo</videoId>
+      <enclosure url="https://i.ytimg.com/vi/uUb_zLkmbTo/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
