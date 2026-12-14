@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 14 Dec 2026 16:15:43 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:31:09 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Motion de censure contre Lecornu : le discours de Clémence Guetté</title>
+      <link>https://www.youtube.com/watch?v=xFoUFuF9iSY</link>
+      <guid>https://www.youtube.com/watch?v=xFoUFuF9iSY</guid>
+      <pubDate>2026-12-14T16:26:56+00:00</pubDate>
+      <author>Clémence Guetté</author>
+      <description>Je présentais ce matin notre motion de censure contre le gouvernement Lecornu. A revoir en intégralité !</description>
+      <channelTitle>Clémence Guetté</channelTitle>
+      <videoId>xFoUFuF9iSY</videoId>
+      <enclosure url="https://i.ytimg.com/vi/xFoUFuF9iSY/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>JEAN-PHILIPPE TANGUY est l'invité de LCI !</title>
       <link>https://www.youtube.com/watch?v=BBRrgRmpm1k</link>
@@ -467,25 +478,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>MoDem</channelTitle>
       <videoId>xebY0nQlwbA</videoId>
       <enclosure url="https://i.ytimg.com/vi/xebY0nQlwbA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Adresse exceptionelle de Fabien Roussel aux croyants.</title>
-      <link>https://www.youtube.com/watch?v=2tQ_B2vEv-U</link>
-      <guid>https://www.youtube.com/watch?v=2tQ_B2vEv-U</guid>
-      <pubDate>2026-12-10T19:18:28+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>« Nous avons beaucoup à apprendre les uns des autres, beaucoup à accomplir ensemble. »
-
-Fabien Roussel tend la main à tous les croyants. 
-
-Quand des voisins se mobilisent pour une famille menacée d’expulsion, qui leur demande s’ils croient en Dieu ?
-
-C’est dans ces gestes, dans nos combats communs pour la justice et la paix, que la fraternité prend vie.
-
-Retrouvez son intervention en clôture de la soirée « Fraternité humaine et communauté de vie », présidée par André Chassaigne.</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>2tQ_B2vEv-U</videoId>
-      <enclosure url="https://i.ytimg.com/vi/2tQ_B2vEv-U/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
