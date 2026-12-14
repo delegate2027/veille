@@ -4,19 +4,8 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 14 Dec 2026 10:01:43 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:15:44 -0000</lastBuildDate>
     <feedCount>50</feedCount>
-    <item>
-      <title>Marine Tondelier invitée du Grand Jury</title>
-      <link>https://www.youtube.com/watch?v=gIk3omfGWns</link>
-      <guid>https://www.youtube.com/watch?v=gIk3omfGWns</guid>
-      <pubDate>2026-12-14T10:01:17+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>dimanche 13 décembre 2026</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>gIk3omfGWns</videoId>
-      <enclosure url="https://i.ytimg.com/vi/gIk3omfGWns/maxresdefault.jpg" type="image/jpeg" />
-    </item>
     <item>
       <title>Historique : les écologistes soutiennent Jean-Luc Mélenchon ! Manon Aubry invitée de RMC</title>
       <link>https://www.youtube.com/watch?v=AdZZtyxEkDo</link>
@@ -482,6 +471,21 @@ Retrouvez son intervention en clôture de la soirée « Fraternité humaine et c
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>AzGjEDBsVOc</videoId>
       <enclosure url="https://i.ytimg.com/vi/AzGjEDBsVOc/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>🎙Mon discours sur la loi « protection des enfants ».</title>
+      <link>https://www.youtube.com/watch?v=qikj6ejO2hU</link>
+      <guid>https://www.youtube.com/watch?v=qikj6ejO2hU</guid>
+      <pubDate>2026-12-10T17:11:38+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>« Les seules solutions qui vaillent sont l’entretien annuel individuel de détection des violences pour tous les enfants, des séances d’EVARS trois fois par an pour tous les élèves avec des adultes formés, la renationalisation de l’ASE, et 2 milliards a minima pour lutter contre toutes les violences faites aux enfants, s’ajoutant aux 3 milliards a minima pour lutter contre les violences faites aux femmes.
+
+C’est ce que le gouvernement insoumis fera. Car nous faisons un travail sérieux, comme les enfants font un travail sérieux parce que les enfants sont des gens sérieux. Dès 2027, ils pourront vivre leur vie sérieusement »
+
+🎙Mon discours sur la loi « protection des enfants ».</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>qikj6ejO2hU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/qikj6ejO2hU/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
