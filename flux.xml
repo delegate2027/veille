@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 14 Dec 2026 16:31:09 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:45:50 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Le dossier du jour : contre le racisme, 1 coup KO ! – En campagne #8</title>
+      <link>https://www.youtube.com/watch?v=oB9Pw9g3kY0</link>
+      <guid>https://www.youtube.com/watch?v=oB9Pw9g3kY0</guid>
+      <pubDate>2026-12-14T16:36:16+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Avec Bally Bagayoko et Seumboy (Histoires Crépues).
+
+Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>oB9Pw9g3kY0</videoId>
+      <enclosure url="https://i.ytimg.com/vi/oB9Pw9g3kY0/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Motion de censure contre Lecornu : le discours de Clémence Guetté</title>
       <link>https://www.youtube.com/watch?v=xFoUFuF9iSY</link>
@@ -452,32 +465,6 @@ Ceux que vous appelez « les gens qui ne sont rien » viendront vous sanctionn
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>ZfsQxpmkvIA</videoId>
       <enclosure url="https://i.ytimg.com/vi/ZfsQxpmkvIA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Refuser le duel LFI-RN ne nous oblige pas à nous livrer au premier venu | Marc Fesneau</title>
-      <link>https://www.youtube.com/watch?v=xebY0nQlwbA</link>
-      <guid>https://www.youtube.com/watch?v=xebY0nQlwbA</guid>
-      <pubDate>2026-12-11T11:08:41+00:00</pubDate>
-      <author>MoDem</author>
-      <description>Refuser le duel LFI-RN ne nous oblige pas à nous livrer au premier venu | Marc Fesneau
-
-Invité des 4V sur France 2 ce vendredi 11 décembre, notre président du groupe Les Démocrates à l’Assemblée nationale et premier vice-président du MoDem, Marc Fesneau, a défendu le choix de la responsabilité face aux enjeux budgétaires. Il est également revenu sur le calendrier et les candidatures de la présidentielle.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/dans-les-medias/marc-fesneau-ce-nest-pas-parce-que-nous-ne-voulons-pas-du-duel-melenchon-le-pen
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>xebY0nQlwbA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/xebY0nQlwbA/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
