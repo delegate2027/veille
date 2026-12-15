@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 05:15:46 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:30:59 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Meeting de David Lisnard à Lyon 🇫🇷</title>
@@ -41,17 +41,6 @@ Adhérer à Nouvelle Énergie 👉: https://soutenir.unenouvelleenergie.fr/adhes
       <enclosure url="https://i.ytimg.com/vi/2WrXNUxDSUs/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Dans la France de Macron, personne n'échappe à la financiarisation...</title>
-      <link>https://www.youtube.com/watch?v=yW0HqfQb1kk</link>
-      <guid>https://www.youtube.com/watch?v=yW0HqfQb1kk</guid>
-      <pubDate>2026-12-14T17:16:37+00:00</pubDate>
-      <author>DAMIEN MAUDET</author>
-      <description />
-      <channelTitle>DAMIEN MAUDET</channelTitle>
-      <videoId>yW0HqfQb1kk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/yW0HqfQb1kk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Le dossier du jour : contre le racisme, 1 coup KO ! – En campagne #8</title>
       <link>https://www.youtube.com/watch?v=oB9Pw9g3kY0</link>
       <guid>https://www.youtube.com/watch?v=oB9Pw9g3kY0</guid>
@@ -63,19 +52,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>oB9Pw9g3kY0</videoId>
       <enclosure url="https://i.ytimg.com/vi/oB9Pw9g3kY0/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>JEAN-PHILIPPE TANGUY est l'invité de LCI !</title>
-      <link>https://www.youtube.com/watch?v=BBRrgRmpm1k</link>
-      <guid>https://www.youtube.com/watch?v=BBRrgRmpm1k</guid>
-      <pubDate>2026-12-14T11:07:39+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>BBRrgRmpm1k</videoId>
-      <enclosure url="https://i.ytimg.com/vi/BBRrgRmpm1k/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Meeting de Jean-Luc Mélenchon à Capesterre-Belle-Eau</title>
@@ -101,17 +77,28 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <enclosure url="https://i.ytimg.com/vi/Ane69HdODto/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>ALEKSANDAR NIKOLIC est SEUL CONTRE TOUS sur LCI !</title>
-      <link>https://www.youtube.com/watch?v=YM19NSAkHtA</link>
-      <guid>https://www.youtube.com/watch?v=YM19NSAkHtA</guid>
-      <pubDate>2026-12-14T10:10:27+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
+      <title>Marine Tondelier : "Je ne suis plus candidate, mais je reste en campagne pour l'écologie !"</title>
+      <link>https://www.youtube.com/watch?v=bo9aCi6rR2s</link>
+      <guid>https://www.youtube.com/watch?v=bo9aCi6rR2s</guid>
+      <pubDate>2026-12-14T10:53:11+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Le 13 décembre 2026, Marine Tondelier est revenue sur la coalition avec la France insoumise et s'est exprimée sur les suites de la campagne présidentielle.</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>bo9aCi6rR2s</videoId>
+      <enclosure url="https://i.ytimg.com/vi/bo9aCi6rR2s/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Marine Tondelier défend la coalition avec LFI et Jean-Luc Mélenchon après le vote (Le Grand Jury)</title>
+      <link>https://www.youtube.com/watch?v=gIk3omfGWns</link>
+      <guid>https://www.youtube.com/watch?v=gIk3omfGWns</guid>
+      <pubDate>2026-12-14T10:01:17+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Dimanche 13 décembre 2026, Marine Tondelier était l'invitée du Grand Jury RTL après le vote des adhérent·es écologistes sur l'accord de coalition avec La France Insoumise.
 
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>YM19NSAkHtA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/YM19NSAkHtA/maxresdefault.jpg" type="image/jpeg" />
+Rejoignez-nous : https://pourlecologie.fr</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>gIk3omfGWns</videoId>
+      <enclosure url="https://i.ytimg.com/vi/gIk3omfGWns/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Historique : les écologistes soutiennent Jean-Luc Mélenchon ! Manon Aubry invitée de RMC</title>
@@ -149,58 +136,6 @@ https://twitter.com/partiudr
       <channelTitle>UDR</channelTitle>
       <videoId>GLmFooI7RYw</videoId>
       <enclosure url="https://i.ytimg.com/vi/GLmFooI7RYw/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Je ne suis pas pour qu'on passe le Code du travail à la broyeuse | François Bayrou</title>
-      <link>https://www.youtube.com/watch?v=-DR7NzRymGE</link>
-      <guid>https://www.youtube.com/watch?v=-DR7NzRymGE</guid>
-      <pubDate>2026-12-14T07:24:53+00:00</pubDate>
-      <author>MoDem</author>
-      <description>Je ne suis pas pour qu'on passe le Code du travail à la broyeuse | François Bayrou
-
-François Bayrou était l'invité de Céline Landreau sur RTL ce matin, le lundi 14 décembre.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/actualites/francois-bayrou-je-ne-suis-pas-pour-quon-passe-le-code-du-travail-la-broyeuse-video-8628
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>-DR7NzRymGE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/-DR7NzRymGE/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>D'ici quelques semaines, j'aurai mon candidat pour l'élection présidentielle 2027 | François Bayrou</title>
-      <link>https://www.youtube.com/watch?v=H2mRuXnzyi4</link>
-      <guid>https://www.youtube.com/watch?v=H2mRuXnzyi4</guid>
-      <pubDate>2026-12-13T18:42:57+00:00</pubDate>
-      <author>MoDem</author>
-      <description>D'ici quelques semaines, j'aurai mon candidat pour l'élection présidentielle 2027 | François Bayrou
-
-François Bayrou était l'invité de Darius Rochebin sur LCI ce dimanche 13 décembre. Il a notamment évoqué la candidature et le projet de David Lisnard, la menace financière qui pèse sur la France ou encore l'élection présidentielle.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/actualites/francois-bayrou-invite-de-lci-ce-dimanche-18h-image-8626-image
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>H2mRuXnzyi4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/H2mRuXnzyi4/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Accord avec les Écologistes, présidentielle, budget : Éric Coquerel invité de LCI</title>
@@ -246,27 +181,60 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <enclosure url="https://i.ytimg.com/vi/ZKiqvj-qrK8/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>📺 LFI est en première ligne de la lutte contre le RACISME</title>
-      <link>https://www.youtube.com/watch?v=CB7lGplJDg0</link>
-      <guid>https://www.youtube.com/watch?v=CB7lGplJDg0</guid>
-      <pubDate>2026-12-12T17:04:33+00:00</pubDate>
-      <author>Danièle Obono</author>
-      <description>Intervention de Danièle Obono, mercredi 9 décembre 2026, dans l'émission « En Campagne !  »
+      <title>Marine Tondelier annonce que la coalition avec La France insoumise est votée par Les Écologistes</title>
+      <link>https://www.youtube.com/watch?v=0L2ayraogas</link>
+      <guid>https://www.youtube.com/watch?v=0L2ayraogas</guid>
+      <pubDate>2026-12-13T09:25:42+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Aujourd'hui, les Ecologistes ont décidé de rejoindre la coalition autour de la candidature de Jean-Luc Mélenchon.
 
-Et pour (re)voir toute l'émission, c'est pas ici : https://www.youtube.com/live/7JNwWDkcyWM
+Je quitte la course à l'Élysée, pas le débat présidentiel.
 
----
-Mes réseaux sociaux
-➡️ X : https://x.com/DanieleObono
-➡️ Instagram : https://www.instagram.com/danieleobono
-➡️ Facebook : https://www.facebook.com/DanieleObono
-➡️ Bluesky : https://bsky.app/profile/danieleobono.bsky.social
-➡️ Threads : https://www.threads.com/@danieleobono
-➡️ TikTok : https://www.tiktok.com/@danieleobono
-➡️ Telegram : https://t.me/DeputeeObono</description>
-      <channelTitle>Danièle Obono</channelTitle>
-      <videoId>CB7lGplJDg0</videoId>
-      <enclosure url="https://i.ytimg.com/vi/CB7lGplJDg0/maxresdefault.jpg" type="image/jpeg" />
+Quel que soit notre âge, notre ancienneté dans le mouvement, chacun·e a conscience de vivre l'élection la plus dangereuse de nos vies.
+
+Et nous allons mettre toutes nos forces dans la bataille.
+
+Parce que la politique, ce n'est pas seulement une affaire de savoir avec qui l'on se bat. C'est d'abord une affaire de savoir pour qui l'on se bat.
+
+Ce matin, les Écologistes changent de rôle. Ils ne changent ni de convictions, ni de détermination.
+
+Rejoignez nous ! http://pourlecologie.fr</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>0L2ayraogas</videoId>
+      <enclosure url="https://i.ytimg.com/vi/0L2ayraogas/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Éric Zemmour avec vous à Colmar : Il faut saigner les normes et les impôts.</title>
+      <link>https://www.youtube.com/watch?v=imuElUD1RiM</link>
+      <guid>https://www.youtube.com/watch?v=imuElUD1RiM</guid>
+      <pubDate>2026-12-13T08:39:08+00:00</pubDate>
+      <author>Éric Zemmour</author>
+      <description>Éric Zemmour, candidat à l’élection présidentielle de 2027, était à Colmar pour la deuxième édition de sa série d'échanges avec les Français « Eric Zemmour avec vous ».
+
+Eric Zemmour a pu répondre aux questions des Alsaciens sur la jeunesse, sur les retraites, sur l’emploi, sur les forces de l’ordre et sur l’Europe.
+
+👉 Soutenez dès maintenant la campagne du seul candidat qui vous offrira un avenir français : ericzemmour.fr
+
+1️⃣ Likez la vidéo, abonnez-vous à ma chaîne YouTube en cliquant sur le bouton « S’abonner », et activez la cloche 🔔 et partagez cette vidéo à vos proches !
+2️⃣ Adhérez à RECONQUÊTE : https://www.parti-reconquete.fr/adhesions
+3️⃣ Faites un don : https://soutien.ericzemmour.fr
+
+#EricZemmour #Jeunesse #école é #Insécurité
+
+📱 Suivez-moi sur les réseaux sociaux : 
+
+Facebook : https://www.facebook.com/ZemmourEric
+Twitter : https://twitter.com/ZemmourEric
+Instagram : https://www.instagram.com/ericzemmour_/
+LinkedIn : https://www.linkedin.com/in/eric-zemmour/
+WhatsApp : https://whatsapp.com/channel/0029Va8tObJE50UnrZc5c13h
+Telegram : https://t.me/EricZemmourOfficiel
+TikTok : https://www.tiktok.com/@zemmour_eric
+
+📖 Commandez la version augmentée de mon livre Le Suicide français : https://www.amazon.fr/suicide-français-Eric-Zemmour/dp/2818507928/ref=tmm_mmp_swatch_0?_encoding=UTF8&amp;amp;dib_tag=se&amp;amp;dib=eyJ2IjoiMSJ9.QHuIbjdvWA2uncNV0zlaju0WXY583mDf7emcwqB7FtL_TfQqKt_3JiXNJnmXYeDkHDQNONHP4dql9KQFUBqy0ISgUqLSQfVDY2JC9H1wi2lW7Zx-fjO5bjcUA7ulUiDh1L07Vr_bKBdea8snGZUWVA.9-Tjg4JBIAkQ_5nt-5pC1aOZRmdEIAt63SW00LnnFaI&amp;amp;qid=1789369244&amp;amp;sr=8-1</description>
+      <channelTitle>Éric Zemmour</channelTitle>
+      <videoId>imuElUD1RiM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/imuElUD1RiM/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>En campagne #8 – Contre le racisme : 1 coup KO ! – L'édito de Mathilde Panot.</title>
@@ -346,17 +314,6 @@ Aurélien Le Coq le dit sans détour : la nationalisation est « la seule soluti
       <enclosure url="https://i.ytimg.com/vi/p3K_bpAF9vo/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>"Votre fin de règne est un naufrage" | Sandrine Rousseau défend la censure du gouvernement Lecornu</title>
-      <link>https://www.youtube.com/watch?v=e8fbomlz9qs</link>
-      <guid>https://www.youtube.com/watch?v=e8fbomlz9qs</guid>
-      <pubDate>2026-12-11T15:26:44+00:00</pubDate>
-      <author>Sandrine Rousseau</author>
-      <description />
-      <channelTitle>Sandrine Rousseau</channelTitle>
-      <videoId>e8fbomlz9qs</videoId>
-      <enclosure url="https://i.ytimg.com/vi/e8fbomlz9qs/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>"Dans ce budget vous ne réglez aucun problème, vous les aggravez" – mon discours</title>
       <link>https://www.youtube.com/watch?v=VzOh7qp9xto</link>
       <guid>https://www.youtube.com/watch?v=VzOh7qp9xto</guid>
@@ -389,32 +346,6 @@ Ceux que vous appelez « les gens qui ne sont rien » viendront vous sanctionn
       <enclosure url="https://i.ytimg.com/vi/ZfsQxpmkvIA/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Refuser le duel LFI-RN ne nous oblige pas à nous livrer au premier venu | Marc Fesneau</title>
-      <link>https://www.youtube.com/watch?v=xebY0nQlwbA</link>
-      <guid>https://www.youtube.com/watch?v=xebY0nQlwbA</guid>
-      <pubDate>2026-12-11T11:08:41+00:00</pubDate>
-      <author>MoDem</author>
-      <description>Refuser le duel LFI-RN ne nous oblige pas à nous livrer au premier venu | Marc Fesneau
-
-Invité des 4V sur France 2 ce vendredi 11 décembre, notre président du groupe Les Démocrates à l’Assemblée nationale et premier vice-président du MoDem, Marc Fesneau, a défendu le choix de la responsabilité face aux enjeux budgétaires. Il est également revenu sur le calendrier et les candidatures de la présidentielle.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/dans-les-medias/marc-fesneau-ce-nest-pas-parce-que-nous-ne-voulons-pas-du-duel-melenchon-le-pen
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>xebY0nQlwbA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/xebY0nQlwbA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Budget : 6/8 groupes opposés à la version du Sénat en commission</title>
       <link>https://www.youtube.com/watch?v=AzGjEDBsVOc</link>
       <guid>https://www.youtube.com/watch?v=AzGjEDBsVOc</guid>
@@ -441,44 +372,83 @@ C’est ce que le gouvernement insoumis fera. Car nous faisons un travail série
       <enclosure url="https://i.ytimg.com/vi/qikj6ejO2hU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Avec Jean-Luc Mélenchon, nous ferons la 6e République</title>
-      <link>https://www.youtube.com/watch?v=mS0WZjbZg3g</link>
-      <guid>https://www.youtube.com/watch?v=mS0WZjbZg3g</guid>
-      <pubDate>2026-12-10T15:53:05+00:00</pubDate>
-      <author>Antoine Léaument</author>
-      <description>Dans cette intervention à l'Assemblée nationale, Antoine Léaument prend la parole pour dénoncer l'ironie d'une proposition visant à instaurer une motion de censure constructive, et enchaîne sur l'annonce du dépôt d'une motion de censure contre le budget présenté par 49.3. Il dresse le bilan des mesures antisociales imposées en force, annonce le programme que La France insoumise mettra en oeuvre dès l'élection de Jean-Luc Mélenchon, et rappelle les réformes constitutionnelles prévues dans le cadre de la sixième République.
+      <title>Un budget qui appauvrit les Français sans réduire le déficit ? Éric Coquerel sur Public Sénat</title>
+      <link>https://www.youtube.com/watch?v=uUb_zLkmbTo</link>
+      <guid>https://www.youtube.com/watch?v=uUb_zLkmbTo</guid>
+      <pubDate>2026-12-10T09:32:34+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Éric Coquerel était l'invité de Public Sénat, jeudi 10 décembre 2026, pour revenir sur l'échec de la CMP et le passage en force du Gouvernement sur le budget 2027. 
 
-Léaument ouvre son discours sur un constat d'ironie : ceux qui veulent imposer la motion de censure constructive ne disposent que de 209 députés dans leur majorité, n'ont pas demandé de vote de confiance à l'Assemblée nationale, et ont refusé de nommer la Première ministre proposée par le Nouveau Front Populaire pourtant arrivé en tête des élections après la dissolution. L'ironie est d'autant plus cinglante que ce texte arrive 48 heures seulement après le recours au 49.3.
+👍 Pensez à liker, commenter et partager cette vidéo !
 
-Le budget imposé en force contient des mesures particulièrement dures : 5,6 milliards d'économies sur la santé, notamment sur l'hôpital et par des déremboursements ; hausse des impôts sur les maladies chroniques et les victimes d'accidents du travail ; gel des allocations familiales, du point d'indice, des APL et de la prime d'activité ; baisse des aides pour les enfants pauvres ; gel de l'allocation pour les enfants handicapés et de celle versée lors du décès d'un enfant ; baisse de l'aide permettant aux personnes âgées dépendantes de rester à domicile. Face à cela, La France insoumise annonce le dépôt d'une motion de censure pour faire tomber ce budget — seule à voter contre, puisque le Rassemblement National votera favorablement.
+🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>uUb_zLkmbTo</videoId>
+      <enclosure url="https://i.ytimg.com/vi/uUb_zLkmbTo/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Contre le racisme : 1 coup KO ! – En Campagne EP8</title>
+      <link>https://www.youtube.com/watch?v=7JNwWDkcyWM</link>
+      <guid>https://www.youtube.com/watch?v=7JNwWDkcyWM</guid>
+      <pubDate>2026-12-09T20:10:01+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>À suivre en direct et en public à 19h30 avec Mathilde Panot, Bally Bagayoko, Danièle Obono, Hadrien Clouet, Jonathan Ruff, Rania Hattabi, Seumboy et Ades The Planet !
 
-Léaument interpelle ensuite les partisans de la motion de censure constructive sur les conséquences de leur choix. Si cette règle était adoptée, il serait impossible de censurer un gouvernement RN qui contiendrait Laure Lavalette — qui a défendu son antisémitisme des années 90 — ou Jordan Bardella, responsable de propos antisémites, et qui mettrait en oeuvre la déchéance de nationalité, la suppression du droit du sol et la remise en cause des principes fondamentaux de la République. Ont-ils pensé aux conséquences de leurs actes ?
+#EnCampagne</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>7JNwWDkcyWM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/7JNwWDkcyWM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>OLIVIER BESANCENOT : "IL Y A UNE SECESSION DES RICHES DANS NOTRE SOCIÉTÉ"</title>
+      <link>https://www.youtube.com/watch?v=nCYegiTCPmI</link>
+      <guid>https://www.youtube.com/watch?v=nCYegiTCPmI</guid>
+      <pubDate>2026-12-09T18:00:33+00:00</pubDate>
+      <author>NPA - L’Anticapitaliste</author>
+      <description>Olivier Besancenot était invité le 4 décembre 2026 sur BFMTV pour parler de la situation politique et économique. 
 
-L'année prochaine, avec l'élection de Jean-Luc Mélenchon, La France insoumise mettra en oeuvre son programme : retraite à 60 ans, SMIC à 1 700 euros, blocage des prix pour ramener l'essence à 1,70 euro, héritage maximum à 12 millions d'euros, baisse des impôts pour ceux qui gagnent moins de 4 000 euros par mois. Un tel gouvernement ne pourrait d'ailleurs pas être censuré par ceux qui refusent aujourd'hui de censurer le gouvernement en place.
+L’actu du NPA l'Anticapitaliste :
+http://npa-lanticapitaliste.org
+Instagram : http://www.instagram.com/npa.anticapitaliste
+Bluesky : http://bsky.app/profile/npa-antica.bsky.social
+Twitter : http://www.twitter.com/NPA_antica
+Tik Tok : http://www.tiktok.com/@npa.anticapitaliste
+Facebook : http://www.facebook.com/npa.anticapitaliste
+Threads : http://www.threads.net/@npa.officiel
 
-Léaument conclut sur les réformes constitutionnelles prévues dans le cadre de la sixième République : assemblée constituante, référendum d'initiative citoyenne permettant au peuple de proposer une loi, d'abroger une loi ou de révoquer un élu en cours de mandat — conformément à l'article 2 de la Constitution, qui dispose que la souveraineté nationale appartient au peuple —, droit de vote à 16 ans, obligation d'examiner toute pétition ayant recueilli 500 000 signatures, référendum obligatoire pour tout nouveau traité européen ou modification constitutionnelle, renforcement de la responsabilité du gouvernement devant l'Assemblée. Une nouvelle étape dans la longue histoire de la France des rébellions et des révolutions, contre l'arbitraire, la tyrannie et l'autoritarisme.
-
-Chapitres :
-00:00 L'ironie de la motion de censure constructive
-00:50 Le 49.3 et les mesures antisociales du budget
-01:48 Annonce de la motion de censure et programme de LFI
-02:10 Les conséquences d'un gouvernement RN non censurable
-02:56 Sixième République et réformes constitutionnelles
-
-***SUIVEZ-MOI SUR***
-- Twitch : https://twitch.tv/ALeaument
-- Tiktok : https://www.tiktok.com/@aleaument
-- Facebook : https://www.facebook.com/ALeaument/
-- Twitter : https://twitter.com/ALeaument
-- Discord : https://discord.gg/w83JavD
-- Instagram : https://www.instagram.com/aleaument/
-- Snapchat : @ALeaument
-- Youtube (pour vous abonner) : http://bit.ly/2gbk7cm
-- Whatsapp : https://whatsapp.com/channel/0029VaCUZ4U2Jl8JGtMZfK1J
-- Linkedin : https://www.linkedin.com/in/aleaument/</description>
-      <channelTitle>Antoine Léaument</channelTitle>
-      <videoId>mS0WZjbZg3g</videoId>
-      <enclosure url="https://i.ytimg.com/vi/mS0WZjbZg3g/maxresdefault.jpg" type="image/jpeg" />
+Suivez L’Anticapitaliste, le média :
+http://lanticapitaliste.org
+Instagram : http://www.instagram.com/l_anticapitaliste
+Bluesky : https://bsky.app/profile/lanticapitaliste.bsky.social
+Twitter : http://www.twitter.com/Lanticapitalis1
+Tik Tok : http://www.tiktok.com/@lanticapitaliste
+Facebook : http://www.facebook.com/anticapitaliste.presse
+Threads : http://www.threads.net/@l_anticapitaliste</description>
+      <channelTitle>NPA - L’Anticapitaliste</channelTitle>
+      <videoId>nCYegiTCPmI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/nCYegiTCPmI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Akli Mellouli : « La réindustrialisation ne peut pas être un simple slogan. »</title>
+      <link>https://www.youtube.com/watch?v=ta6AjW--jGQ</link>
+      <guid>https://www.youtube.com/watch?v=ta6AjW--jGQ</guid>
+      <pubDate>2026-12-09T16:30:53+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>Notre sénateur Akli Mellouli interpelle le gouvernement concernant la supression de post de SDG Pharma à Sucy-en-Brie.</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>ta6AjW--jGQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/ta6AjW--jGQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sabrina Sebaihi : Palestine « La France condamne et les colonies s’étendent »</title>
+      <link>https://www.youtube.com/watch?v=0UjERdgju7Q</link>
+      <guid>https://www.youtube.com/watch?v=0UjERdgju7Q</guid>
+      <pubDate>2026-12-09T14:24:17+00:00</pubDate>
+      <author>Les Écologistes</author>
+      <description>De retour de Palestine,  notre députée Sabrina Sebaihi demande des sanctions contre ceux qui arment et financent la colonisation.</description>
+      <channelTitle>Les Écologistes</channelTitle>
+      <videoId>0UjERdgju7Q</videoId>
+      <enclosure url="https://i.ytimg.com/vi/0UjERdgju7Q/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
