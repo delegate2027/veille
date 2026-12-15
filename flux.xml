@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 15:30:43 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:46:03 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>« Les dividendes doivent cotiser à la retraite » | Fabien Roussel sur TF1</title>
+      <link>https://www.youtube.com/watch?v=bUCtVdH0AIA</link>
+      <guid>https://www.youtube.com/watch?v=bUCtVdH0AIA</guid>
+      <pubDate>2026-12-15T15:41:00+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>J’ai donné rendez-vous à Route nationale au pied de la tour abbatiale de Saint-Amand-les-Eaux, avant de prendre le volant pour aller à la rencontre d’un patron du ferroviaire et de ses salariés.
+
+À l’usine, une mère de quatre enfants m’explique qu’elle aime son métier, mais que l’aide qui lui permet de faire garder ses enfants avant l’école arrive à sa fin. Pourquoi devrait-elle renoncer à son travail ? Avec elle, je défends des horaires adaptés pour les parents qui élèvent seuls leurs enfants.
+
+Avec le chef d’entreprise, le débat porte sur le SMIC à 1 700 € net et sur le prix que nous sommes prêts à payer pour des trains fabriqués en France. Je défends aussi la retraite à 60 ans et la mise à contribution des dividendes pour la financer.
+
+00:00 À Saint-Amand-les-Eaux, les racines de mon engagement communiste
+03:27 Dans le ferroviaire, le débat sur les salaires et les délocalisations
+06:00 Paroles de salariées sur les horaires, le pouvoir d’achat et la retraite
+08:02 Comment nationaliser Total ?
+09:27 Salaires, allocations et défiance politique</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>bUCtVdH0AIA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/bUCtVdH0AIA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Je veux reconstruire la France du travail | Fabien Roussel sur BFMTV</title>
       <link>https://www.youtube.com/watch?v=jlr6gi48Uq8</link>
@@ -247,7 +268,7 @@ Adhérer à Nouvelle Énergie 👉: https://soutenir.unenouvelleenergie.fr/adhes
       <enclosure url="https://i.ytimg.com/vi/dZKUgOIl9ew/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Conférence de presse sur la protection de l'enfance (DIRECT)</title>
+      <title>Conférence de presse sur la protection de l'enfance</title>
       <link>https://www.youtube.com/watch?v=HLfRRTImHFw</link>
       <guid>https://www.youtube.com/watch?v=HLfRRTImHFw</guid>
       <pubDate>2026-12-15T09:03:17+00:00</pubDate>
@@ -323,7 +344,7 @@ Chapitres :
       <enclosure url="https://i.ytimg.com/vi/2WrXNUxDSUs/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Sortir des énergies fossiles et adapter la France</title>
+      <title>Sortir des énergies fossiles et adapter la France | PLAN CLIMAT DU PCF</title>
       <link>https://www.youtube.com/watch?v=TMXcEqkXsLY</link>
       <guid>https://www.youtube.com/watch?v=TMXcEqkXsLY</guid>
       <pubDate>2026-12-14T19:59:42+00:00</pubDate>
@@ -423,17 +444,6 @@ Rejoignez-nous : https://pourlecologie.fr</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>gIk3omfGWns</videoId>
       <enclosure url="https://i.ytimg.com/vi/gIk3omfGWns/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Historique : les écologistes soutiennent Jean-Luc Mélenchon ! Manon Aubry invitée de RMC</title>
-      <link>https://www.youtube.com/watch?v=AdZZtyxEkDo</link>
-      <guid>https://www.youtube.com/watch?v=AdZZtyxEkDo</guid>
-      <pubDate>2026-12-14T09:05:41+00:00</pubDate>
-      <author>Manon Aubry</author>
-      <description>RMC le 14 décembre 2026</description>
-      <channelTitle>Manon Aubry</channelTitle>
-      <videoId>AdZZtyxEkDo</videoId>
-      <enclosure url="https://i.ytimg.com/vi/AdZZtyxEkDo/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
