@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 17:45:48 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:01:31 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🏛️Lutte contre l'antisémitisme : LFI fait le taf !</title>
+      <link>https://www.youtube.com/watch?v=0_BQiDgYVqI</link>
+      <guid>https://www.youtube.com/watch?v=0_BQiDgYVqI</guid>
+      <pubDate>2026-12-15T17:45:37+00:00</pubDate>
+      <author>Danièle Obono</author>
+      <description>Intervention de Danièle Obono, mardi 15 décembre 2026 en conférence de presse du groupe de La France insoumise 
+
+---
+Mes réseaux sociaux
+➡️ X : https://x.com/DanieleObono
+➡️ Instagram :   / danieleobono  
+➡️ Facebook :   / danieleobono  
+➡️ Bluesky : https://bsky.app/profile/danieleobono...
+➡️ Threads : https://www.threads.com/@danieleobono
+➡️ TikTok :   / danieleobono  
+➡️ Telegram : https://t.me/DeputeeObono</description>
+      <channelTitle>Danièle Obono</channelTitle>
+      <videoId>0_BQiDgYVqI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/0_BQiDgYVqI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Mon discours sur le texte visant à garantir l'information des victimes de violences se*uelles</title>
       <link>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</link>
@@ -427,17 +448,6 @@ Ce soir, nous présentons la nouvelle version d’Empreinte 2050. Notre plan cli
       <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
       <videoId>TMXcEqkXsLY</videoId>
       <enclosure url="https://i.ytimg.com/vi/TMXcEqkXsLY/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Dans la France de Macron, personne n'échappe à la financiarisation...</title>
-      <link>https://www.youtube.com/watch?v=yW0HqfQb1kk</link>
-      <guid>https://www.youtube.com/watch?v=yW0HqfQb1kk</guid>
-      <pubDate>2026-12-14T17:16:37+00:00</pubDate>
-      <author>DAMIEN MAUDET</author>
-      <description />
-      <channelTitle>DAMIEN MAUDET</channelTitle>
-      <videoId>yW0HqfQb1kk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/yW0HqfQb1kk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
