@@ -4,8 +4,41 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 10:15:45 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:31:17 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Gabriel Attal sur RTL I Je réponds aux questions de Céline Landreau</title>
+      <link>https://www.youtube.com/watch?v=ASWaXFBvtq4</link>
+      <guid>https://www.youtube.com/watch?v=ASWaXFBvtq4</guid>
+      <pubDate>2026-12-15T10:30:43+00:00</pubDate>
+      <author>Gabriel Attal</author>
+      <description>Suivez l'action de Gabriel Attal sur les réseaux sociaux : 
+
+Facebook :   https://www.facebook.com/GabrielAttal
+Instagram : https://www.instagram.com/gabrielattal/
+TikTok : https://www.tiktok.com/@gabriel_attal
+X : https://x.com/GabrielAttal
+Sur WhatsApp : https://whatsapp.com/channel/0029VaEH...
+Sur Linkedin : https://www.linkedin.com/in/gabrielattal/
+Sur Threads : https://www.threads.com/@gabrielattal
+Sur Telegram : https://t.me/gabriel_attal</description>
+      <channelTitle>Gabriel Attal</channelTitle>
+      <videoId>ASWaXFBvtq4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/ASWaXFBvtq4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>JULIEN ODOUL : « Nous avons protégé le pouvoir d'achat de nos retraités ! »</title>
+      <link>https://www.youtube.com/watch?v=n52R79aSKJM</link>
+      <guid>https://www.youtube.com/watch?v=n52R79aSKJM</guid>
+      <pubDate>2026-12-15T10:30:15+00:00</pubDate>
+      <author>Rassemblement National</author>
+      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
+
+💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Rassemblement National</channelTitle>
+      <videoId>n52R79aSKJM</videoId>
+      <enclosure url="https://i.ytimg.com/vi/n52R79aSKJM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>David Lisnard face à Marc Olivier Fogiel sur RTL</title>
       <link>https://www.youtube.com/watch?v=XVzs-pCYG5o</link>
@@ -406,42 +439,6 @@ Retrouvez ici l’intégralité de l’émission du dimanche 13 décembre 2026.<
       <channelTitle>François-Xavier Bellamy</channelTitle>
       <videoId>VHQ5l8Vbp34</videoId>
       <enclosure url="https://i.ytimg.com/vi/VHQ5l8Vbp34/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La création d'un groupe d'étude sur le racisme à l'Assemblée nationale – En campagne #8</title>
-      <link>https://www.youtube.com/watch?v=ZKiqvj-qrK8</link>
-      <guid>https://www.youtube.com/watch?v=ZKiqvj-qrK8</guid>
-      <pubDate>2026-12-13T11:00:28+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Avec Danièle Obono.
-
-Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>ZKiqvj-qrK8</videoId>
-      <enclosure url="https://i.ytimg.com/vi/ZKiqvj-qrK8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Marine Tondelier annonce que la coalition avec La France insoumise est votée par Les Écologistes</title>
-      <link>https://www.youtube.com/watch?v=0L2ayraogas</link>
-      <guid>https://www.youtube.com/watch?v=0L2ayraogas</guid>
-      <pubDate>2026-12-13T09:25:42+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Aujourd'hui, les Ecologistes ont décidé de rejoindre la coalition autour de la candidature de Jean-Luc Mélenchon.
-
-Je quitte la course à l'Élysée, pas le débat présidentiel.
-
-Quel que soit notre âge, notre ancienneté dans le mouvement, chacun·e a conscience de vivre l'élection la plus dangereuse de nos vies.
-
-Et nous allons mettre toutes nos forces dans la bataille.
-
-Parce que la politique, ce n'est pas seulement une affaire de savoir avec qui l'on se bat. C'est d'abord une affaire de savoir pour qui l'on se bat.
-
-Ce matin, les Écologistes changent de rôle. Ils ne changent ni de convictions, ni de détermination.
-
-Rejoignez nous ! http://pourlecologie.fr</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>0L2ayraogas</videoId>
-      <enclosure url="https://i.ytimg.com/vi/0L2ayraogas/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
