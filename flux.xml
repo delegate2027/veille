@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 21:45:59 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:00:57 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Conférence de presse sur la protection de l'enfance</title>
+      <link>https://www.youtube.com/watch?v=HLfRRTImHFw</link>
+      <guid>https://www.youtube.com/watch?v=HLfRRTImHFw</guid>
+      <pubDate>2026-12-15T21:58:16+00:00</pubDate>
+      <author>Bruno Retailleau</author>
+      <description>Mardi 15 décembre 2026</description>
+      <channelTitle>Bruno Retailleau</channelTitle>
+      <videoId>HLfRRTImHFw</videoId>
+      <enclosure url="https://i.ytimg.com/vi/HLfRRTImHFw/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>« Une campagne, c'est une flamme, pas la recherche de boucs émissaires » | Édouard Philippe</title>
       <link>https://www.youtube.com/watch?v=UuuKWJgM_Tk</link>
@@ -414,17 +425,6 @@ Sur Telegram : https://t.me/gabriel_attal</description>
       <channelTitle>Manuel Bompard</channelTitle>
       <videoId>dZKUgOIl9ew</videoId>
       <enclosure url="https://i.ytimg.com/vi/dZKUgOIl9ew/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Conférence de presse sur la protection de l'enfance</title>
-      <link>https://www.youtube.com/watch?v=HLfRRTImHFw</link>
-      <guid>https://www.youtube.com/watch?v=HLfRRTImHFw</guid>
-      <pubDate>2026-12-15T09:03:17+00:00</pubDate>
-      <author>Bruno Retailleau</author>
-      <description>Mardi 15 décembre 2026</description>
-      <channelTitle>Bruno Retailleau</channelTitle>
-      <videoId>HLfRRTImHFw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/HLfRRTImHFw/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Clémence Guetté invitée de la matinale de France Inter</title>
