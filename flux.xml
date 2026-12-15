@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 11:45:45 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:53 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>La liberté : une révolte permanente</title>
+      <link>https://www.youtube.com/watch?v=Sneh8kPza5Y</link>
+      <guid>https://www.youtube.com/watch?v=Sneh8kPza5Y</guid>
+      <pubDate>2026-12-15T11:45:15+00:00</pubDate>
+      <author>JEAN-LUC MÉLENCHON</author>
+      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'un discours sur l'abolition de l'esclavage devant une statue de l'esclave tanbouyé, à l'ancienne Habitation Duchamp entre Saint-Pierre et Le Prêcheur, avec Marcelin Nadeau, député du Nord de la Martinique, Christian Rapha, ancien maire de Saint-Pierre, et Ludmilla Larade-Eustache, actuelle maire de Saint-Pierre, le 14 décembre 2026.
+
+**SUIVEZ-MOI SUR**
+- Twitch : https://www.twitch.tv/jlmelenchon 
+- Tiktok : https://www.tiktok.com/@jlmelenchon  
+- Facebook : https://www.facebook.com/JLMelenchon/ 
+- Twitter :  https://twitter.com/JLMelenchon
+- Instagram : https://www.instagram.com/jlmelenchon/
+- Threads : https://www.threads.net/@jlmelenchon 
+- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
+- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
+      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
+      <videoId>Sneh8kPza5Y</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Sneh8kPza5Y/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Gabriel Attal sur RTL I Je réponds aux questions de Céline Landreau</title>
       <link>https://www.youtube.com/watch?v=ASWaXFBvtq4</link>
@@ -424,21 +445,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>txdgqvryGB0</videoId>
       <enclosure url="https://i.ytimg.com/vi/txdgqvryGB0/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>« En s'alliant à LFI, les écologistes sont disqualifiés à jamais pour nous parler de morale »</title>
-      <link>https://www.youtube.com/watch?v=VHQ5l8Vbp34</link>
-      <guid>https://www.youtube.com/watch?v=VHQ5l8Vbp34</guid>
-      <pubDate>2026-12-13T14:09:04+00:00</pubDate>
-      <author>François-Xavier Bellamy</author>
-      <description>Invité de Guillaume Daret dans BFM Politique, François-Xavier Bellamy revient sur les grands sujets de l’actualité : le ralliement des écologistes à Jean-Luc Mélenchon, les renoncements de la gauche, le bilan d’Emmanuel Macron, la faillite du système éducatif, la déchéance de nationalité, la politique migratoire, ou encore la polémique autour des vitraux de Notre-Dame.
-
-Une heure de débat pour défendre une autre vision de l’avenir de la France, renouer avec le bon sens et sortir de l’impuissance politique.
-
-Retrouvez ici l’intégralité de l’émission du dimanche 13 décembre 2026.</description>
-      <channelTitle>François-Xavier Bellamy</channelTitle>
-      <videoId>VHQ5l8Vbp34</videoId>
-      <enclosure url="https://i.ytimg.com/vi/VHQ5l8Vbp34/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
