@@ -4,8 +4,25 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 18:01:31 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:15:37 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Nous supprimerons l'octroi de mer | Marine Le Pen sur Réunion la 1ère</title>
+      <link>https://www.youtube.com/watch?v=SoAtSdhho4Q</link>
+      <guid>https://www.youtube.com/watch?v=SoAtSdhho4Q</guid>
+      <pubDate>2026-12-15T18:06:34+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>Marine Le Pen était l'invitée du JT de 19h de Réunion la 1ère, le 15 décembre 2026, au deuxième jour de son déplacement à La Réunion. Interview en intégralité.
+
+Au programme : la vie chère et la suppression de l'octroi de mer (1,8 milliard d'euros par an rendus aux consommateurs), la baisse de la TVA sur l'énergie à 5,5 %, le pouvoir d'achat et les salaires (+10 % avec exonération de charges), le projet de train, le port du voile dans l'espace public, l'abolition de l'esclavage, les associations politisées et leurs subventions, la décision de la Cour de cassation, l'hommage national à Ginette Kolinka.
+
+🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
+
+#MarineLePen #LaRéunion #Présidentielle2027</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>SoAtSdhho4Q</videoId>
+      <enclosure url="https://i.ytimg.com/vi/SoAtSdhho4Q/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>🏛️Lutte contre l'antisémitisme : LFI fait le taf !</title>
       <link>https://www.youtube.com/watch?v=0_BQiDgYVqI</link>
@@ -433,21 +450,6 @@ Chapitres :
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>2WrXNUxDSUs</videoId>
       <enclosure url="https://i.ytimg.com/vi/2WrXNUxDSUs/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sortir des énergies fossiles et adapter la France | PLAN CLIMAT DU PCF</title>
-      <link>https://www.youtube.com/watch?v=TMXcEqkXsLY</link>
-      <guid>https://www.youtube.com/watch?v=TMXcEqkXsLY</guid>
-      <pubDate>2026-12-14T19:59:42+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>🔴 En direct · Empreinte 2050, le plan climat du PCF
-
-Comment réduire notre empreinte carbone, produire en France et protéger la population face aux canicules et aux inondations ?
-
-Ce soir, nous présentons la nouvelle version d’Empreinte 2050. Notre plan climat s’enrichit d’un volet consacré à l’adaptation de nos logements, de nos villes et de nos services publics au changement climatique.</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>TMXcEqkXsLY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/TMXcEqkXsLY/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
