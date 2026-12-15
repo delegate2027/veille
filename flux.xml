@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 17:15:41 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:30:46 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Mon discours sur le texte visant à garantir l'information des victimes de violences se*uelles</title>
+      <link>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</link>
+      <guid>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</guid>
+      <pubDate>2026-12-15T17:16:30+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>🎙« Nous disons à toutes les victimes de violences : il ne reste que 5 mois d’hypocrisie.
+
+Dès 2027, nous investirons les 5 milliards d’€ nécessaires pour lutter contre toutes les violences faites aux femmes et aux enfants »</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>PQ5n0gWB8Xg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/PQ5n0gWB8Xg/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>La France qui lutte : avec Jonathan Ruff, du collectif Tsedek – En campagne #8</title>
       <link>https://www.youtube.com/watch?v=8hWHz-69Q9Q</link>
@@ -425,34 +438,6 @@ Ce soir, nous présentons la nouvelle version d’Empreinte 2050. Notre plan cli
       <channelTitle>DAMIEN MAUDET</channelTitle>
       <videoId>yW0HqfQb1kk</videoId>
       <enclosure url="https://i.ytimg.com/vi/yW0HqfQb1kk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SOUSCRIPTION 2026 : construire une gauche RÉVOLUTIONNAIRE à la hauteur de la période - Anasse Kazib</title>
-      <link>https://www.youtube.com/watch?v=ck61RCO-sY0</link>
-      <guid>https://www.youtube.com/watch?v=ck61RCO-sY0</guid>
-      <pubDate>2026-12-14T16:58:55+00:00</pubDate>
-      <author>Révolution Permanente</author>
-      <description>Fais un don à Révolution Permanente : https://don.revolutionpermanente.fr/
-
-Après plus de dix ans de combats aux côtés des travailleurs et de la jeunesse, Révolution Permanente avance. Mais face aux défis politiques des prochaines années, nous devons changer d’échelle. Anasse Kazib, Elsa Marcel et Alexis Durey expliquent pourquoi pour faire entendre une voix ouvrière, communiste et révolutionnaire en 2027 et construire une grande organisation révolutionnaire, nous avons besoin de votre soutien !
-
-➡️ Rejoignez la campagne d'Anasse Kazib 2027 : anasse2027.fr
-
-Abonnez-vous à notre chaîne YouTube !
-➡️ Pour nous rejoindre : https://nousrejoindre.revolutionpermanente.fr/
-▁▁▁▁▁▁▁▁▁▁▁▁▁▁
-
-★ Révolution Permanente, l'information du bon côté de la barricade : http://www.revolutionpermanente.fr/
-
-★ Retrouvez-nous sur les réseaux sociaux :
-▸Facebook ▸ https://www.facebook.com/RevolutionPermanente.fr
-▸Twitter ▸ https://twitter.com/@RevPermanente
-▸Instagram ▸ https://www.instagram.com/revolutionpermanente.fr/
-▸Telegram ▸ https://t.me/revolution_permanente
-▸Tiktok ▸ https://www.tiktok.com/@revpermanente</description>
-      <channelTitle>Révolution Permanente</channelTitle>
-      <videoId>ck61RCO-sY0</videoId>
-      <enclosure url="https://i.ytimg.com/vi/ck61RCO-sY0/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
