@@ -4,39 +4,48 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 05:45:41 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:01:09 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
-      <title>Historique : les écologistes soutiennent Jean-Luc Mélenchon ! Manon Aubry invitée de RMC</title>
-      <link>https://www.youtube.com/watch?v=AdZZtyxEkDo</link>
-      <guid>https://www.youtube.com/watch?v=AdZZtyxEkDo</guid>
-      <pubDate>2026-12-14T09:05:41+00:00</pubDate>
-      <author>Manon Aubry</author>
-      <description>RMC le 14 décembre 2026</description>
-      <channelTitle>Manon Aubry</channelTitle>
-      <videoId>AdZZtyxEkDo</videoId>
-      <enclosure url="https://i.ytimg.com/vi/AdZZtyxEkDo/maxresdefault.jpg" type="image/jpeg" />
+      <title>🎙Mon discours sur la loi « protection des enfants ».</title>
+      <link>https://www.youtube.com/watch?v=qikj6ejO2hU</link>
+      <guid>https://www.youtube.com/watch?v=qikj6ejO2hU</guid>
+      <pubDate>2026-12-10T17:11:38+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>« Les seules solutions qui vaillent sont l’entretien annuel individuel de détection des violences pour tous les enfants, des séances d’EVARS trois fois par an pour tous les élèves avec des adultes formés, la renationalisation de l’ASE, et 2 milliards a minima pour lutter contre toutes les violences faites aux enfants, s’ajoutant aux 3 milliards a minima pour lutter contre les violences faites aux femmes.
+
+C’est ce que le gouvernement insoumis fera. Car nous faisons un travail sérieux, comme les enfants font un travail sérieux parce que les enfants sont des gens sérieux. Dès 2027, ils pourront vivre leur vie sérieusement »
+
+🎙Mon discours sur la loi « protection des enfants ».</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>qikj6ejO2hU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/qikj6ejO2hU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>🔴 Élection présidentielle, sondages, budget : Manuel Bompard, invité de LCI !</title>
-      <link>https://www.youtube.com/watch?v=w45uTqRh7LE</link>
-      <guid>https://www.youtube.com/watch?v=w45uTqRh7LE</guid>
-      <pubDate>2026-12-07T08:27:16+00:00</pubDate>
-      <author>Manuel Bompard</author>
-      <description>📺 Retrouvez en intégralité mon passage dans la matinale sur LCI du lundi 7 décembre 2026.
-----------
-📲 Abonnez-vous à mes réseaux sociaux !
+      <title>Mon discours sur le texte visant à "améliorer les moyens de l'Agence de gestion et de recouvrement"</title>
+      <link>https://www.youtube.com/watch?v=SMSdTDQiOgs</link>
+      <guid>https://www.youtube.com/watch?v=SMSdTDQiOgs</guid>
+      <pubDate>2026-12-08T12:51:27+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>🎙La bascule autoritaire s’installe. Il y a celles et ceux, comme vous et vos collègues, qui y contribuent directement. Et les autres, qui y concourent par leur silence.
 
-👉 Telegram : https://t.me/manuelbompard
-👉 WhatsApp : https://whatsapp.com/channel/0029VaEf0Nb3WHTPQnoc610K
-👉 X (Twitter) : https://twitter.com/mbompard
-👉 Tiktok : https://www.tiktok.com/@manuelbompard
-👉 Instagram : https://www.instagram.com/manuelbompard/
-👉 Facebook : https://www.facebook.com/mbompard/
-👉 Linkedin : https://www.linkedin.com/in/manuelbompard/?originalSubdomain=fr</description>
-      <channelTitle>Manuel Bompard</channelTitle>
-      <videoId>w45uTqRh7LE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/w45uTqRh7LE/maxresdefault.jpg" type="image/jpeg" />
+En 2027, nous mettrons fin à cette fuite en avant sécuritaire, au tout carcéral, nous sortirons de l’État d’urgence permanent et nous renforcerons l’indépendance de la Justice vis-à-vis de l’exécutif. Une Justice qui sera dotée de moyens humains et financiers pour être bien rendue, dans des délais raisonnables.</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>SMSdTDQiOgs</videoId>
+      <enclosure url="https://i.ytimg.com/vi/SMSdTDQiOgs/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>L’autorisation du DPI-A a été votée cette semaine à l’Assemblée.</title>
+      <link>https://www.youtube.com/watch?v=qneg1ZrzrL8</link>
+      <guid>https://www.youtube.com/watch?v=qneg1ZrzrL8</guid>
+      <pubDate>2026-12-07T08:28:48+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>L’autorisation du DPI-A a été votée cette semaine à l’Assemblée. C’est une avancée majeure pour la santé des femmes en parcours PMA.
+
+Maintenant, en route vers le Sénat !</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>qneg1ZrzrL8</videoId>
+      <enclosure url="https://i.ytimg.com/vi/qneg1ZrzrL8/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
