@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 15:15:45 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:30:43 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Je veux reconstruire la France du travail | Fabien Roussel sur BFMTV</title>
+      <link>https://www.youtube.com/watch?v=jlr6gi48Uq8</link>
+      <guid>https://www.youtube.com/watch?v=jlr6gi48Uq8</guid>
+      <pubDate>2026-12-15T15:17:07+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>Pourquoi produire la prochaine 2 CV à l’étranger quand on pourrait la fabriquer à Poissy ? C’est la France du travail que je veux reconstruire. Sur BFMTV, je défends des propositions concrètes pour produire en France, baisser de 30 % la facture d’énergie et faire cotiser les dividendes pour financer nos retraites.
+
+Dans cet entretien, je reviens aussi sur ma candidature à la présidentielle de 2027, la situation à Mayotte, la lutte contre le racisme et l’antisémitisme et le budget d’austérité de Sébastien Lecornu.
+
+00:00 Présidentielle 2027 et situation à Mayotte
+06:31 Gauche, alliances et lutte contre l’antisémitisme
+18:36 Vote utile et candidature communiste
+23:04 Produire en France, défendre les salaires et les retraites
+34:37 Énergie, pouvoir d’achat et nationalisations
+41:23 Budget et censure du gouvernement Lecornu</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>jlr6gi48Uq8</videoId>
+      <enclosure url="https://i.ytimg.com/vi/jlr6gi48Uq8/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Au Liban, la situation urge et l'instabilité est grandissante | Geneviève Darrieussecq</title>
       <link>https://www.youtube.com/watch?v=WwgVaFZNuTM</link>
@@ -414,32 +434,6 @@ Rejoignez-nous : https://pourlecologie.fr</description>
       <channelTitle>Manon Aubry</channelTitle>
       <videoId>AdZZtyxEkDo</videoId>
       <enclosure url="https://i.ytimg.com/vi/AdZZtyxEkDo/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Les RDV de l'UDR avec Pierre Ménat : L'Europe entre Poutine &amp; Trump !</title>
-      <link>https://www.youtube.com/watch?v=GLmFooI7RYw</link>
-      <guid>https://www.youtube.com/watch?v=GLmFooI7RYw</guid>
-      <pubDate>2026-12-14T08:42:22+00:00</pubDate>
-      <author>UDR</author>
-      <description>Crédits Vidéo : UDR
-
-----------------------------------------------
-
-► Rejoignez l'UDR ici :
-https://www.udr.fr/
-https://www.instagram.com/partiudr
-https://www.tiktok.com/@partiudr
-https://www.facebook.com/udrofficiel
-https://twitter.com/partiudr
-
-----------------------------------------------
-
-► Rejoindre notre chaîne YouTube : https://www.youtube.com/@partiudr
-
-#UDR #EricCiotti</description>
-      <channelTitle>UDR</channelTitle>
-      <videoId>GLmFooI7RYw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/GLmFooI7RYw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
