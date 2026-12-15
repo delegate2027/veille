@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 08:45:45 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:59 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>SÉBASTIEN CHENU est l'invité de la matinale de FRANCE INFO !</title>
+      <link>https://www.youtube.com/watch?v=qy7DLErQCrc</link>
+      <guid>https://www.youtube.com/watch?v=qy7DLErQCrc</guid>
+      <pubDate>2026-12-15T08:54:56+00:00</pubDate>
+      <author>Rassemblement National</author>
+      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
+
+💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
+      <channelTitle>Rassemblement National</channelTitle>
+      <videoId>qy7DLErQCrc</videoId>
+      <enclosure url="https://i.ytimg.com/vi/qy7DLErQCrc/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Clémence Guetté invitée de la matinale de France Inter</title>
       <link>https://www.youtube.com/watch?v=g0RW7tGmXMw</link>
@@ -208,19 +221,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>bo9aCi6rR2s</videoId>
       <enclosure url="https://i.ytimg.com/vi/bo9aCi6rR2s/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>ALEKSANDAR NIKOLIC est SEUL CONTRE TOUS sur LCI !</title>
-      <link>https://www.youtube.com/watch?v=YM19NSAkHtA</link>
-      <guid>https://www.youtube.com/watch?v=YM19NSAkHtA</guid>
-      <pubDate>2026-12-14T10:10:27+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>YM19NSAkHtA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/YM19NSAkHtA/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Marine Tondelier défend la coalition avec LFI et Jean-Luc Mélenchon après le vote (Le Grand Jury)</title>
