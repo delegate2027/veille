@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 16:30:52 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:45:59 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Budget 2027 : Robin des Bois à l'envers, les riches épargnés par le 49.3</title>
+      <link>https://www.youtube.com/watch?v=HuIwqQT1j9A</link>
+      <guid>https://www.youtube.com/watch?v=HuIwqQT1j9A</guid>
+      <pubDate>2026-12-15T16:30:02+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Éric Coquerel en point presse hebdomadaire du groupe LFI, le mardi 15 décembre 2026 :
+
+Le gouvernement impose son budget par 49.3, avec la complicité du Rassemblement national. Pour la cinquième année consécutive, l'Assemblée nationale ne pourra pas voter le budget.
+
+Un budget à l'envers de Robin des Bois : les plus modestes paient tandis que les ultra-riches sont épargnés. Dans le même temps, les coupes budgétaires se poursuivent dans les services publics et aucune mesure sérieuse n'est prévue pour anticiper les conséquences du changement climatique.
+
+Un budget qui aggrave les difficultés des Français. Nous voterons la censure.
+
+👍 Pensez à liker, commenter et partager cette vidéo !
+🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>HuIwqQT1j9A</videoId>
+      <enclosure url="https://i.ytimg.com/vi/HuIwqQT1j9A/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Julie Laernoes : "Contre le vote des député·es et des sénateur·ices, vous persistez."</title>
       <link>https://www.youtube.com/watch?v=ETq-Ln_tEE8</link>
@@ -435,19 +455,6 @@ Abonnez-vous à notre chaîne YouTube !
       <channelTitle>Révolution Permanente</channelTitle>
       <videoId>ck61RCO-sY0</videoId>
       <enclosure url="https://i.ytimg.com/vi/ck61RCO-sY0/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Le dossier du jour : contre le racisme, 1 coup KO ! – En campagne #8</title>
-      <link>https://www.youtube.com/watch?v=oB9Pw9g3kY0</link>
-      <guid>https://www.youtube.com/watch?v=oB9Pw9g3kY0</guid>
-      <pubDate>2026-12-14T16:36:16+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Avec Bally Bagayoko et Seumboy (Histoires Crépues).
-
-Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>oB9Pw9g3kY0</videoId>
-      <enclosure url="https://i.ytimg.com/vi/oB9Pw9g3kY0/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
