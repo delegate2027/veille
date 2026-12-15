@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 11:16:00 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:31:07 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Gabriel Attal sur RTL I Je réponds aux questions de Céline Landreau</title>
@@ -145,7 +145,7 @@ Dynamique de notre campagne, coalition avec Les Écologistes, David Lisnard : à
       <enclosure url="https://i.ytimg.com/vi/dScgSN5dij0/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>La France de Mélenchon</title>
+      <title>Ce que sera la France de Mélenchon - Discours de Fleury-Mérogis</title>
       <link>https://www.youtube.com/watch?v=Pmhp2LxXSFU</link>
       <guid>https://www.youtube.com/watch?v=Pmhp2LxXSFU</guid>
       <pubDate>2026-12-15T07:00:26+00:00</pubDate>
