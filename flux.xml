@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:59 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:15:46 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Conférence de presse sur la protection de l'enfance (DIRECT)</title>
+      <link>https://www.youtube.com/watch?v=HLfRRTImHFw</link>
+      <guid>https://www.youtube.com/watch?v=HLfRRTImHFw</guid>
+      <pubDate>2026-12-15T09:03:17+00:00</pubDate>
+      <author>Bruno Retailleau</author>
+      <description>Mardi 15 décembre 2026</description>
+      <channelTitle>Bruno Retailleau</channelTitle>
+      <videoId>HLfRRTImHFw</videoId>
+      <enclosure url="https://i.ytimg.com/vi/HLfRRTImHFw/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>SÉBASTIEN CHENU est l'invité de la matinale de FRANCE INFO !</title>
       <link>https://www.youtube.com/watch?v=qy7DLErQCrc</link>
@@ -445,17 +456,6 @@ Mes réseaux sociaux
       <channelTitle>Danièle Obono</channelTitle>
       <videoId>CB7lGplJDg0</videoId>
       <enclosure url="https://i.ytimg.com/vi/CB7lGplJDg0/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>En campagne #8 – Contre le racisme : 1 coup KO ! – L'édito de Mathilde Panot.</title>
-      <link>https://www.youtube.com/watch?v=Hc37uh0V8r4</link>
-      <guid>https://www.youtube.com/watch?v=Hc37uh0V8r4</guid>
-      <pubDate>2026-12-12T11:00:36+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>Hc37uh0V8r4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Hc37uh0V8r4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
