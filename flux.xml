@@ -4,8 +4,25 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 16 Dec 2026 17:01:00 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:15:43 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Périscolaire, protection de l’enfance, solidarité internationale | Dans les couloirs du Conseil #10</title>
+      <link>https://www.youtube.com/watch?v=Erio8P9QHv4</link>
+      <guid>https://www.youtube.com/watch?v=Erio8P9QHv4</guid>
+      <pubDate>2026-12-16T17:05:34+00:00</pubDate>
+      <author>SOPHIA CHIKIROU</author>
+      <description>🔴 Dans les couloirs du Conseil de Paris
+
+Nous reviendrons sur les délibérations autour du périscolaire et de la protection des enfants, la solidarité internationale notamment avec l’Ukraine, le Congo et Gaza, la marchandisation du sport parisien ainsi que le projet Thermo-sur-Seine.
+
+Nous répondrons également à toutes vos questions en direct.
+
+Rendez-vous à 19h30 dans les couloirs du Conseil.</description>
+      <channelTitle>SOPHIA CHIKIROU</channelTitle>
+      <videoId>Erio8P9QHv4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Erio8P9QHv4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Adés The Planet, l'invitée musicale ! – En campagne #8</title>
       <link>https://www.youtube.com/watch?v=j-4fwZAYIzg</link>
@@ -443,26 +460,6 @@ En 2027, nous mettrons fin à cette fuite en avant sécuritaire, au tout carcér
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>Sneh8kPza5Y</videoId>
       <enclosure url="https://i.ytimg.com/vi/Sneh8kPza5Y/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gabriel Attal sur RTL I Je réponds aux questions de Céline Landreau</title>
-      <link>https://www.youtube.com/watch?v=ASWaXFBvtq4</link>
-      <guid>https://www.youtube.com/watch?v=ASWaXFBvtq4</guid>
-      <pubDate>2026-12-15T10:30:43+00:00</pubDate>
-      <author>Gabriel Attal</author>
-      <description>Suivez l'action de Gabriel Attal sur les réseaux sociaux : 
-
-Facebook :   https://www.facebook.com/GabrielAttal
-Instagram : https://www.instagram.com/gabrielattal/
-TikTok : https://www.tiktok.com/@gabriel_attal
-X : https://x.com/GabrielAttal
-Sur WhatsApp : https://whatsapp.com/channel/0029VaEH...
-Sur Linkedin : https://www.linkedin.com/in/gabrielattal/
-Sur Threads : https://www.threads.com/@gabrielattal
-Sur Telegram : https://t.me/gabriel_attal</description>
-      <channelTitle>Gabriel Attal</channelTitle>
-      <videoId>ASWaXFBvtq4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/ASWaXFBvtq4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
