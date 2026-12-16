@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 16 Dec 2026 16:01:28 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:15:35 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>🟧 L’école de l’émancipation contre la marchandisation de l’école - Le débat face au Medef</title>
@@ -401,26 +401,6 @@ En 2027, nous mettrons fin à cette fuite en avant sécuritaire, au tout carcér
       <enclosure url="https://i.ytimg.com/vi/rjNigcBYgxw/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Une voiture neuve ne doit pas devenir un luxe !</title>
-      <link>https://www.youtube.com/watch?v=FANXdZsF9hs</link>
-      <guid>https://www.youtube.com/watch?v=FANXdZsF9hs</guid>
-      <pubDate>2026-12-15T11:59:44+00:00</pubDate>
-      <author>Jordan Bardella</author>
-      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
-
-Suivez-moi sur mes réseaux sociaux ! ⤵️
-🔵 Facebook : https://www.facebook.com/JordanBardella
-📸 Instagram : https://www.instagram.com/jordanbardella/
-🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
-⚫️ X : https://x.com/J_Bardella
-📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
-
-🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
-      <channelTitle>Jordan Bardella</channelTitle>
-      <videoId>FANXdZsF9hs</videoId>
-      <enclosure url="https://i.ytimg.com/vi/FANXdZsF9hs/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>La liberté : une insoumission permanente</title>
       <link>https://www.youtube.com/watch?v=Sneh8kPza5Y</link>
       <guid>https://www.youtube.com/watch?v=Sneh8kPza5Y</guid>
@@ -481,6 +461,19 @@ Sur Telegram : https://t.me/gabriel_attal</description>
       <channelTitle>Manuel Bompard</channelTitle>
       <videoId>dZKUgOIl9ew</videoId>
       <enclosure url="https://i.ytimg.com/vi/dZKUgOIl9ew/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Clémence Guetté invitée de la matinale de France Inter</title>
+      <link>https://www.youtube.com/watch?v=g0RW7tGmXMw</link>
+      <guid>https://www.youtube.com/watch?v=g0RW7tGmXMw</guid>
+      <pubDate>2026-12-15T07:39:41+00:00</pubDate>
+      <author>Clémence Guetté</author>
+      <description>J'étais ce matin l'invitée de la matinale de France Inter, face à Benjamin Duhamel. 
+
+Dynamique de notre campagne, coalition avec Les Écologistes, David Lisnard : à revoir en intégralité !</description>
+      <channelTitle>Clémence Guetté</channelTitle>
+      <videoId>g0RW7tGmXMw</videoId>
+      <enclosure url="https://i.ytimg.com/vi/g0RW7tGmXMw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
