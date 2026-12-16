@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 16 Dec 2026 20:01:06 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:15:48 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Je suis prête à tous les sacrifices pour les Français | Marine Le Pen sur BFMTV</title>
+      <link>https://www.youtube.com/watch?v=SZJGuH9ES-M</link>
+      <guid>https://www.youtube.com/watch?v=SZJGuH9ES-M</guid>
+      <pubDate>2026-12-16T19:55:45+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>Marine Le Pen était l'invitée de BFMTV le 16 décembre 2026, en direct de La Réunion, au dernier jour de son déplacement dans l'océan Indien. Interview en intégralité.
+
+Au programme : l'abandon des outre-mer, le budget et les retraites, la date de la présidentielle, son pourvoi en cassation et sa candidature en 2027.
+
+🔔 Abonnez-vous à la chaîne de Marine Le Pen : @MarineLePenOfficiel</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>SZJGuH9ES-M</videoId>
+      <enclosure url="https://i.ytimg.com/vi/SZJGuH9ES-M/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Jean-Luc Mélenchon invité de RCI Guadeloupe</title>
       <link>https://www.youtube.com/watch?v=0dAzDkysT0s</link>
@@ -476,17 +491,6 @@ Dès 2027, nous investirons les 5 milliards d’€ nécessaires pour lutter con
       <channelTitle>Gabrielle Cathala</channelTitle>
       <videoId>PQ5n0gWB8Xg</videoId>
       <enclosure url="https://i.ytimg.com/vi/PQ5n0gWB8Xg/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La France qui lutte : avec Jonathan Ruff, du collectif Tsedek – En campagne #8</title>
-      <link>https://www.youtube.com/watch?v=8hWHz-69Q9Q</link>
-      <guid>https://www.youtube.com/watch?v=8hWHz-69Q9Q</guid>
-      <pubDate>2026-12-15T17:00:01+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>8hWHz-69Q9Q</videoId>
-      <enclosure url="https://i.ytimg.com/vi/8hWHz-69Q9Q/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
