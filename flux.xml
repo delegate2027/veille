@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 16 Dec 2026 19:30:40 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:45:33 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Jean-Luc Mélenchon invité de RCI Guadeloupe</title>
+      <link>https://www.youtube.com/watch?v=0dAzDkysT0s</link>
+      <guid>https://www.youtube.com/watch?v=0dAzDkysT0s</guid>
+      <pubDate>2026-12-16T19:32:59+00:00</pubDate>
+      <author>JEAN-LUC MÉLENCHON</author>
+      <description>Jean-Luc Mélenchon est intervenu au JT de RCI Guadeloupe, le 16 décembre 2026.
+
+**SUIVEZ-MOI SUR**
+- Twitch : https://www.twitch.tv/jlmelenchon 
+- Tiktok : https://www.tiktok.com/@jlmelenchon  
+- Facebook : https://www.facebook.com/JLMelenchon/ 
+- Twitter :  https://twitter.com/JLMelenchon
+- Instagram : https://www.instagram.com/jlmelenchon/
+- Threads : https://www.threads.net/@jlmelenchon 
+- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
+- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
+      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
+      <videoId>0dAzDkysT0s</videoId>
+      <enclosure url="https://i.ytimg.com/vi/0dAzDkysT0s/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>🔴 EN DIRECT | Marine Le Pen depuis La Réunion (BFMTV)</title>
       <link>https://www.youtube.com/watch?v=KSS_DZu9lQU</link>
@@ -466,26 +487,6 @@ Dès 2027, nous investirons les 5 milliards d’€ nécessaires pour lutter con
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>8hWHz-69Q9Q</videoId>
       <enclosure url="https://i.ytimg.com/vi/8hWHz-69Q9Q/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Budget 2027 : Robin des Bois à l'envers, les riches épargnés par le 49.3</title>
-      <link>https://www.youtube.com/watch?v=HuIwqQT1j9A</link>
-      <guid>https://www.youtube.com/watch?v=HuIwqQT1j9A</guid>
-      <pubDate>2026-12-15T16:30:02+00:00</pubDate>
-      <author>Eric Coquerel</author>
-      <description>Éric Coquerel en point presse hebdomadaire du groupe LFI, le mardi 15 décembre 2026 :
-
-Le gouvernement impose son budget par 49.3, avec la complicité du Rassemblement national. Pour la cinquième année consécutive, l'Assemblée nationale ne pourra pas voter le budget.
-
-Un budget à l'envers de Robin des Bois : les plus modestes paient tandis que les ultra-riches sont épargnés. Dans le même temps, les coupes budgétaires se poursuivent dans les services publics et aucune mesure sérieuse n'est prévue pour anticiper les conséquences du changement climatique.
-
-Un budget qui aggrave les difficultés des Français. Nous voterons la censure.
-
-👍 Pensez à liker, commenter et partager cette vidéo !
-🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
-      <channelTitle>Eric Coquerel</channelTitle>
-      <videoId>HuIwqQT1j9A</videoId>
-      <enclosure url="https://i.ytimg.com/vi/HuIwqQT1j9A/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
