@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 16 Dec 2026 08:01:19 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:15:44 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Hommage à Ginette Kolinka, budget parisien et Préfecture de police | Dans les couloirs du Conseil #9</title>
@@ -20,23 +20,6 @@ Nous répondrons également à toutes vos questions en direct.</description>
       <channelTitle>SOPHIA CHIKIROU</channelTitle>
       <videoId>wlgecN8uoNI</videoId>
       <enclosure url="https://i.ytimg.com/vi/wlgecN8uoNI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Vie chère, logement, sécurité : Marine Le Pen en meeting à La Réunion</title>
-      <link>https://www.youtube.com/watch?v=4FDMdOEzZIE</link>
-      <guid>https://www.youtube.com/watch?v=4FDMdOEzZIE</guid>
-      <pubDate>2026-12-15T22:42:59+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>Marine Le Pen était en meeting à La Réunion le 15 décembre 2026, au terme de son déplacement dans l'île.
-
-Au programme : la vie chère et la suppression de l'octroi de mer, le logement social, les normes européennes, les impôts de production, l'apprentissage, la sécurité et l'immigration.
-
-🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-#MarineLePen #LaRéunion #Présidentielle2027</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>4FDMdOEzZIE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/4FDMdOEzZIE/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Sarah Knafo face à un militant communiste et à la rédaction de LCI !</title>
@@ -504,6 +487,17 @@ Chapitres :
       <channelTitle>Antoine Léaument</channelTitle>
       <videoId>Pmhp2LxXSFU</videoId>
       <enclosure url="https://i.ytimg.com/vi/Pmhp2LxXSFU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Budget, retraite et censure du gouvernement Lecornu : Eric Coquerel invité de LCP</title>
+      <link>https://www.youtube.com/watch?v=2WrXNUxDSUs</link>
+      <guid>https://www.youtube.com/watch?v=2WrXNUxDSUs</guid>
+      <pubDate>2026-12-14T21:45:11+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Eric Coquerel était l'invité de "Lundi c'est politique" sur LCP, le lundi 14 décembre, sur le budget et les motions de censure contre le gouvernement Lecornu à la suite des 49.3 sur le PLFSS et PLF. Mais aussi sur les retraites et de la présidentielle de 2027.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>2WrXNUxDSUs</videoId>
+      <enclosure url="https://i.ytimg.com/vi/2WrXNUxDSUs/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
