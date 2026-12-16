@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 16 Dec 2026 11:15:45 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:30:48 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Marine Le Pen, invitée de BFMTV depuis l'île de La Réunion</title>
+      <link>https://www.youtube.com/watch?v=usV3wY7qQg0</link>
+      <guid>https://www.youtube.com/watch?v=usV3wY7qQg0</guid>
+      <pubDate>2026-12-16T11:19:56+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>Marine Le Pen, invitée de BFMTV depuis l'île de La Réunion, en direct à 19h30 (heure de Paris).
+
+🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
+
+#MarineLePen #BFMTV #LaRéunion</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>usV3wY7qQg0</videoId>
+      <enclosure url="https://i.ytimg.com/vi/usV3wY7qQg0/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>L’extractivisme colonial de la France met en danger des peuples autochtones alerte Sandrine Rousseau</title>
       <link>https://www.youtube.com/watch?v=vnWf330hm9g</link>
@@ -450,19 +465,6 @@ Sur Telegram : https://t.me/gabriel_attal</description>
       <channelTitle>Manuel Bompard</channelTitle>
       <videoId>dZKUgOIl9ew</videoId>
       <enclosure url="https://i.ytimg.com/vi/dZKUgOIl9ew/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Clémence Guetté invitée de la matinale de France Inter</title>
-      <link>https://www.youtube.com/watch?v=g0RW7tGmXMw</link>
-      <guid>https://www.youtube.com/watch?v=g0RW7tGmXMw</guid>
-      <pubDate>2026-12-15T07:39:41+00:00</pubDate>
-      <author>Clémence Guetté</author>
-      <description>J'étais ce matin l'invitée de la matinale de France Inter, face à Benjamin Duhamel. 
-
-Dynamique de notre campagne, coalition avec Les Écologistes, David Lisnard : à revoir en intégralité !</description>
-      <channelTitle>Clémence Guetté</channelTitle>
-      <videoId>g0RW7tGmXMw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/g0RW7tGmXMw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
