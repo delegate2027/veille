@@ -4,8 +4,36 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 16 Dec 2026 18:01:28 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:15:39 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🚨 LES ÉTUDIANT.ES DE PARIS 1 RACONTENT LA RÉPRESSION !</title>
+      <link>https://www.youtube.com/watch?v=ubifJyt9HnE</link>
+      <guid>https://www.youtube.com/watch?v=ubifJyt9HnE</guid>
+      <pubDate>2026-12-16T18:02:18+00:00</pubDate>
+      <author>Révolution Permanente</author>
+      <description>Violences physiques ou psychologiques, menaces disciplinaires, fichage politique, ... Paris 1 est complice de ces répressions physiques et administratives. Face à cela, Le Poing Levé lance une campagne de témoignage pour visibiliser les attaques contre les étudiant-es mobilisé-es et construire la riposte !
+
+👉 Contacte nous pour diffuser ton témoignage ou t’organiser pour construire la défense des réprimés !
+
+➡️ Rejoignez la campagne d'Anasse Kazib 2027 : anasse2027.fr
+
+Abonnez-vous à notre chaîne YouTube !
+➡️ Pour nous rejoindre : https://nousrejoindre.revolutionpermanente.fr/
+▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+★ Révolution Permanente, l'information du bon côté de la barricade : http://www.revolutionpermanente.fr/
+
+★ Retrouvez-nous sur les réseaux sociaux :
+▸Facebook ▸ https://www.facebook.com/RevolutionPermanente.fr
+▸Twitter ▸ https://twitter.com/@RevPermanente
+▸Instagram ▸ https://www.instagram.com/revolutionpermanente.fr/
+▸Telegram ▸ https://t.me/revolution_permanente
+▸Tiktok ▸ https://www.tiktok.com/@revpermanente</description>
+      <channelTitle>Révolution Permanente</channelTitle>
+      <videoId>ubifJyt9HnE</videoId>
+      <enclosure url="https://i.ytimg.com/vi/ubifJyt9HnE/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>APARTHEID ET COLONISATION : LA SITUATION EN KANAKY</title>
       <link>https://www.youtube.com/watch?v=FF9nBskSTHw</link>
@@ -461,32 +489,6 @@ Dans cet entretien, je reviens aussi sur ma candidature à la présidentielle de
       <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
       <videoId>jlr6gi48Uq8</videoId>
       <enclosure url="https://i.ytimg.com/vi/jlr6gi48Uq8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Au Liban, la situation urge et l'instabilité est grandissante | Geneviève Darrieussecq</title>
-      <link>https://www.youtube.com/watch?v=WwgVaFZNuTM</link>
-      <guid>https://www.youtube.com/watch?v=WwgVaFZNuTM</guid>
-      <pubDate>2026-12-15T15:11:04+00:00</pubDate>
-      <author>MoDem</author>
-      <description>Au Liban, la situation urge et l'instabilité est grandissante | Geneviève Darrieussecq
-
-Lors des questions au gouvernement de ce mardi 15 décembre, notre deuxième vice-présidente et députée des Landes, Geneviève Darrieussecq, a interrogé notre vice-président et ministre de l’Europe et des Affaires étrangères, Jean-Noël Barrot, à propos de la mission de la FINUL au Liban et en Syrie.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/nos-parlementaires/genevieve-darrieussecq-au-liban-la-situation-urge-et-linstabilite-est
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>WwgVaFZNuTM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/WwgVaFZNuTM/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
