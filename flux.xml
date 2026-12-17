@@ -4,7 +4,35 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 06:30:47 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:45:37 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>L’extractivisme colonial de la France met en danger des peuples autochtones alerte Sandrine Rousseau</title>
+      <link>https://www.youtube.com/watch?v=vnWf330hm9g</link>
+      <guid>https://www.youtube.com/watch?v=vnWf330hm9g</guid>
+      <pubDate>2026-12-16T10:45:31+00:00</pubDate>
+      <author>Sandrine Rousseau</author>
+      <description>L’extractivisme colonial de la France met en danger de disparition des peuples autochtones. 
+
+Ici les Hongana Manyawa en Indonésie qui pourraient disparaître en 1 ou 2 ans. 
+
+Raoni ne doit pas être juste célébré il doit être respecté. 
+
+Question au gouvernement du 15/12</description>
+      <channelTitle>Sandrine Rousseau</channelTitle>
+      <videoId>vnWf330hm9g</videoId>
+      <enclosure url="https://i.ytimg.com/vi/vnWf330hm9g/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>"Votre fin de règne est un naufrage" | Sandrine Rousseau défend la censure du gouvernement Lecornu</title>
+      <link>https://www.youtube.com/watch?v=e8fbomlz9qs</link>
+      <guid>https://www.youtube.com/watch?v=e8fbomlz9qs</guid>
+      <pubDate>2026-12-11T15:26:44+00:00</pubDate>
+      <author>Sandrine Rousseau</author>
+      <description />
+      <channelTitle>Sandrine Rousseau</channelTitle>
+      <videoId>e8fbomlz9qs</videoId>
+      <enclosure url="https://i.ytimg.com/vi/e8fbomlz9qs/maxresdefault.jpg" type="image/jpeg" />
+    </item>
   </channel>
 </rss>
