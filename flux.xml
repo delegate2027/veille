@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:54 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:15:46 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Nous réformerons la police de la cave au grenier avec Jean-Luc Mélenchon - Ugo Bernalicis à Lille</title>
+      <link>https://www.youtube.com/watch?v=sOL844IAXrw</link>
+      <guid>https://www.youtube.com/watch?v=sOL844IAXrw</guid>
+      <pubDate>2026-12-17T12:06:05+00:00</pubDate>
+      <author>Ugo Bernalicis</author>
+      <description>Retrouvez mon intervention sur le volet sécurité de notre programme l'Avenir en Commun lors du meeting de Lille avec Clémence Guetté, Aurélien Le Coq, Lahouaria Addouche et Marine Tondelier.
+
+Suivez Ugo Bernalicis sur :
+👉 Facebook : https://www.facebook.com/ugobernalicis
+👉 Twitter : https://twitter.com/Ugobernalicis
+👉 Instagram : https://www.instagram.com/ugo_bernalicis/
+👉 YouTube : https://youtube.com/c/UgoBernalicisofficiel
+👉 Twitch : https://www.twitch.tv/deputwitch/
+👉 Telegram : https://t.me/ub_actu
+👉 Son blog : https://www.ugobernalicis.fr</description>
+      <channelTitle>Ugo Bernalicis</channelTitle>
+      <videoId>sOL844IAXrw</videoId>
+      <enclosure url="https://i.ytimg.com/vi/sOL844IAXrw/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Éric Zemmour avec vous en Loire-Atlantique : Pour la gauche, vous êtes des ennemis de l'humanité</title>
       <link>https://www.youtube.com/watch?v=5rY2lb6O0pk</link>
@@ -547,19 +567,6 @@ Mes réseaux sociaux
       <channelTitle>Danièle Obono</channelTitle>
       <videoId>0_BQiDgYVqI</videoId>
       <enclosure url="https://i.ytimg.com/vi/0_BQiDgYVqI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Mon discours sur le texte visant à garantir l'information des victimes de violences se*uelles</title>
-      <link>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</link>
-      <guid>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</guid>
-      <pubDate>2026-12-15T17:16:30+00:00</pubDate>
-      <author>Gabrielle Cathala</author>
-      <description>🎙« Nous disons à toutes les victimes de violences : il ne reste que 5 mois d’hypocrisie.
-
-Dès 2027, nous investirons les 5 milliards d’€ nécessaires pour lutter contre toutes les violences faites aux femmes et aux enfants »</description>
-      <channelTitle>Gabrielle Cathala</channelTitle>
-      <videoId>PQ5n0gWB8Xg</videoId>
-      <enclosure url="https://i.ytimg.com/vi/PQ5n0gWB8Xg/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
