@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 14:30:51 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:45:35 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Hommage à Ginette Kolinka, budget, prix des autoroutes...  - Mon débat  sur LCP du 5 décembre 2026</title>
+      <link>https://www.youtube.com/watch?v=MV13m4Cu4MU</link>
+      <guid>https://www.youtube.com/watch?v=MV13m4Cu4MU</guid>
+      <pubDate>2026-12-17T14:43:05+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>Replay de de mon débat sur LCP du 5 décembre 2026 face au député RN Philippe Ballard.</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>MV13m4Cu4MU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/MV13m4Cu4MU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Les amis de Le Pen et Lisnard refusent de censurer le gouvernement malgré un budget austéritaire.</title>
       <link>https://www.youtube.com/watch?v=AvwhSDbECcM</link>
@@ -433,32 +444,6 @@ Question au gouvernement du 15/12</description>
       <enclosure url="https://i.ytimg.com/vi/vnWf330hm9g/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>GAËTAN DUSSAUSAYE est face à une MACRONISTE sur FRANCE INFO !</title>
-      <link>https://www.youtube.com/watch?v=6m2IFOu5JvE</link>
-      <guid>https://www.youtube.com/watch?v=6m2IFOu5JvE</guid>
-      <pubDate>2026-12-16T10:06:27+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>6m2IFOu5JvE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/6m2IFOu5JvE/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>JEAN-PHILIPPE TANGUY est l'invité de la matinale de FRANCE 2 !</title>
-      <link>https://www.youtube.com/watch?v=zUuFBOSsJMM</link>
-      <guid>https://www.youtube.com/watch?v=zUuFBOSsJMM</guid>
-      <pubDate>2026-12-16T08:46:51+00:00</pubDate>
-      <author>Rassemblement National</author>
-      <description>🚀 Rejoignez-nous : https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video
-
-💪🏻 Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Rassemblement National</channelTitle>
-      <videoId>zUuFBOSsJMM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/zUuFBOSsJMM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Hommage à Ginette Kolinka, budget parisien et Préfecture de police | Dans les couloirs du Conseil #9</title>
       <link>https://www.youtube.com/watch?v=wlgecN8uoNI</link>
       <guid>https://www.youtube.com/watch?v=wlgecN8uoNI</guid>
@@ -557,6 +542,27 @@ Rejoignez la campagne : https://pourlecologie.fr</description>
       <channelTitle>Les Écologistes</channelTitle>
       <videoId>6teD9uCh18o</videoId>
       <enclosure url="https://i.ytimg.com/vi/6teD9uCh18o/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>🏛️Lutte contre l'antisémitisme : LFI fait le taf !</title>
+      <link>https://www.youtube.com/watch?v=0_BQiDgYVqI</link>
+      <guid>https://www.youtube.com/watch?v=0_BQiDgYVqI</guid>
+      <pubDate>2026-12-15T17:45:37+00:00</pubDate>
+      <author>Danièle Obono</author>
+      <description>Intervention de Danièle Obono, mardi 15 décembre 2026 en conférence de presse du groupe de La France insoumise 
+
+---
+Mes réseaux sociaux
+➡️ X : https://x.com/DanieleObono
+➡️ Instagram :   / danieleobono  
+➡️ Facebook :   / danieleobono  
+➡️ Bluesky : https://bsky.app/profile/danieleobono...
+➡️ Threads : https://www.threads.com/@danieleobono
+➡️ TikTok :   / danieleobono  
+➡️ Telegram : https://t.me/DeputeeObono</description>
+      <channelTitle>Danièle Obono</channelTitle>
+      <videoId>0_BQiDgYVqI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/0_BQiDgYVqI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
