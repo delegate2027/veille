@@ -4,8 +4,34 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 21:15:35 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:31:09 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Je suis relaxé pour la deuxième fois. C'est une victoire mais qui a un goût amer | François Bayrou</title>
+      <link>https://www.youtube.com/watch?v=DpPJdGWd5Zc</link>
+      <guid>https://www.youtube.com/watch?v=DpPJdGWd5Zc</guid>
+      <pubDate>2026-12-17T21:29:18+00:00</pubDate>
+      <author>MoDem</author>
+      <description>Je suis relaxé pour la deuxième fois. C'est une victoire mais qui a un goût amer | François Bayrou
+
+François Bayrou était l'invité de Guillaume Daret sur BFM TV ce jeudi 17 décembre.
+
+🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 [Lien vers l'article]
+
+🔴 S'ABONNER
+N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
+
+📲 RÉSEAUX SOCIAUX
+Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
+
+Site du MoDem : https://www.mouvementdemocrate.fr/
+Facebook : https://www.facebook.com/mouvementdemocrate
+Twitter : https://twitter.com/MoDem
+Instagram : https://www.instagram.com/mouvementdemocrate/</description>
+      <channelTitle>MoDem</channelTitle>
+      <videoId>DpPJdGWd5Zc</videoId>
+      <enclosure url="https://i.ytimg.com/vi/DpPJdGWd5Zc/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Sarah Knafo sur CNews : La culture de Jean-Luc Mélenchon c'est Robespierre et la guillotine !</title>
       <link>https://www.youtube.com/watch?v=NlBCx31c65M</link>
@@ -535,17 +561,6 @@ Sommaire
       <channelTitle>Aurélien Le Coq</channelTitle>
       <videoId>SSirsBdvBg4</videoId>
       <enclosure url="https://i.ytimg.com/vi/SSirsBdvBg4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Adés The Planet, l'invitée musicale ! – En campagne #8</title>
-      <link>https://www.youtube.com/watch?v=j-4fwZAYIzg</link>
-      <guid>https://www.youtube.com/watch?v=j-4fwZAYIzg</guid>
-      <pubDate>2026-12-16T17:00:17+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>j-4fwZAYIzg</videoId>
-      <enclosure url="https://i.ytimg.com/vi/j-4fwZAYIzg/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
