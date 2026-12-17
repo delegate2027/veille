@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 17:01:00 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:15:33 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Disparition des cartes d'invalidité : comment conserver vos droits ? – 3615 Clouet – En campagne #8</title>
+      <link>https://www.youtube.com/watch?v=tbZ-cexufyI</link>
+      <guid>https://www.youtube.com/watch?v=tbZ-cexufyI</guid>
+      <pubDate>2026-12-17T17:00:11+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Avec Hadrien Clouet.
+
+Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>tbZ-cexufyI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/tbZ-cexufyI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Je vous emmène à La Réunion : mes trois jours avec les Réunionnais</title>
       <link>https://www.youtube.com/watch?v=vSKIkXqLt0c</link>
@@ -522,17 +535,6 @@ Nous répondrons également à toutes vos questions en direct.</description>
       <channelTitle>SOPHIA CHIKIROU</channelTitle>
       <videoId>wlgecN8uoNI</videoId>
       <enclosure url="https://i.ytimg.com/vi/wlgecN8uoNI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Conférence de presse sur la protection de l'enfance</title>
-      <link>https://www.youtube.com/watch?v=HLfRRTImHFw</link>
-      <guid>https://www.youtube.com/watch?v=HLfRRTImHFw</guid>
-      <pubDate>2026-12-15T21:58:16+00:00</pubDate>
-      <author>Bruno Retailleau</author>
-      <description>Mardi 15 décembre 2026</description>
-      <channelTitle>Bruno Retailleau</channelTitle>
-      <videoId>HLfRRTImHFw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/HLfRRTImHFw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
