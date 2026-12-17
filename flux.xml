@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 09:45:39 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:01:09 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>EN DIRECT | Jordan Bardella est l'invité de Laurence Ferrari sur CNEWS !</title>
+      <link>https://www.youtube.com/watch?v=KCBhVFWPN6c</link>
+      <guid>https://www.youtube.com/watch?v=KCBhVFWPN6c</guid>
+      <pubDate>2026-12-17T09:50:56+00:00</pubDate>
+      <author>Jordan Bardella</author>
+      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
+
+Suivez-moi sur mes réseaux sociaux ! ⤵️
+🔵 Facebook : https://www.facebook.com/JordanBardella
+📸 Instagram : https://www.instagram.com/jordanbardella/
+🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
+⚫️ X : https://x.com/J_Bardella
+📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
+
+🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
+      <channelTitle>Jordan Bardella</channelTitle>
+      <videoId>KCBhVFWPN6c</videoId>
+      <enclosure url="https://i.ytimg.com/vi/KCBhVFWPN6c/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Périscolaire, protection de l’enfance, solidarité internationale | Dans les couloirs du Conseil #10</title>
       <link>https://www.youtube.com/watch?v=Erio8P9QHv4</link>
@@ -517,26 +537,6 @@ Dès 2027, nous investirons les 5 milliards d’€ nécessaires pour lutter con
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>8hWHz-69Q9Q</videoId>
       <enclosure url="https://i.ytimg.com/vi/8hWHz-69Q9Q/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Budget 2027 : Robin des Bois à l'envers, les riches épargnés par le 49.3</title>
-      <link>https://www.youtube.com/watch?v=HuIwqQT1j9A</link>
-      <guid>https://www.youtube.com/watch?v=HuIwqQT1j9A</guid>
-      <pubDate>2026-12-15T16:30:02+00:00</pubDate>
-      <author>Eric Coquerel</author>
-      <description>Éric Coquerel en point presse hebdomadaire du groupe LFI, le mardi 15 décembre 2026 :
-
-Le gouvernement impose son budget par 49.3, avec la complicité du Rassemblement national. Pour la cinquième année consécutive, l'Assemblée nationale ne pourra pas voter le budget.
-
-Un budget à l'envers de Robin des Bois : les plus modestes paient tandis que les ultra-riches sont épargnés. Dans le même temps, les coupes budgétaires se poursuivent dans les services publics et aucune mesure sérieuse n'est prévue pour anticiper les conséquences du changement climatique.
-
-Un budget qui aggrave les difficultés des Français. Nous voterons la censure.
-
-👍 Pensez à liker, commenter et partager cette vidéo !
-🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
-      <channelTitle>Eric Coquerel</channelTitle>
-      <videoId>HuIwqQT1j9A</videoId>
-      <enclosure url="https://i.ytimg.com/vi/HuIwqQT1j9A/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
