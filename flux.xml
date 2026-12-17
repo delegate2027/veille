@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 16 Dec 2026 23:45:59 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:55 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>« Je ne suis pas candidat pour être le président de Noël » | Édouard Philippe face aux artisans</title>
@@ -121,23 +121,6 @@ Au programme : l'abandon des outre-mer, le budget et les retraites, la date de l
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>KF7oLxqcEN0</videoId>
       <enclosure url="https://i.ytimg.com/vi/KF7oLxqcEN0/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Point d'étape de la campagne | Au cœur de la campagne #8 avec Philippe Olivier et Julien Sanchez</title>
-      <link>https://www.youtube.com/watch?v=qNWKoY-lhPY</link>
-      <guid>https://www.youtube.com/watch?v=qNWKoY-lhPY</guid>
-      <pubDate>2026-12-16T19:00:11+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-Chaque mercredi, « Au cœur de la campagne » vous fait vivre de l’intérieur la campagne présidentielle de Marine Le Pen. Lancée le 25 octobre à Orléans, cette campagne porte un cap clair : rétablir l’ordre, rendre la parole au peuple et ouvrir la voie de la Renaissance de la France.
-
-Pour ce huitième épisode, « Point d'étape de la campagne », Philippe Olivier, député européen et conseiller spécial de Marine Le Pen, et Julien Sanchez, directeur de campagne de Marine Le Pen, font le bilan des premiers mois de campagne et présentent la nouvelle phase qui s'ouvrira en janvier.
-
-Participez à la campagne de Marine Le Pen : https://marinelepen.com/</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>qNWKoY-lhPY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/qNWKoY-lhPY/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>N’oublions jamais le message de Ginette Kolinka</title>
@@ -536,6 +519,19 @@ Mes réseaux sociaux
       <channelTitle>Danièle Obono</channelTitle>
       <videoId>0_BQiDgYVqI</videoId>
       <enclosure url="https://i.ytimg.com/vi/0_BQiDgYVqI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Mon discours sur le texte visant à garantir l'information des victimes de violences se*uelles</title>
+      <link>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</link>
+      <guid>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</guid>
+      <pubDate>2026-12-15T17:16:30+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>🎙« Nous disons à toutes les victimes de violences : il ne reste que 5 mois d’hypocrisie.
+
+Dès 2027, nous investirons les 5 milliards d’€ nécessaires pour lutter contre toutes les violences faites aux femmes et aux enfants »</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>PQ5n0gWB8Xg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/PQ5n0gWB8Xg/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
