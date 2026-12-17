@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 01:45:46 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:00:57 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>« Je ne suis pas candidat pour être le président de Noël » | Édouard Philippe face aux artisans</title>
@@ -99,17 +99,6 @@ Au programme : l'abandon des outre-mer, le budget et les retraites, la date de l
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>0dAzDkysT0s</videoId>
       <enclosure url="https://i.ytimg.com/vi/0dAzDkysT0s/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>🔴 EN DIRECT | Marine Le Pen depuis La Réunion (BFMTV)</title>
-      <link>https://www.youtube.com/watch?v=KSS_DZu9lQU</link>
-      <guid>https://www.youtube.com/watch?v=KSS_DZu9lQU</guid>
-      <pubDate>2026-12-16T19:19:13+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description />
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>KSS_DZu9lQU</videoId>
-      <enclosure url="https://i.ytimg.com/vi/KSS_DZu9lQU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Imposé par 49.3, le budget reste nocif pour le pays</title>
@@ -532,6 +521,17 @@ Dès 2027, nous investirons les 5 milliards d’€ nécessaires pour lutter con
       <channelTitle>Gabrielle Cathala</channelTitle>
       <videoId>PQ5n0gWB8Xg</videoId>
       <enclosure url="https://i.ytimg.com/vi/PQ5n0gWB8Xg/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La France qui lutte : avec Jonathan Ruff, du collectif Tsedek – En campagne #8</title>
+      <link>https://www.youtube.com/watch?v=8hWHz-69Q9Q</link>
+      <guid>https://www.youtube.com/watch?v=8hWHz-69Q9Q</guid>
+      <pubDate>2026-12-15T17:00:01+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>8hWHz-69Q9Q</videoId>
+      <enclosure url="https://i.ytimg.com/vi/8hWHz-69Q9Q/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
