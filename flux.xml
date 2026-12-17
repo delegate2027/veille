@@ -4,8 +4,34 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 10:45:38 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:00:59 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>ANASSE KAZIB SUR LE MÉDIA : « Il faut L'AMNISTIE de TOUS les LYCÉENS RÉPRIMÉS ! »</title>
+      <link>https://www.youtube.com/watch?v=R_iSuBGbI5U</link>
+      <guid>https://www.youtube.com/watch?v=R_iSuBGbI5U</guid>
+      <pubDate>2026-12-17T10:59:00+00:00</pubDate>
+      <author>Révolution Permanente</author>
+      <description>Anasse Kazib était sur le Média ce jeudi 10 décembre pour parler de la répression qui traverse le mouvement lycéen ainsi que l'intimidation policière que vit Eustache, militant de Révolution Permanente exclu définitivement de son lycée et arrêté chez lui pour être une figure du mouvement lycéen à Marseille. Anasse est revenu sur ce plateau sur l'importance de revendiquer l'amnistie de tous les réprimés.
+
+➡️ Rejoignez la campagne d'Anasse Kazib 2027 : anasse2027.fr
+
+Abonnez-vous à notre chaîne YouTube !
+➡️ Pour nous rejoindre : https://nousrejoindre.revolutionpermanente.fr/
+▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+★ Révolution Permanente, l'information du bon côté de la barricade : http://www.revolutionpermanente.fr/
+
+★ Retrouvez-nous sur les réseaux sociaux :
+▸Facebook ▸ https://www.facebook.com/RevolutionPermanente.fr
+▸Twitter ▸ https://twitter.com/@RevPermanente
+▸Instagram ▸ https://www.instagram.com/revolutionpermanente.fr/
+▸Telegram ▸ https://t.me/revolution_permanente
+▸Tiktok ▸ https://www.tiktok.com/@revpermanente</description>
+      <channelTitle>Révolution Permanente</channelTitle>
+      <videoId>R_iSuBGbI5U</videoId>
+      <enclosure url="https://i.ytimg.com/vi/R_iSuBGbI5U/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>EN DIRECT | Jordan Bardella est l'invité de Laurence Ferrari sur CNEWS !</title>
       <link>https://www.youtube.com/watch?v=KCBhVFWPN6c</link>
@@ -526,17 +552,6 @@ Dès 2027, nous investirons les 5 milliards d’€ nécessaires pour lutter con
       <channelTitle>Gabrielle Cathala</channelTitle>
       <videoId>PQ5n0gWB8Xg</videoId>
       <enclosure url="https://i.ytimg.com/vi/PQ5n0gWB8Xg/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La France qui lutte : avec Jonathan Ruff, du collectif Tsedek – En campagne #8</title>
-      <link>https://www.youtube.com/watch?v=8hWHz-69Q9Q</link>
-      <guid>https://www.youtube.com/watch?v=8hWHz-69Q9Q</guid>
-      <pubDate>2026-12-15T17:00:01+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>8hWHz-69Q9Q</videoId>
-      <enclosure url="https://i.ytimg.com/vi/8hWHz-69Q9Q/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
