@@ -4,8 +4,35 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 21:01:28 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:15:35 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Sarah Knafo sur CNews : La culture de Jean-Luc Mélenchon c'est Robespierre et la guillotine !</title>
+      <link>https://www.youtube.com/watch?v=NlBCx31c65M</link>
+      <guid>https://www.youtube.com/watch?v=NlBCx31c65M</guid>
+      <pubDate>2026-12-17T21:07:36+00:00</pubDate>
+      <author>Sarah Knafo</author>
+      <description>Sarah Knafo, députée française Reconquête au Parlement européen, était l’invitée de Laurence Ferrari sur CNews et Europe 1.
+
+👍 Likez, 💬 commentez, 📤 partagez la vidéo et 🔔 abonnez-vous en activant la cloche pour ne manquer aucune vidéo !
+
+Pour suivre l’actualité de Sarah Knafo :
+
+Instagram :   / sarahknafo1  
+X/Twitter : https://x.com/knafo_sarah?s=11
+Facebook : https://www.facebook.com/share/1BDboy...
+Linkedln : https://www.linkedin.com/in/sarah-kna...
+WhatsApp : ‎https://whatsapp.com/channel/0029Vakk...
+TikTok : https://www.tiktok.com/@sarah_knafo?_...
+Telegram : https://t.me/Sarah_Knafo
+
+📖 Commandez mon livre : sarahknafo.fr
+
+🗳️ Adhérez à Reconquête : https://www.parti-reconquete.fr/adhes...</description>
+      <channelTitle>Sarah Knafo</channelTitle>
+      <videoId>NlBCx31c65M</videoId>
+      <enclosure url="https://i.ytimg.com/vi/NlBCx31c65M/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>En Guadeloupe, nous combattrons la vie chère !</title>
       <link>https://www.youtube.com/watch?v=FEjvVXGElXM</link>
@@ -519,18 +546,6 @@ Sommaire
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>j-4fwZAYIzg</videoId>
       <enclosure url="https://i.ytimg.com/vi/j-4fwZAYIzg/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Guy Benarroche «La France entend-elle maintenir la neutralité à la tête de l’ONU ? ».</title>
-      <link>https://www.youtube.com/watch?v=Fc8FEN1Jt5g</link>
-      <guid>https://www.youtube.com/watch?v=Fc8FEN1Jt5g</guid>
-      <pubDate>2026-12-16T16:33:05+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Le choix du prochain secrétaire général des Nations unies est loin d’être une nomination comme les autres.
-Notre sénateur Guy Benarroche interpelle le Gouvernement à ce sujet.</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>Fc8FEN1Jt5g</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Fc8FEN1Jt5g/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
