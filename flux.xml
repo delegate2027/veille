@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 23:30:47 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:45:38 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Je suis relaxé pour la deuxième fois. C'est une victoire mais qui a un goût amer | François Bayrou</title>
@@ -182,33 +182,6 @@ Chapitres
       <channelTitle>Marine Le Pen</channelTitle>
       <videoId>vSKIkXqLt0c</videoId>
       <enclosure url="https://i.ytimg.com/vi/vSKIkXqLt0c/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Je vous emmène à Mayotte : mes trois jours avec les Mahorais</title>
-      <link>https://www.youtube.com/watch?v=y0DKKSNcMfE</link>
-      <guid>https://www.youtube.com/watch?v=y0DKKSNcMfE</guid>
-      <pubDate>2026-12-17T15:55:18+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>Vous avez loupé mon déplacement à Mayotte ? Vous ne me suivez (pas encore) sur Instagram ? Revivez mon déplacement à Mayotte à travers toutes les vidéos que j'ai postées sur Instagram, comme si vous y étiez.
-
-Trois jours de déplacement, du 12 au 14 décembre 2026, de l'aéroport de Pamandzi à la barge de Mamoudzou, en passant par Mtsamboro, l'hôpital de Mamoudzou et la réunion publique de Bouéni.
-
-Chapitres
-00:00 Arrivée à l'aéroport de Pamandzi
-00:51 Mamoudzou
-02:12 Îlot de Mtsamboro
-05:18 Prise de parole à Mtsamboro
-09:03 Hôpital de Mamoudzou
-12:27 Réunion publique à Bouéni
-17:30 La barge de Mamoudzou
-18:00 Pamandzi : gerbe pour Zéna M'Déré
-
-🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel
-
-#MarineLePen #Mayotte</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>y0DKKSNcMfE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/y0DKKSNcMfE/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Hommage à Ginette Kolinka, budget, prix des autoroutes...  - Mon débat  sur LCP du 5 décembre 2026</title>
@@ -561,6 +534,17 @@ Sommaire
       <channelTitle>Aurélien Le Coq</channelTitle>
       <videoId>SSirsBdvBg4</videoId>
       <enclosure url="https://i.ytimg.com/vi/SSirsBdvBg4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Adés The Planet, l'invitée musicale ! – En campagne #8</title>
+      <link>https://www.youtube.com/watch?v=j-4fwZAYIzg</link>
+      <guid>https://www.youtube.com/watch?v=j-4fwZAYIzg</guid>
+      <pubDate>2026-12-16T17:00:17+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>j-4fwZAYIzg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/j-4fwZAYIzg/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
