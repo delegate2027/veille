@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 11:15:35 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:31:01 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Éric Zemmour avec vous en Loire-Atlantique : Pour la gauche, vous êtes des ennemis de l'humanité</title>
@@ -443,33 +443,6 @@ Nous répondrons également à toutes vos questions en direct.</description>
       <enclosure url="https://i.ytimg.com/vi/wlgecN8uoNI/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Sarah Knafo face à un militant communiste et à la rédaction de LCI !</title>
-      <link>https://www.youtube.com/watch?v=Y1PyePDV2fw</link>
-      <guid>https://www.youtube.com/watch?v=Y1PyePDV2fw</guid>
-      <pubDate>2026-12-15T22:13:21+00:00</pubDate>
-      <author>Sarah Knafo</author>
-      <description>Sarah Knafo, députée française Reconquête au Parlement européen, était l’invitée de LCI pour une grande interview face à la rédaction puis un débat face à un militant de Lutte ouvrière.
-
-👍 Likez, 💬 commentez, 📤 partagez la vidéo et 🔔 abonnez-vous en activant la cloche pour ne manquer aucune vidéo !
-
-Pour suivre l’actualité de Sarah Knafo :
-
-Instagram :   / sarahknafo1  
-X/Twitter : https://x.com/knafo_sarah?s=11
-Facebook : https://www.facebook.com/share/1BDboy...
-Linkedln : https://www.linkedin.com/in/sarah-kna...
-WhatsApp : ‎https://whatsapp.com/channel/0029Vakk...
-TikTok : https://www.tiktok.com/@sarah_knafo?_...
-Telegram : https://t.me/Sarah_Knafo
-
-📖 Commandez mon livre : sarahknafo.fr
-
-🗳️ Adhérez à Reconquête : https://www.parti-reconquete.fr/adhes...</description>
-      <channelTitle>Sarah Knafo</channelTitle>
-      <videoId>Y1PyePDV2fw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Y1PyePDV2fw/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Conférence de presse sur la protection de l'enfance</title>
       <link>https://www.youtube.com/watch?v=HLfRRTImHFw</link>
       <guid>https://www.youtube.com/watch?v=HLfRRTImHFw</guid>
@@ -574,6 +547,19 @@ Mes réseaux sociaux
       <channelTitle>Danièle Obono</channelTitle>
       <videoId>0_BQiDgYVqI</videoId>
       <enclosure url="https://i.ytimg.com/vi/0_BQiDgYVqI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Mon discours sur le texte visant à garantir l'information des victimes de violences se*uelles</title>
+      <link>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</link>
+      <guid>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</guid>
+      <pubDate>2026-12-15T17:16:30+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>🎙« Nous disons à toutes les victimes de violences : il ne reste que 5 mois d’hypocrisie.
+
+Dès 2027, nous investirons les 5 milliards d’€ nécessaires pour lutter contre toutes les violences faites aux femmes et aux enfants »</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>PQ5n0gWB8Xg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/PQ5n0gWB8Xg/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
