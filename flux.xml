@@ -4,8 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 18:00:55 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:15:32 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Jordan Bardella sur CNEWS et Europe 1 : « Nous pouvons GAGNER cette campagne présidentielle ! »</title>
+      <link>https://www.youtube.com/watch?v=rxr2Dt3y7kU</link>
+      <guid>https://www.youtube.com/watch?v=rxr2Dt3y7kU</guid>
+      <pubDate>2026-12-17T18:04:22+00:00</pubDate>
+      <author>Jordan Bardella</author>
+      <description>📖 Commandez « Gouverner » : https://www.amazon.fr/dp/2213736499
+
+Suivez-moi sur mes réseaux sociaux ! ⤵️
+🔵 Facebook : https://www.facebook.com/JordanBardella
+📸 Instagram : https://www.instagram.com/jordanbardella/
+🎶 TikTok : https://www.tiktok.com/@jordanbardella?lang=fr
+⚫️ X : https://x.com/J_Bardella
+📖 Linkedin : https://www.linkedin.com/in/jordan-bardella-001602315/
+
+🇫🇷 Rejoignez-nous : ➡️ https://adhesions.rassemblementnational.fr/?utm_source=youtube&amp;amp;utm_medium=youtube_lien_description_video&amp;amp;utm_campaign=youtube_lien_description_video</description>
+      <channelTitle>Jordan Bardella</channelTitle>
+      <videoId>rxr2Dt3y7kU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/rxr2Dt3y7kU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Mobilisation lycéenne face à la répression, emploi et hébergement | Dans les couloirs du Conseil #11</title>
       <link>https://www.youtube.com/watch?v=bCxYh-sLVPc</link>
@@ -518,23 +538,6 @@ Notre dynamique est là. Ici est la force !</description>
       <channelTitle>Clémence Guetté</channelTitle>
       <videoId>U2buqVX5Yo0</videoId>
       <enclosure url="https://i.ytimg.com/vi/U2buqVX5Yo0/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>L’extractivisme colonial de la France met en danger des peuples autochtones alerte Sandrine Rousseau</title>
-      <link>https://www.youtube.com/watch?v=vnWf330hm9g</link>
-      <guid>https://www.youtube.com/watch?v=vnWf330hm9g</guid>
-      <pubDate>2026-12-16T10:45:31+00:00</pubDate>
-      <author>Sandrine Rousseau</author>
-      <description>L’extractivisme colonial de la France met en danger de disparition des peuples autochtones. 
-
-Ici les Hongana Manyawa en Indonésie qui pourraient disparaître en 1 ou 2 ans. 
-
-Raoni ne doit pas être juste célébré il doit être respecté. 
-
-Question au gouvernement du 15/12</description>
-      <channelTitle>Sandrine Rousseau</channelTitle>
-      <videoId>vnWf330hm9g</videoId>
-      <enclosure url="https://i.ytimg.com/vi/vnWf330hm9g/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
