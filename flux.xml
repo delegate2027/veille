@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 17:45:42 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:00:55 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Mobilisation lycéenne face à la répression, emploi et hébergement | Dans les couloirs du Conseil #11</title>
+      <link>https://www.youtube.com/watch?v=bCxYh-sLVPc</link>
+      <guid>https://www.youtube.com/watch?v=bCxYh-sLVPc</guid>
+      <pubDate>2026-12-17T17:41:43+00:00</pubDate>
+      <author>SOPHIA CHIKIROU</author>
+      <description>🔴 Dans les couloirs du Conseil de Paris
+
+Nous reviendrons d’abord sur la mobilisation lycéenne et les violences policières subies par les jeunes mobilisés. Nous aborderons également les débats sur la culture, l’emploi, l’hébergement et la place croissante de la publicité dans l’espace public parisien.
+
+Nous répondrons également à toutes vos questions en direct.16:24</description>
+      <channelTitle>SOPHIA CHIKIROU</channelTitle>
+      <videoId>bCxYh-sLVPc</videoId>
+      <enclosure url="https://i.ytimg.com/vi/bCxYh-sLVPc/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>EN DIRECT | Jordan Bardella est l'invité de Laurence Ferrari sur CNEWS !</title>
       <link>https://www.youtube.com/watch?v=KCBhVFWPN6c</link>
@@ -520,21 +535,6 @@ Question au gouvernement du 15/12</description>
       <channelTitle>Sandrine Rousseau</channelTitle>
       <videoId>vnWf330hm9g</videoId>
       <enclosure url="https://i.ytimg.com/vi/vnWf330hm9g/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hommage à Ginette Kolinka, budget parisien et Préfecture de police | Dans les couloirs du Conseil #9</title>
-      <link>https://www.youtube.com/watch?v=wlgecN8uoNI</link>
-      <guid>https://www.youtube.com/watch?v=wlgecN8uoNI</guid>
-      <pubDate>2026-12-16T07:38:02+00:00</pubDate>
-      <author>SOPHIA CHIKIROU</author>
-      <description>🔴 Dans les couloirs du Conseil de Paris
-
-Nous reviendrons d’abord sur l’hommage rendu à Ginette Kolinka, puis sur les débats budgétaires, la Préfecture de police, les mobilisations des professeurs et le projet Thermo-sur-Seine.
-
-Nous répondrons également à toutes vos questions en direct.</description>
-      <channelTitle>SOPHIA CHIKIROU</channelTitle>
-      <videoId>wlgecN8uoNI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/wlgecN8uoNI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
