@@ -4,8 +4,21 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 18 Dec 2026 13:30:40 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:45:31 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Entretien avec Olivier Milleron pour comprendre ce que les capitalistes font à notre santé</title>
+      <link>https://www.youtube.com/watch?v=p9eUyeGlrmQ</link>
+      <guid>https://www.youtube.com/watch?v=p9eUyeGlrmQ</guid>
+      <pubDate>2026-12-18T13:39:22+00:00</pubDate>
+      <author>DAMIEN MAUDET</author>
+      <description>Olivier Milleron est cardiologue hospitalier à l'hôpital Bichat à Paris. Engagé sans relâche dans la défense du service public hospitalier français, il est l'auteur de 3 livres : Pourquoi fumer c’est de droite, Guide des intox sur notre système de santé et Ce que les capitalistes (et leurs alliés) font à notre santé. 
+
+Je l'ai reçu dans mon bureau à l'Assemblée nationale pour échanger sur notre système de protection sociale, que nous devons plus que jamais protéger face aux attaques de la droite extrême et de l'extreme droite.</description>
+      <channelTitle>DAMIEN MAUDET</channelTitle>
+      <videoId>p9eUyeGlrmQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/p9eUyeGlrmQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>📺 Au MENU des fêtes : convaincre sa famille de voter LFI !</title>
       <link>https://www.youtube.com/watch?v=0MypHel32Tc</link>
@@ -505,34 +518,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>KF7oLxqcEN0</videoId>
       <enclosure url="https://i.ytimg.com/vi/KF7oLxqcEN0/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>🚨 LES ÉTUDIANT.ES DE PARIS 1 RACONTENT LA RÉPRESSION !</title>
-      <link>https://www.youtube.com/watch?v=ubifJyt9HnE</link>
-      <guid>https://www.youtube.com/watch?v=ubifJyt9HnE</guid>
-      <pubDate>2026-12-16T18:02:18+00:00</pubDate>
-      <author>Révolution Permanente</author>
-      <description>Violences physiques ou psychologiques, menaces disciplinaires, fichage politique, ... Paris 1 est complice de ces répressions physiques et administratives. Face à cela, Le Poing Levé lance une campagne de témoignage pour visibiliser les attaques contre les étudiant-es mobilisé-es et construire la riposte !
-
-👉 Contacte nous pour diffuser ton témoignage ou t’organiser pour construire la défense des réprimés !
-
-➡️ Rejoignez la campagne d'Anasse Kazib 2027 : anasse2027.fr
-
-Abonnez-vous à notre chaîne YouTube !
-➡️ Pour nous rejoindre : https://nousrejoindre.revolutionpermanente.fr/
-▁▁▁▁▁▁▁▁▁▁▁▁▁▁
-
-★ Révolution Permanente, l'information du bon côté de la barricade : http://www.revolutionpermanente.fr/
-
-★ Retrouvez-nous sur les réseaux sociaux :
-▸Facebook ▸ https://www.facebook.com/RevolutionPermanente.fr
-▸Twitter ▸ https://twitter.com/@RevPermanente
-▸Instagram ▸ https://www.instagram.com/revolutionpermanente.fr/
-▸Telegram ▸ https://t.me/revolution_permanente
-▸Tiktok ▸ https://www.tiktok.com/@revpermanente</description>
-      <channelTitle>Révolution Permanente</channelTitle>
-      <videoId>ubifJyt9HnE</videoId>
-      <enclosure url="https://i.ytimg.com/vi/ubifJyt9HnE/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
