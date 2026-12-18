@@ -4,15 +4,28 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 18 Dec 2026 08:15:52 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:30:46 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Pour éviter le duel droite extrême/extrême droite, il faut l’union de la gauche - Alexis Corbière</title>
+      <link>https://www.youtube.com/watch?v=Tv2mVg9FEWg</link>
+      <guid>https://www.youtube.com/watch?v=Tv2mVg9FEWg</guid>
+      <pubDate>2026-12-18T08:30:26+00:00</pubDate>
+      <author>Alexis Corbière</author>
+      <description>Le député Alexis Corbière était sur France Info TV, en duel face au député et candidat à la présidentielle Olivier Becht.
+Ils ont débattu sur l'hommage à Mme Kolinka, auquel le Rassemblement National est venu, malgré le souhait de la famille qu'il ne soit pas représenté.
+Ils sont revenus sur la journée de mobilisation du 17 octobre et celle, future, du 19 décembre, puis sont revenus sur les élections présidentielles de 2027.</description>
+      <channelTitle>Alexis Corbière</channelTitle>
+      <videoId>Tv2mVg9FEWg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Tv2mVg9FEWg/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Meeting de Jean-Luc Mélenchon à Capesterre-Belle-Eau</title>
       <link>https://www.youtube.com/watch?v=Ork0sOfrGHo</link>
       <guid>https://www.youtube.com/watch?v=Ork0sOfrGHo</guid>
       <pubDate>2026-12-18T06:59:51+00:00</pubDate>
       <author>JEAN-LUC MÉLENCHON</author>
-      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'un meeting avec Jean-Philippe Courtois, maire de Capesterre-Belle-Eau, Flavie Danois, présidente de l'Association des usagers de l'eau en Guadeloupe et membre du comité de défense Eau Guadeloupe, et Mathilde Panot à Capesterre-Belle-Eau, le 18 décembre 2026.
+      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'un meeting avec Jean-Philippe Courtois, maire de Capesterre-Belle-Eau, Flavie Danois, présidente de l'Association des usagers de l'eau en Guadeloupe et membre du comité de défense Eau Guadeloupe, et Mathilde Panot à Capesterre-Belle-Eau, le 17 décembre 2026.
 
 **SUIVEZ-MOI SUR**
 - Twitch : https://www.twitch.tv/jlmelenchon 
@@ -534,17 +547,6 @@ Sommaire
       <channelTitle>Aurélien Le Coq</channelTitle>
       <videoId>SSirsBdvBg4</videoId>
       <enclosure url="https://i.ytimg.com/vi/SSirsBdvBg4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Adés The Planet, l'invitée musicale ! – En campagne #8</title>
-      <link>https://www.youtube.com/watch?v=j-4fwZAYIzg</link>
-      <guid>https://www.youtube.com/watch?v=j-4fwZAYIzg</guid>
-      <pubDate>2026-12-16T17:00:17+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.com/watch?v=7JNwWDkcyWM</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>j-4fwZAYIzg</videoId>
-      <enclosure url="https://i.ytimg.com/vi/j-4fwZAYIzg/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
