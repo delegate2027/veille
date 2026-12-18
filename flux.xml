@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 18 Dec 2026 10:30:48 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:45:45 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Quand la France récompense le chaos et sacrifie le mérite</title>
@@ -20,6 +20,38 @@ Retrouvez l’intégralité de son entretien sur Sud Radio.</description>
       <channelTitle>François-Xavier Bellamy</channelTitle>
       <videoId>asy_11IlWrc</videoId>
       <enclosure url="https://i.ytimg.com/vi/asy_11IlWrc/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>🔴 EN DIRECT | Discours de Marine Le Pen à l'occasion du Grand Banquet de Colmar</title>
+      <link>https://www.youtube.com/watch?v=OokNZ2XWmkQ</link>
+      <guid>https://www.youtube.com/watch?v=OokNZ2XWmkQ</guid>
+      <pubDate>2026-12-18T09:19:52+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>Ce soir, Marine Le Pen est à Colmar, au cœur de l'Alsace, pour le Grand Banquet. C'est un moment de fête et de partage avec des milliers de Français qui veulent célébrer ensemble ce qui nous rassemble : notre terre, nos traditions, notre art de vivre.
+
+À quelques jours de Noël, dans une région fière de son identité et de son histoire, Marine Le Pen s'adressera aux Alsaciens et à tous les Français. Elle parlera de leur pouvoir d'achat, de leur sécurité et de l'avenir du pays qu'ils aiment.
+
+Pour la France, la Renaissance. 🇫🇷
+
+👉 Aidez Marine : https://marinelepen.com/aider
+👉 Faites un don : https://marinelepen.com/don
+🔔 Abonnez-vous à la chaîne et activez la cloche pour ne manquer aucun direct  :    / @marinelepenofficiel  
+
+📢 Prochain rendez-vous : grand meeting de Marine Le Pen et Jordan Bardella à Vannes, samedi 16 janvier à 15 h
+Inscription : https://inscription.marinelepen.com/c-5579/meeting-vannes-marine2027
+
+Suivez Marine Le Pen :
+X : https://x.com/MLP_officiel
+Facebook : https://www.facebook.com/share/19BqwGkbBw/
+Instagram : https://www.instagram.com/marine_lepen
+TikTok : https://www.tiktok.com/@mlp.officiel
+WhatsApp : https://whatsapp.com/channel/0029VbE6wx72v1ImV4EGDW0t
+Site officiel : https://marinelepen.com
+
+#MarineLePen #Colmar #Alsace</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>OokNZ2XWmkQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/OokNZ2XWmkQ/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Mobilisation lycéenne face à la répression, emploi et hébergement | Dans les couloirs du Conseil #11</title>
@@ -501,36 +533,6 @@ Abonnez-vous à notre chaîne YouTube !
       <channelTitle>Révolution Permanente</channelTitle>
       <videoId>ubifJyt9HnE</videoId>
       <enclosure url="https://i.ytimg.com/vi/ubifJyt9HnE/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>APARTHEID ET COLONISATION : LA SITUATION EN KANAKY</title>
-      <link>https://www.youtube.com/watch?v=FF9nBskSTHw</link>
-      <guid>https://www.youtube.com/watch?v=FF9nBskSTHw</guid>
-      <pubDate>2026-12-16T17:32:28+00:00</pubDate>
-      <author>NPA - L’Anticapitaliste</author>
-      <description>Depuis la révolte de mai 2024, les inégalités sociales et discriminations raciales ont augmenté en Kanaky - Nouvelle Calédonie.
-L'État français et la Province Sud du pays, dirigée par les loyalistes ont profité de ces révoltes et de ces conséquences pour accélérer la colonisation du pays. Les populations Kanak vivent une véritable situation d'apartheid sur leur propre terre.
-
-Suivez L’Anticapitaliste, le média :
-http://lanticapitaliste.org
-Instagram : http://www.instagram.com/l_anticapitaliste
-Bluesky : https://bsky.app/profile/lanticapitaliste.bsky.social
-Twitter : http://www.twitter.com/Lanticapitalis1
-Tik Tok : http://www.tiktok.com/@lanticapitaliste
-Facebook : http://www.facebook.com/anticapitaliste.presse
-Threads : http://www.threads.net/@l_anticapitaliste
-
-L’actu du NPA l'Anticapitaliste :
-http://npa-lanticapitaliste.org
-Instagram : http://www.instagram.com/npa.anticapitaliste
-Bluesky : http://bsky.app/profile/npa-antica.bsky.social
-Twitter : http://www.twitter.com/NPA_antica
-Tik Tok : http://www.tiktok.com/@npa.anticapitaliste
-Facebook : http://www.facebook.com/npa.anticapitaliste
-Threads : http://www.threads.net/@npa.officiel</description>
-      <channelTitle>NPA - L’Anticapitaliste</channelTitle>
-      <videoId>FF9nBskSTHw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/FF9nBskSTHw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
