@@ -4,8 +4,40 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 18 Dec 2026 19:45:32 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:01:11 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🔴 EN DIRECT | Discours de Marine Le Pen à l'occasion du Grand Banquet de Colmar</title>
+      <link>https://www.youtube.com/watch?v=OokNZ2XWmkQ</link>
+      <guid>https://www.youtube.com/watch?v=OokNZ2XWmkQ</guid>
+      <pubDate>2026-12-18T19:48:04+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>Ce soir, Marine Le Pen est à Colmar, au cœur de l'Alsace, pour le Grand Banquet. C'est un moment de fête et de partage avec des milliers de Français qui veulent célébrer ensemble ce qui nous rassemble : notre terre, nos traditions, notre art de vivre.
+
+À quelques jours de Noël, dans une région fière de son identité et de son histoire, Marine Le Pen s'adressera aux Alsaciens et à tous les Français. Elle parlera de leur pouvoir d'achat, de leur sécurité et de l'avenir du pays qu'ils aiment.
+
+Pour la France, la Renaissance. 🇫🇷
+
+👉 Aidez Marine : https://marinelepen.com/aider
+👉 Faites un don : https://marinelepen.com/don
+🔔 Abonnez-vous à la chaîne et activez la cloche pour ne manquer aucun direct  :    / @marinelepenofficiel  
+
+📢 Prochain rendez-vous : grand meeting de Marine Le Pen et Jordan Bardella à Vannes, samedi 16 janvier à 15 h
+Inscription : https://inscription.marinelepen.com/c-5579/meeting-vannes-marine2027
+
+Suivez Marine Le Pen :
+X : https://x.com/MLP_officiel
+Facebook : https://www.facebook.com/share/19BqwGkbBw/
+Instagram : https://www.instagram.com/marine_lepen
+TikTok : https://www.tiktok.com/@mlp.officiel
+WhatsApp : https://whatsapp.com/channel/0029VbE6wx72v1ImV4EGDW0t
+Site officiel : https://marinelepen.com
+
+#MarineLePen #Colmar #Alsace</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>OokNZ2XWmkQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/OokNZ2XWmkQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>10 ans de macronisme : c'est pas du Mozart c'est la castafiore !</title>
       <link>https://www.youtube.com/watch?v=sK4aYmmg5rU</link>
@@ -443,27 +475,6 @@ Rendez-vous à 19h30 dans les couloirs du Conseil.</description>
       <channelTitle>SOPHIA CHIKIROU</channelTitle>
       <videoId>Erio8P9QHv4</videoId>
       <enclosure url="https://i.ytimg.com/vi/Erio8P9QHv4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Jean-Luc Mélenchon au JT de Guadeloupe La 1ère</title>
-      <link>https://www.youtube.com/watch?v=EQWLfaRb_QA</link>
-      <guid>https://www.youtube.com/watch?v=EQWLfaRb_QA</guid>
-      <pubDate>2026-12-17T07:14:10+00:00</pubDate>
-      <author>JEAN-LUC MÉLENCHON</author>
-      <description>Jean-Luc Mélenchon est intervenu à l'occasion du JT de Guadeloupe La 1ère, le 16 décembre 2026. 
-
-**SUIVEZ-MOI SUR**
-- Twitch : https://www.twitch.tv/jlmelenchon 
-- Tiktok : https://www.tiktok.com/@jlmelenchon  
-- Facebook : https://www.facebook.com/JLMelenchon/ 
-- Twitter :  https://twitter.com/JLMelenchon
-- Instagram : https://www.instagram.com/jlmelenchon/
-- Threads : https://www.threads.net/@jlmelenchon 
-- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
-- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
-      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
-      <videoId>EQWLfaRb_QA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/EQWLfaRb_QA/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
