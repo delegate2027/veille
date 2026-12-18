@@ -4,22 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 18 Dec 2026 06:45:48 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:01:13 -0000</lastBuildDate>
     <feedCount>50</feedCount>
-    <item>
-      <title>« En s'alliant à LFI, les écologistes sont disqualifiés à jamais pour nous parler de morale »</title>
-      <link>https://www.youtube.com/watch?v=VHQ5l8Vbp34</link>
-      <guid>https://www.youtube.com/watch?v=VHQ5l8Vbp34</guid>
-      <pubDate>2026-12-13T14:09:04+00:00</pubDate>
-      <author>François-Xavier Bellamy</author>
-      <description>Invité de Guillaume Daret dans BFM Politique, François-Xavier Bellamy revient sur les grands sujets de l’actualité : le ralliement des écologistes à Jean-Luc Mélenchon, les renoncements de la gauche, le bilan d’Emmanuel Macron, la faillite du système éducatif, la déchéance de nationalité, la politique migratoire, ou encore la polémique autour des vitraux de Notre-Dame.
-
-Une heure de débat pour défendre une autre vision de l’avenir de la France, renouer avec le bon sens et sortir de l’impuissance politique.
-
-Retrouvez ici l’intégralité de l’émission du dimanche 13 décembre 2026.</description>
-      <channelTitle>François-Xavier Bellamy</channelTitle>
-      <videoId>VHQ5l8Vbp34</videoId>
-      <enclosure url="https://i.ytimg.com/vi/VHQ5l8Vbp34/maxresdefault.jpg" type="image/jpeg" />
-    </item>
   </channel>
 </rss>
