@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 19 Dec 2026 02:00:49 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:15:57 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Le lisnardisme est le visage assumé du macronisme honteux !  - Alexis Corbière</title>
@@ -139,33 +139,6 @@ https://twitter.com/partiudr
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>phHQTOPoEaM</videoId>
       <enclosure url="https://i.ytimg.com/vi/phHQTOPoEaM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Je vous emmène à La Réunion : mes trois jours avec les Réunionnais</title>
-      <link>https://www.youtube.com/watch?v=vSKIkXqLt0c</link>
-      <guid>https://www.youtube.com/watch?v=vSKIkXqLt0c</guid>
-      <pubDate>2026-12-18T15:55:10+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>Vous avez loupé mon déplacement à La Réunion ? Vous ne me suivez (pas encore) sur Instagram ? Revivez mon déplacement à La Réunion à travers toutes les vidéos que j'ai postées sur Instagram, comme si vous y étiez.
-
-Trois jours de déplacement, du 14 au 16 décembre 2026, de l'aéroport Roland-Garros à Saint-Pierre, en passant par le marché de Saint-Denis, Bras-Panon et les plateaux télé de Canal Austral TV et de Réunion la 1ère.
-
-Chapitres
-00:00 Arrivée à l'aéroport Roland-Garros
-01:18 Antenne Réunion
-01:39 Marché de Saint-Denis
-02:57 Canal Austral TV
-07:18 Bras-Panon
-09:36 Réunion la 1ère
-09:51 Saint-Denis
-13:57 Saint-Pierre
-
-🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel
-
-#MarineLePen #LaRéunion</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>vSKIkXqLt0c</videoId>
-      <enclosure url="https://i.ytimg.com/vi/vSKIkXqLt0c/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Entretien avec Olivier Milleron pour comprendre ce que les capitalistes font à notre santé</title>
@@ -467,6 +440,32 @@ TikTok : https://www.tiktok.com/@zemmour_eric
       <channelTitle>Éric Zemmour</channelTitle>
       <videoId>5rY2lb6O0pk</videoId>
       <enclosure url="https://i.ytimg.com/vi/5rY2lb6O0pk/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>ANASSE KAZIB SUR LE MÉDIA : « Il faut L'AMNISTIE de TOUS les LYCÉENS RÉPRIMÉS ! »</title>
+      <link>https://www.youtube.com/watch?v=R_iSuBGbI5U</link>
+      <guid>https://www.youtube.com/watch?v=R_iSuBGbI5U</guid>
+      <pubDate>2026-12-17T10:59:00+00:00</pubDate>
+      <author>Révolution Permanente</author>
+      <description>Anasse Kazib était sur le Média ce jeudi 10 décembre pour parler de la répression qui traverse le mouvement lycéen ainsi que l'intimidation policière que vit Eustache, militant de Révolution Permanente exclu définitivement de son lycée et arrêté chez lui pour être une figure du mouvement lycéen à Marseille. Anasse est revenu sur ce plateau sur l'importance de revendiquer l'amnistie de tous les réprimés.
+
+➡️ Rejoignez la campagne d'Anasse Kazib 2027 : anasse2027.fr
+
+Abonnez-vous à notre chaîne YouTube !
+➡️ Pour nous rejoindre : https://nousrejoindre.revolutionpermanente.fr/
+▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+★ Révolution Permanente, l'information du bon côté de la barricade : http://www.revolutionpermanente.fr/
+
+★ Retrouvez-nous sur les réseaux sociaux :
+▸Facebook ▸ https://www.facebook.com/RevolutionPermanente.fr
+▸Twitter ▸ https://twitter.com/@RevPermanente
+▸Instagram ▸ https://www.instagram.com/revolutionpermanente.fr/
+▸Telegram ▸ https://t.me/revolution_permanente
+▸Tiktok ▸ https://www.tiktok.com/@revpermanente</description>
+      <channelTitle>Révolution Permanente</channelTitle>
+      <videoId>R_iSuBGbI5U</videoId>
+      <enclosure url="https://i.ytimg.com/vi/R_iSuBGbI5U/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
