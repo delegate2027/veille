@@ -4,22 +4,8 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 19 Dec 2026 09:15:54 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:30:37 -0000</lastBuildDate>
     <feedCount>50</feedCount>
-    <item>
-      <title>UKRAINE : DONNER LES MOYENS À LA RÉSISTANCE</title>
-      <link>https://www.youtube.com/watch?v=AP_66K8vVyc</link>
-      <guid>https://www.youtube.com/watch?v=AP_66K8vVyc</guid>
-      <pubDate>2026-12-19T09:15:37+00:00</pubDate>
-      <author>NPA - L’Anticapitaliste</author>
-      <description>🗣️ 🇺🇦 « Donner les possibilités de la défense militaire à la résistance ukrainienne, c’est quelque chose de nécessaire pour avancer vers une négociation qui soit pour une paix juste et durable »
-
-Collecte de fonds pour nos camarades ukrainienNEs ⬇️
-don.npa-lanticapitaliste.org/solidarity-collectives</description>
-      <channelTitle>NPA - L’Anticapitaliste</channelTitle>
-      <videoId>AP_66K8vVyc</videoId>
-      <enclosure url="https://i.ytimg.com/vi/AP_66K8vVyc/maxresdefault.jpg" type="image/jpeg" />
-    </item>
     <item>
       <title>2027 : l'année de la victoire</title>
       <link>https://www.youtube.com/watch?v=-G0rwfnoiYE</link>
@@ -471,6 +457,23 @@ Abonnez-vous à notre chaîne YouTube !
       <channelTitle>Révolution Permanente</channelTitle>
       <videoId>R_iSuBGbI5U</videoId>
       <enclosure url="https://i.ytimg.com/vi/R_iSuBGbI5U/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Périscolaire, protection de l’enfance, solidarité internationale | Dans les couloirs du Conseil #10</title>
+      <link>https://www.youtube.com/watch?v=Erio8P9QHv4</link>
+      <guid>https://www.youtube.com/watch?v=Erio8P9QHv4</guid>
+      <pubDate>2026-12-17T08:29:31+00:00</pubDate>
+      <author>SOPHIA CHIKIROU</author>
+      <description>🔴 Dans les couloirs du Conseil de Paris
+
+Nous reviendrons sur les délibérations autour du périscolaire et de la protection des enfants, la solidarité internationale notamment avec l’Ukraine, le Congo et Gaza, la marchandisation du sport parisien ainsi que le projet Thermo-sur-Seine.
+
+Nous répondrons également à toutes vos questions en direct.
+
+Rendez-vous à 19h30 dans les couloirs du Conseil.</description>
+      <channelTitle>SOPHIA CHIKIROU</channelTitle>
+      <videoId>Erio8P9QHv4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Erio8P9QHv4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
