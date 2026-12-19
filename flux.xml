@@ -4,8 +4,39 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 19 Dec 2026 19:30:35 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:45:37 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>GABRIEL ATTAL À LA TÉLÉVISION UKRAINIENNE | LE SOUTIEN DE LA FRANCE À L'UKRAINE</title>
+      <link>https://www.youtube.com/watch?v=vIDMBEojUts</link>
+      <guid>https://www.youtube.com/watch?v=vIDMBEojUts</guid>
+      <pubDate>2026-12-19T19:35:11+00:00</pubDate>
+      <author>Gabriel Attal</author>
+      <description>En déplacement de trois jours à Kiev pour sa cinquième visite en Ukraine en deux ans, Gabriel Attal, s'est exprimé en direct sur la chaîne publique ukrainienne Pershyi (Suspilne).
+
+Face à l'évolution de la guerre et à la résilience du peuple ukrainien, il réaffirme que la sécurité de la France et de l'Europe se joue aujourd'hui en Ukraine, et détaille sa vision pour la défense européenne et l'avenir du continent.
+
+Au programme de cette interview :
+• Soutien militaire et défense européenne : renforcement de la défense aérienne et antimissile (projet européen Freya), garanties de sécurité post-cessez-le-feu et rôle de la dissuasion nucléaire française.
+• Sanctions contre la Russie : nouvelles sanctions contre le régime de Vladimir Poutine et mobilisation des avoirs russes gelés pour financer la résistance ukrainienne.
+• Présidentielle 2027 et ingérences russes : les enjeux du scrutin face à Marine Le Pen, la montée des extrêmes en Europe et la proposition d'un fédéralisme économique, technologique et écologique (« États-Unis d'Europe »).
+• Situation en France : revalorisation des salaires par la baisse des prélèvements sur le travail et fermeté sécuritaire face aux violences en marge des manifestations.
+• Avenir européen de l'Ukraine
+
+Suivez l'action de Gabriel Attal sur les réseaux sociaux : 
+
+Facebook :   https://www.facebook.com/GabrielAttal
+Instagram : https://www.instagram.com/gabrielattal/
+TikTok : https://www.tiktok.com/@gabriel_attal
+X : https://x.com/GabrielAttal
+Sur WhatsApp : https://whatsapp.com/channel/0029VaEH...
+Sur Linkedin : https://www.linkedin.com/in/gabrielattal/
+Sur Threads : https://www.threads.com/@gabrielattal
+Sur Telegram : https://t.me/gabriel_attal</description>
+      <channelTitle>Gabriel Attal</channelTitle>
+      <videoId>vIDMBEojUts</videoId>
+      <enclosure url="https://i.ytimg.com/vi/vIDMBEojUts/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>🏛️ Le macronisme agonisant BRUTALISE la démocratie</title>
       <link>https://www.youtube.com/watch?v=Up4NeFx3k8U</link>
@@ -424,17 +455,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Francois Piquemal</channelTitle>
       <videoId>xPBqGjkn5oY</videoId>
       <enclosure url="https://i.ytimg.com/vi/xPBqGjkn5oY/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Les amis de Le Pen et Lisnard refusent de censurer le gouvernement malgré un budget austéritaire.</title>
-      <link>https://www.youtube.com/watch?v=AvwhSDbECcM</link>
-      <guid>https://www.youtube.com/watch?v=AvwhSDbECcM</guid>
-      <pubDate>2026-12-17T13:43:01+00:00</pubDate>
-      <author>Aurélie Trouvé - Députée</author>
-      <description />
-      <channelTitle>Aurélie Trouvé - Députée</channelTitle>
-      <videoId>AvwhSDbECcM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/AvwhSDbECcM/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
