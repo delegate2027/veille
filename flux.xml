@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 19 Dec 2026 18:15:31 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:31:10 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🏛️ Le macronisme agonisant BRUTALISE la démocratie</title>
+      <link>https://www.youtube.com/watch?v=Up4NeFx3k8U</link>
+      <guid>https://www.youtube.com/watch?v=Up4NeFx3k8U</guid>
+      <pubDate>2026-12-19T18:20:36+00:00</pubDate>
+      <author>Danièle Obono</author>
+      <description>Retrouvez l'intégralité de mon passage de vendredi 18 décembre 2026 sur LCP
+
+---
+Mes réseaux sociaux
+➡️ X : https://x.com/DanieleObono
+➡️ Instagram : https://www.instagram.com/danieleobono
+➡️ Facebook : https://www.facebook.com/DanieleObono
+➡️ Bluesky : https://bsky.app/profile/danieleobono.bsky.social
+➡️ Threads : https://www.threads.com/@danieleobono
+➡️ TikTok : https://www.tiktok.com/@danieleobono
+➡️ Telegram : https://t.me/DeputeeObono</description>
+      <channelTitle>Danièle Obono</channelTitle>
+      <videoId>Up4NeFx3k8U</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Up4NeFx3k8U/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Capesterre-Belle-Eau est insoumise ! – Discours de Mathilde Panot au meeting de Capesterre</title>
       <link>https://www.youtube.com/watch?v=2lDqGfqzuPo</link>
@@ -414,26 +435,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Aurélie Trouvé - Députée</channelTitle>
       <videoId>AvwhSDbECcM</videoId>
       <enclosure url="https://i.ytimg.com/vi/AvwhSDbECcM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nous réformerons la police de la cave au grenier avec Jean-Luc Mélenchon - Ugo Bernalicis à Lille</title>
-      <link>https://www.youtube.com/watch?v=sOL844IAXrw</link>
-      <guid>https://www.youtube.com/watch?v=sOL844IAXrw</guid>
-      <pubDate>2026-12-17T12:06:05+00:00</pubDate>
-      <author>Ugo Bernalicis</author>
-      <description>Retrouvez mon intervention sur le volet sécurité de notre programme l'Avenir en Commun lors du meeting de Lille avec Clémence Guetté, Aurélien Le Coq, Lahouaria Addouche et Marine Tondelier.
-
-Suivez Ugo Bernalicis sur :
-👉 Facebook : https://www.facebook.com/ugobernalicis
-👉 Twitter : https://twitter.com/Ugobernalicis
-👉 Instagram : https://www.instagram.com/ugo_bernalicis/
-👉 YouTube : https://youtube.com/c/UgoBernalicisofficiel
-👉 Twitch : https://www.twitch.tv/deputwitch/
-👉 Telegram : https://t.me/ub_actu
-👉 Son blog : https://www.ugobernalicis.fr</description>
-      <channelTitle>Ugo Bernalicis</channelTitle>
-      <videoId>sOL844IAXrw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/sOL844IAXrw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
