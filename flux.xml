@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sat, 19 Dec 2026 15:00:48 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:15:51 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Capesterre-Belle-Eau est insoumise ! – Discours de Mathilde Panot au meeting de Capesterre</title>
+      <link>https://www.youtube.com/watch?v=2lDqGfqzuPo</link>
+      <guid>https://www.youtube.com/watch?v=2lDqGfqzuPo</guid>
+      <pubDate>2026-12-19T15:04:29+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Revivez le discours de Mathilde Panot au meeting de Capesterre-Belle-Eau, le 17 décembre 2026.</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>2lDqGfqzuPo</videoId>
+      <enclosure url="https://i.ytimg.com/vi/2lDqGfqzuPo/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Debrief audition 17 octobre - Renseignement et Syndicats de Police</title>
       <link>https://www.youtube.com/watch?v=i4jn0mYJoX4</link>
@@ -423,26 +434,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Aurélie Trouvé - Députée</channelTitle>
       <videoId>AvwhSDbECcM</videoId>
       <enclosure url="https://i.ytimg.com/vi/AvwhSDbECcM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nous réformerons la police de la cave au grenier avec Jean-Luc Mélenchon - Ugo Bernalicis à Lille</title>
-      <link>https://www.youtube.com/watch?v=sOL844IAXrw</link>
-      <guid>https://www.youtube.com/watch?v=sOL844IAXrw</guid>
-      <pubDate>2026-12-17T12:06:05+00:00</pubDate>
-      <author>Ugo Bernalicis</author>
-      <description>Retrouvez mon intervention sur le volet sécurité de notre programme l'Avenir en Commun lors du meeting de Lille avec Clémence Guetté, Aurélien Le Coq, Lahouaria Addouche et Marine Tondelier.
-
-Suivez Ugo Bernalicis sur :
-👉 Facebook : https://www.facebook.com/ugobernalicis
-👉 Twitter : https://twitter.com/Ugobernalicis
-👉 Instagram : https://www.instagram.com/ugo_bernalicis/
-👉 YouTube : https://youtube.com/c/UgoBernalicisofficiel
-👉 Twitch : https://www.twitch.tv/deputwitch/
-👉 Telegram : https://t.me/ub_actu
-👉 Son blog : https://www.ugobernalicis.fr</description>
-      <channelTitle>Ugo Bernalicis</channelTitle>
-      <videoId>sOL844IAXrw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/sOL844IAXrw/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
