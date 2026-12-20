@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 20 Dec 2026 16:15:32 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:30:48 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>EN DIRECT – Obsèques de Gérard Filoche et hommage politique</title>
@@ -290,26 +290,6 @@ Retrouvez le discours du député Alexis Corbière, défendant la motion de cens
       <enclosure url="https://i.ytimg.com/vi/LGZC2KqU9KE/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Gabriel Attal sur BFMTV I Je réponds aux questions de Naoufel El Khaouafi, depuis Kyiv, en Ukraine.</title>
-      <link>https://www.youtube.com/watch?v=qOlVhue84Jg</link>
-      <guid>https://www.youtube.com/watch?v=qOlVhue84Jg</guid>
-      <pubDate>2026-12-18T20:17:04+00:00</pubDate>
-      <author>Gabriel Attal</author>
-      <description>Suivez l'action de Gabriel Attal sur les réseaux sociaux : 
-
-Facebook :   https://www.facebook.com/GabrielAttal
-Instagram : https://www.instagram.com/gabrielattal/
-TikTok : https://www.tiktok.com/@gabriel_attal
-X : https://x.com/GabrielAttal
-Sur WhatsApp : https://whatsapp.com/channel/0029VaEH...
-Sur Linkedin : https://www.linkedin.com/in/gabrielattal/
-Sur Threads : https://www.threads.com/@gabrielattal
-Sur Telegram : https://t.me/gabriel_attal</description>
-      <channelTitle>Gabriel Attal</channelTitle>
-      <videoId>qOlVhue84Jg</videoId>
-      <enclosure url="https://i.ytimg.com/vi/qOlVhue84Jg/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>10 ans de macronisme : c'est pas du Mozart c'est la castafiore !</title>
       <link>https://www.youtube.com/watch?v=sK4aYmmg5rU</link>
       <guid>https://www.youtube.com/watch?v=sK4aYmmg5rU</guid>
@@ -505,6 +485,24 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>FEjvVXGElXM</videoId>
       <enclosure url="https://i.ytimg.com/vi/FEjvVXGElXM/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sécurité, présidentielle, pouvoir d’achat - Fabien Roussel, réunion publique à Échirolles.</title>
+      <link>https://www.youtube.com/watch?v=58f7FHn6Ifk</link>
+      <guid>https://www.youtube.com/watch?v=58f7FHn6Ifk</guid>
+      <pubDate>2026-12-17T18:23:17+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>Comment retrouver du pouvoir d’achat ?
+Comment lutter contre le narcotrafic ?
+Quel avenir pour notre industrie et notre jeunesse ?
+Comment faire gagner la gauche en 2027 ?
+
+À Échirolles, en Isère, Fabien Roussel a répondu pendant près de deux heures aux questions des habitants, des salariés et des jeunes, sans détour et sans tabou.
+
+Un échange à bâtons rompus autour de ses propositions pour permettre à chacun de vivre heureux, de vivre de son travail et de vivre en paix.</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>58f7FHn6Ifk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/58f7FHn6Ifk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
