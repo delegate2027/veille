@@ -4,8 +4,42 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 20 Dec 2026 16:45:33 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:00:51 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>2027 : DE LA MOULA ANTIFA POUR LE NPA</title>
+      <link>https://www.youtube.com/watch?v=YV_fUOlC_rI</link>
+      <guid>https://www.youtube.com/watch?v=YV_fUOlC_rI</guid>
+      <pubDate>2026-12-20T17:00:06+00:00</pubDate>
+      <author>NPA - L’Anticapitaliste</author>
+      <description>Aidez-nous à faire campagne contre les fachos !
+En 2027, le NPA l'Anticapitaliste a décidé ne pas présenter de candidat à l'élection présidentielle et de soutenir la candidature de Jean-Luc Mélenchon pour empêcher la victoire de l'extreme droite.
+Comme on n'a pas de candidat, cette campagne ne sera pas remboursée et on fait donc appel à vos dons pour nous aider !
+http://don.npa-lanticapitaliste.org
+
+Nos vidéos sur le financement des partis politiques : https://www.youtube.com/playlist?list=PLn18G_o1gaStjg9ByR7UEd7pAoiyZu5gJ
+
+Suivez L’Anticapitaliste, le média :
+http://lanticapitaliste.org
+Instagram : http://www.instagram.com/l_anticapitaliste
+Bluesky : https://bsky.app/profile/lanticapitaliste.bsky.social
+Twitter : http://www.twitter.com/Lanticapitalis1
+Tik Tok : http://www.tiktok.com/@lanticapitaliste
+Facebook : http://www.facebook.com/anticapitaliste.presse
+Threads : http://www.threads.net/@l_anticapitaliste
+
+L’actu du NPA l'Anticapitaliste :
+http://npa-lanticapitaliste.org
+Instagram : http://www.instagram.com/npa.anticapitaliste
+Bluesky : http://bsky.app/profile/npa-antica.bsky.social
+Twitter : http://www.twitter.com/NPA_antica
+Tik Tok : http://www.tiktok.com/@npa.anticapitaliste
+Facebook : http://www.facebook.com/npa.anticapitaliste
+Threads : http://www.threads.net/@npa.officiel</description>
+      <channelTitle>NPA - L’Anticapitaliste</channelTitle>
+      <videoId>YV_fUOlC_rI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/YV_fUOlC_rI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>EN DIRECT – Obsèques de Gérard Filoche et hommage politique</title>
       <link>https://www.youtube.com/watch?v=q--bNHM-xYk</link>
@@ -485,24 +519,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>FEjvVXGElXM</videoId>
       <enclosure url="https://i.ytimg.com/vi/FEjvVXGElXM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sécurité, présidentielle, pouvoir d’achat - Fabien Roussel, réunion publique à Échirolles.</title>
-      <link>https://www.youtube.com/watch?v=58f7FHn6Ifk</link>
-      <guid>https://www.youtube.com/watch?v=58f7FHn6Ifk</guid>
-      <pubDate>2026-12-17T18:23:17+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Comment retrouver du pouvoir d’achat ?
-Comment lutter contre le narcotrafic ?
-Quel avenir pour notre industrie et notre jeunesse ?
-Comment faire gagner la gauche en 2027 ?
-
-À Échirolles, en Isère, Fabien Roussel a répondu pendant près de deux heures aux questions des habitants, des salariés et des jeunes, sans détour et sans tabou.
-
-Un échange à bâtons rompus autour de ses propositions pour permettre à chacun de vivre heureux, de vivre de son travail et de vivre en paix.</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>58f7FHn6Ifk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/58f7FHn6Ifk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
