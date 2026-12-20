@@ -4,8 +4,33 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 20 Dec 2026 15:01:05 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:15:36 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>EN DIRECT – Obsèques de Gérard Filoche et hommage politique</title>
+      <link>https://www.youtube.com/watch?v=q--bNHM-xYk</link>
+      <guid>https://www.youtube.com/watch?v=q--bNHM-xYk</guid>
+      <pubDate>2026-12-20T15:12:34+00:00</pubDate>
+      <author>L'APRÈS</author>
+      <description>En direct du Père-Lachaise, lundi 21 décembre à 9h30, suivez les obsèques et l’hommage politique à Gérard Filoche, secrétaire national de L’APRÈS et militant infatigable des droits des travailleur·ses et de l’unité de la gauche.
+
+Avec notamment les prises de parole de Sophie Binet, François Ruffin, Olivier Faure, Éric Coquerel, Fabien Gay et de membres du secrétariat national de L’APRÈS.
+
+L’APRÈS assure la retransmission de cette cérémonie pour permettre à toutes celles et ceux qui ne peuvent être présent·es de lui rendre hommage.
+
+Suivez-nous sur :
+➡️  Instagram : https://www.instagram.com/lapres_fr
+➡️  Facebook : https://www.facebook.com/profile.php?id=61562534454305
+➡️  Twitter : https://x.com/lapres_fr
+➡️  Bluesky : https://bsky.app/profile/apresfr.bsky.social
+➡️  Tiktok :https://www.tiktok.com/@lapres_fr
+➡️  Telegram : https://t.me/l_apres
+
+Toutes nos actualités sur notre site internet :  https://www.l-apres.fr</description>
+      <channelTitle>L'APRÈS</channelTitle>
+      <videoId>q--bNHM-xYk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/q--bNHM-xYk/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Projet d’attentat contre LFI : ma réaction sur LCI</title>
       <link>https://www.youtube.com/watch?v=MCEVIAFk2C0</link>
@@ -480,24 +505,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>FEjvVXGElXM</videoId>
       <enclosure url="https://i.ytimg.com/vi/FEjvVXGElXM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sécurité, présidentielle, pouvoir d’achat - Fabien Roussel, réunion publique à Échirolles.</title>
-      <link>https://www.youtube.com/watch?v=58f7FHn6Ifk</link>
-      <guid>https://www.youtube.com/watch?v=58f7FHn6Ifk</guid>
-      <pubDate>2026-12-17T18:23:17+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Comment retrouver du pouvoir d’achat ?
-Comment lutter contre le narcotrafic ?
-Quel avenir pour notre industrie et notre jeunesse ?
-Comment faire gagner la gauche en 2027 ?
-
-À Échirolles, en Isère, Fabien Roussel a répondu pendant près de deux heures aux questions des habitants, des salariés et des jeunes, sans détour et sans tabou.
-
-Un échange à bâtons rompus autour de ses propositions pour permettre à chacun de vivre heureux, de vivre de son travail et de vivre en paix.</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>58f7FHn6Ifk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/58f7FHn6Ifk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
