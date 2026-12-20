@@ -4,8 +4,31 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 20 Dec 2026 12:01:08 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:15:49 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>« La santé n’a pas de prix » | Fabien Roussel sur BFMTV</title>
+      <link>https://www.youtube.com/watch?v=W1jaXHbBirQ</link>
+      <guid>https://www.youtube.com/watch?v=W1jaXHbBirQ</guid>
+      <pubDate>2026-12-20T12:13:33+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>Quand on se bat contre un cancer, on devrait pouvoir penser à se soigner sans se demander comment on va payer son loyer. Sur BFMTV, j’ai dénoncé un budget qui demande encore des sacrifices aux malades et aux retraités. En refusant de censurer le gouvernement, le Rassemblement national a laissé passer ce budget.
+
+J’ai aussi dit pourquoi je suis candidat à la présidentielle de 2027. Je veux qu’on puisse vivre de son salaire ou de sa retraite, retrouver un service public près de chez soi et continuer à produire en France l’acier de nos trains et de nos voitures. C’est le sens de notre combat avec les sidérurgistes pour nationaliser ArcelorMittal France.
+
+00:00 Vie chère, droit de manifester et moyens de la justice
+12:29 Budget et 49.3, ce que le RN a laissé passer
+15:13 Santé et retraites, qui va payer ?
+22:27 Présidentielle 2027, pourquoi je suis candidat
+32:43 Antisémitisme, égalité et responsabilités de la gauche
+38:16 De Florange à Poissy, quel avenir pour nos usines ?
+43:56 Noël, vie associative et vote à 16 ans
+47:49 Une chanson d’Aldebert relance le débat sur la censure et le RN
+52:17 Trouver un stage quand on n’a pas de relations</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>W1jaXHbBirQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/W1jaXHbBirQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Je ne crois pas du tout que c'était mieux avant | Marine Le Pen sur LCP</title>
       <link>https://www.youtube.com/watch?v=ztdltX8qHEI</link>
@@ -473,17 +496,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>tbZ-cexufyI</videoId>
       <enclosure url="https://i.ytimg.com/vi/tbZ-cexufyI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hommage à Ginette Kolinka, budget, prix des autoroutes...  - Mon débat  sur LCP du 5 décembre 2026</title>
-      <link>https://www.youtube.com/watch?v=MV13m4Cu4MU</link>
-      <guid>https://www.youtube.com/watch?v=MV13m4Cu4MU</guid>
-      <pubDate>2026-12-17T14:43:05+00:00</pubDate>
-      <author>Gabrielle Cathala</author>
-      <description>Replay de de mon débat sur LCP du 5 décembre 2026 face au député RN Philippe Ballard.</description>
-      <channelTitle>Gabrielle Cathala</channelTitle>
-      <videoId>MV13m4Cu4MU</videoId>
-      <enclosure url="https://i.ytimg.com/vi/MV13m4Cu4MU/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
