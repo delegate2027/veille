@@ -4,8 +4,31 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Sun, 20 Dec 2026 11:01:10 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:15:49 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Je ne crois pas du tout que c'était mieux avant | Marine Le Pen sur LCP</title>
+      <link>https://www.youtube.com/watch?v=ztdltX8qHEI</link>
+      <guid>https://www.youtube.com/watch?v=ztdltX8qHEI</guid>
+      <pubDate>2026-12-20T11:01:13+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
+
+Marine Le Pen était l'invitée de « Conversation française » sur LCP, le 20 décembre 2026, face à l'écrivain Marc Levy. Retrouvez tous ses passages.
+
+Au programme :
+• Dalida, le chant et la musique
+• Le néo-féminisme et la guerre des sexes
+• L'éducation et le socle des savoirs fondamentaux
+• La justice et l'État de droit
+• L'Ukraine, la souveraineté et la France
+• Baudelaire, la poésie et l'humanité
+
+#MarineLePen #LCP #ConversationFrançaise</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>ztdltX8qHEI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/ztdltX8qHEI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>GUERRE EN UKRAINE : quelle politique ANTI-IMPÉRIALISTE pour la gauche en France ? - INTERRÈGNE</title>
       <link>https://www.youtube.com/watch?v=w6bG6YjywCA</link>
@@ -461,17 +484,6 @@ Retrouvez l'émission En Campagne dans son intégralité : https://www.youtube.c
       <channelTitle>Gabrielle Cathala</channelTitle>
       <videoId>MV13m4Cu4MU</videoId>
       <enclosure url="https://i.ytimg.com/vi/MV13m4Cu4MU/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La macronie dérangée face à son propre bilan désastreux</title>
-      <link>https://www.youtube.com/watch?v=xPBqGjkn5oY</link>
-      <guid>https://www.youtube.com/watch?v=xPBqGjkn5oY</guid>
-      <pubDate>2026-12-17T14:27:19+00:00</pubDate>
-      <author>Francois Piquemal</author>
-      <description />
-      <channelTitle>Francois Piquemal</channelTitle>
-      <videoId>xPBqGjkn5oY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/xPBqGjkn5oY/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
