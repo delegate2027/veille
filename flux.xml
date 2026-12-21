@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 21 Dec 2026 10:15:49 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:30:51 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Les menaces contre la France Insoumise sont gravissimes. (Manon Aubry face aux 4 verités)</title>
+      <link>https://www.youtube.com/watch?v=mJDEPETZVbY</link>
+      <guid>https://www.youtube.com/watch?v=mJDEPETZVbY</guid>
+      <pubDate>2026-12-21T10:15:48+00:00</pubDate>
+      <author>Manon Aubry</author>
+      <description>Les menaces contre la France Insoumise sont gravissimes. 
+
+Manon Aubry face aux 4 verités. Lundi 21 décembre.
+
+Menace terroriste contre la France Insoumise, mobilisation contre la vie chère du 19 decembre et presidentielles.</description>
+      <channelTitle>Manon Aubry</channelTitle>
+      <videoId>mJDEPETZVbY</videoId>
+      <enclosure url="https://i.ytimg.com/vi/mJDEPETZVbY/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>L’extrême gauche veut imposer par la violence ce qu’elle n’obtient pas dans les urnes</title>
       <link>https://www.youtube.com/watch?v=3WO3s0EzAX8</link>
@@ -502,17 +517,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>MoDem</channelTitle>
       <videoId>DpPJdGWd5Zc</videoId>
       <enclosure url="https://i.ytimg.com/vi/DpPJdGWd5Zc/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>En Guadeloupe, nous combattrons la vie chère !</title>
-      <link>https://www.youtube.com/watch?v=FEjvVXGElXM</link>
-      <guid>https://www.youtube.com/watch?v=FEjvVXGElXM</guid>
-      <pubDate>2026-12-17T20:52:29+00:00</pubDate>
-      <author>Mathilde Panot</author>
-      <description>Revivez l'interview de Mathilde Panot sur Canal10, le jeudi 17 décembre 2026 à 14h30 en Guadeloupe (heure locale).</description>
-      <channelTitle>Mathilde Panot</channelTitle>
-      <videoId>FEjvVXGElXM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/FEjvVXGElXM/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
