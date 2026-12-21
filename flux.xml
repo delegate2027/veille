@@ -4,8 +4,24 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 21 Dec 2026 10:30:51 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:45:36 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Projet d’attentat contre LFI : mon intervention sur France Inter</title>
+      <link>https://www.youtube.com/watch?v=SDVu_DmC15Y</link>
+      <guid>https://www.youtube.com/watch?v=SDVu_DmC15Y</guid>
+      <pubDate>2026-12-21T10:38:04+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Éric Coquerel était l’invité de la matinale de France Inter, lundi 21 décembre 2026, pour réagir au projet d’attentat déjoué visant notamment le siège de LFI et dénoncer le manque d’information du ministre de l’Intérieur. 
+Il est également revenu sur la position de LFI concernant la guerre en Ukraine et la candidature de Jean-Luc Mélenchon à la présidentielle.
+
+👍 Pensez à liker, commenter et partager cette vidéo !
+
+🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>SDVu_DmC15Y</videoId>
+      <enclosure url="https://i.ytimg.com/vi/SDVu_DmC15Y/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Les menaces contre la France Insoumise sont gravissimes. (Manon Aubry face aux 4 verités)</title>
       <link>https://www.youtube.com/watch?v=mJDEPETZVbY</link>
@@ -491,32 +507,6 @@ Le député LFI et responsable de la communication de Jean-Luc Mélenchon est é
       <channelTitle>Antoine Léaument</channelTitle>
       <videoId>PEYoyNayD0U</videoId>
       <enclosure url="https://i.ytimg.com/vi/PEYoyNayD0U/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Je suis relaxé pour la deuxième fois. C'est une victoire mais qui a un goût amer | François Bayrou</title>
-      <link>https://www.youtube.com/watch?v=DpPJdGWd5Zc</link>
-      <guid>https://www.youtube.com/watch?v=DpPJdGWd5Zc</guid>
-      <pubDate>2026-12-17T21:29:18+00:00</pubDate>
-      <author>MoDem</author>
-      <description>Je suis relaxé pour la deuxième fois. C'est une victoire mais qui a un goût amer | François Bayrou
-
-François Bayrou était l'invité de Guillaume Daret sur BFM TV ce jeudi 17 décembre.
-
-🔗 Pour en savoir plus, consultez l'article complet sur le site du MoDem 👉 https://www.mouvementdemocrate.fr/actualites/francois-bayrou-je-suis-relaxe-pour-la-deuxieme-fois-cest-une-victoire-mais-qui-un-gout
-
-🔴 S'ABONNER
-N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
-
-📲 RÉSEAUX SOCIAUX
-Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
-
-Site du MoDem : https://www.mouvementdemocrate.fr/
-Facebook : https://www.facebook.com/mouvementdemocrate
-Twitter : https://twitter.com/MoDem
-Instagram : https://www.instagram.com/mouvementdemocrate/</description>
-      <channelTitle>MoDem</channelTitle>
-      <videoId>DpPJdGWd5Zc</videoId>
-      <enclosure url="https://i.ytimg.com/vi/DpPJdGWd5Zc/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
