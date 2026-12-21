@@ -4,54 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 21 Dec 2026 07:30:39 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:45:40 -0000</lastBuildDate>
     <feedCount>50</feedCount>
-    <item>
-      <title>Guy Benarroche «La France entend-elle maintenir la neutralité à la tête de l’ONU ? ».</title>
-      <link>https://www.youtube.com/watch?v=Fc8FEN1Jt5g</link>
-      <guid>https://www.youtube.com/watch?v=Fc8FEN1Jt5g</guid>
-      <pubDate>2026-12-16T16:33:05+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Le choix du prochain secrétaire général des Nations unies est loin d’être une nomination comme les autres.
-Notre sénateur Guy Benarroche interpelle le Gouvernement à ce sujet.</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>Fc8FEN1Jt5g</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Fc8FEN1Jt5g/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Premier meeting de Marine Tondelier pour la coalition autour de Jean-Luc Mélenchon et LFI à Lille !</title>
-      <link>https://www.youtube.com/watch?v=6teD9uCh18o</link>
-      <guid>https://www.youtube.com/watch?v=6teD9uCh18o</guid>
-      <pubDate>2026-12-15T19:31:23+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description>Discours du 15 décembre 2026 à Lille !
-
-Rejoignez la campagne : https://pourlecologie.fr</description>
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>6teD9uCh18o</videoId>
-      <enclosure url="https://i.ytimg.com/vi/6teD9uCh18o/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Julie Laernoes : "Contre le vote des député·es et des sénateur·ices, vous persistez."</title>
-      <link>https://www.youtube.com/watch?v=ETq-Ln_tEE8</link>
-      <guid>https://www.youtube.com/watch?v=ETq-Ln_tEE8</guid>
-      <pubDate>2026-12-15T16:11:27+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description />
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>ETq-Ln_tEE8</videoId>
-      <enclosure url="https://i.ytimg.com/vi/ETq-Ln_tEE8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sandrine Rousseau : "Un groupe détenu à 47 % par l’État menace de disparition un peuple autochtone."</title>
-      <link>https://www.youtube.com/watch?v=jQ8cul7JiIk</link>
-      <guid>https://www.youtube.com/watch?v=jQ8cul7JiIk</guid>
-      <pubDate>2026-12-15T15:56:56+00:00</pubDate>
-      <author>Les Écologistes</author>
-      <description />
-      <channelTitle>Les Écologistes</channelTitle>
-      <videoId>jQ8cul7JiIk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/jQ8cul7JiIk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
   </channel>
 </rss>
