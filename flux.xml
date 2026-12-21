@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 21 Dec 2026 11:15:37 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:31:03 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>EN DIRECT – Obsèques de Gérard Filoche et hommage politique</title>
@@ -30,6 +30,25 @@ Toutes nos actualités sur notre site internet :  https://www.l-apres.fr</descri
       <channelTitle>L'APRÈS</channelTitle>
       <videoId>q--bNHM-xYk</videoId>
       <enclosure url="https://i.ytimg.com/vi/q--bNHM-xYk/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Aurore Bergé sur Publi Sénat - 18 décembre 2026</title>
+      <link>https://www.youtube.com/watch?v=LvSBEll3YPc</link>
+      <guid>https://www.youtube.com/watch?v=LvSBEll3YPc</guid>
+      <pubDate>2026-12-21T11:04:44+00:00</pubDate>
+      <author>Aurore Bergé</author>
+      <description>Aurore Bergé sur Public Sénat - 18 décembre 2026
+
+Vous pouvez me suivre sur : 
+Mon site : https://www.auroreberge.fr 
+Facebook :  auroreberge    
+Twitter : auroreberge   
+Instagram :  auroreberge.fr
+Telegram : https://t.me/Aurore_Berge
+TikTok : aurore_berge</description>
+      <channelTitle>Aurore Bergé</channelTitle>
+      <videoId>LvSBEll3YPc</videoId>
+      <enclosure url="https://i.ytimg.com/vi/LvSBEll3YPc/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Aurore Bergé sur LCI - 16 décembre 2026</title>
@@ -478,27 +497,6 @@ Nous répondrons également à toutes vos questions en direct.16:24</description
       <channelTitle>SOPHIA CHIKIROU</channelTitle>
       <videoId>bCxYh-sLVPc</videoId>
       <enclosure url="https://i.ytimg.com/vi/bCxYh-sLVPc/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Meeting de Jean-Luc Mélenchon à Capesterre-Belle-Eau</title>
-      <link>https://www.youtube.com/watch?v=Ork0sOfrGHo</link>
-      <guid>https://www.youtube.com/watch?v=Ork0sOfrGHo</guid>
-      <pubDate>2026-12-18T06:59:51+00:00</pubDate>
-      <author>JEAN-LUC MÉLENCHON</author>
-      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'un meeting avec Jean-Philippe Courtois, maire de Capesterre-Belle-Eau, Flavie Danois, présidente de l'Association des usagers de l'eau en Guadeloupe et membre du comité de défense Eau Guadeloupe, et Mathilde Panot à Capesterre-Belle-Eau, le 17 décembre 2026.
-
-**SUIVEZ-MOI SUR**
-- Twitch : https://www.twitch.tv/jlmelenchon 
-- Tiktok : https://www.tiktok.com/@jlmelenchon  
-- Facebook : https://www.facebook.com/JLMelenchon/ 
-- Twitter :  https://twitter.com/JLMelenchon
-- Instagram : https://www.instagram.com/jlmelenchon/
-- Threads : https://www.threads.net/@jlmelenchon 
-- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
-- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
-      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
-      <videoId>Ork0sOfrGHo</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Ork0sOfrGHo/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
