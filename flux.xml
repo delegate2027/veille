@@ -4,8 +4,33 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 21 Dec 2026 11:01:11 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:15:37 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>EN DIRECT – Obsèques de Gérard Filoche et hommage politique</title>
+      <link>https://www.youtube.com/watch?v=q--bNHM-xYk</link>
+      <guid>https://www.youtube.com/watch?v=q--bNHM-xYk</guid>
+      <pubDate>2026-12-21T11:08:36+00:00</pubDate>
+      <author>L'APRÈS</author>
+      <description>En direct du Père-Lachaise, lundi 21 décembre à 10h00, suivez les obsèques et l’hommage politique à Gérard Filoche, secrétaire national de L’APRÈS et militant infatigable des droits des travailleur·ses et de l’unité de la gauche.
+
+Avec notamment les prises de parole de Sophie Binet, François Ruffin, Olivier Faure, Éric Coquerel, Fabien Gay et de membres du secrétariat national de L’APRÈS.
+
+L’APRÈS assure la retransmission de cette cérémonie pour permettre à toutes celles et ceux qui ne peuvent être présent·es de lui rendre hommage.
+
+Suivez-nous sur :
+➡️  Instagram : https://www.instagram.com/lapres_fr
+➡️  Facebook : https://www.facebook.com/profile.php?id=61562534454305
+➡️  Twitter : https://x.com/lapres_fr
+➡️  Bluesky : https://bsky.app/profile/apresfr.bsky.social
+➡️  Tiktok :https://www.tiktok.com/@lapres_fr
+➡️  Telegram : https://t.me/l_apres
+
+Toutes nos actualités sur notre site internet :  https://www.l-apres.fr</description>
+      <channelTitle>L'APRÈS</channelTitle>
+      <videoId>q--bNHM-xYk</videoId>
+      <enclosure url="https://i.ytimg.com/vi/q--bNHM-xYk/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Aurore Bergé sur LCI - 16 décembre 2026</title>
       <link>https://www.youtube.com/watch?v=GnAJ9FP8aBQ</link>
@@ -106,31 +131,6 @@ Threads : http://www.threads.net/@npa.officiel</description>
       <channelTitle>NPA - L’Anticapitaliste</channelTitle>
       <videoId>YV_fUOlC_rI</videoId>
       <enclosure url="https://i.ytimg.com/vi/YV_fUOlC_rI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>EN DIRECT – Obsèques de Gérard Filoche et hommage politique</title>
-      <link>https://www.youtube.com/watch?v=q--bNHM-xYk</link>
-      <guid>https://www.youtube.com/watch?v=q--bNHM-xYk</guid>
-      <pubDate>2026-12-20T15:12:34+00:00</pubDate>
-      <author>L'APRÈS</author>
-      <description>En direct du Père-Lachaise, lundi 21 décembre à 10h00, suivez les obsèques et l’hommage politique à Gérard Filoche, secrétaire national de L’APRÈS et militant infatigable des droits des travailleur·ses et de l’unité de la gauche.
-
-Avec notamment les prises de parole de Sophie Binet, François Ruffin, Olivier Faure, Éric Coquerel, Fabien Gay et de membres du secrétariat national de L’APRÈS.
-
-L’APRÈS assure la retransmission de cette cérémonie pour permettre à toutes celles et ceux qui ne peuvent être présent·es de lui rendre hommage.
-
-Suivez-nous sur :
-➡️  Instagram : https://www.instagram.com/lapres_fr
-➡️  Facebook : https://www.facebook.com/profile.php?id=61562534454305
-➡️  Twitter : https://x.com/lapres_fr
-➡️  Bluesky : https://bsky.app/profile/apresfr.bsky.social
-➡️  Tiktok :https://www.tiktok.com/@lapres_fr
-➡️  Telegram : https://t.me/l_apres
-
-Toutes nos actualités sur notre site internet :  https://www.l-apres.fr</description>
-      <channelTitle>L'APRÈS</channelTitle>
-      <videoId>q--bNHM-xYk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/q--bNHM-xYk/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Projet d’attentat contre LFI : ma réaction sur LCI</title>
