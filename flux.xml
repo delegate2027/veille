@@ -4,8 +4,25 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 21 Dec 2026 08:45:43 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:58 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>L’extrême gauche veut imposer par la violence ce qu’elle n’obtient pas dans les urnes</title>
+      <link>https://www.youtube.com/watch?v=3WO3s0EzAX8</link>
+      <guid>https://www.youtube.com/watch?v=3WO3s0EzAX8</guid>
+      <pubDate>2026-12-21T08:47:15+00:00</pubDate>
+      <author>François-Xavier Bellamy</author>
+      <description>Invité ce matin sur CNEWS, François-Xavier Bellamy revient sur les fractures qui traversent la société française : le déni du racisme anti-blanc, l’injustice dont sont victimes les milliers d’étudiants et de lycéens privés de cours, et la stratégie de l’extrême gauche qui cherche à imposer par la violence ce qu’elle ne parvient pas à obtenir par les urnes.
+
+Il revient également sur les conditions du rassemblement de la droite et la nécessité d’assumer un projet clair et courageux pour le redressement du pays.
+
+Face au déclassement de la France, il défend une politique qui renoue avec le bon sens, restaure l’autorité de l’État et libère ceux qui travaillent, produisent et innovent des entraves bureaucratiques.
+
+À quelques jours de Noël, il rappelle enfin ce que notre histoire et nos racines ont à nous dire de l’avenir.</description>
+      <channelTitle>François-Xavier Bellamy</channelTitle>
+      <videoId>3WO3s0EzAX8</videoId>
+      <enclosure url="https://i.ytimg.com/vi/3WO3s0EzAX8/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>2027 : DE LA MOULA ANTIFA POUR LE NPA</title>
       <link>https://www.youtube.com/watch?v=YV_fUOlC_rI</link>
@@ -496,24 +513,6 @@ Instagram : https://www.instagram.com/mouvementdemocrate/</description>
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>FEjvVXGElXM</videoId>
       <enclosure url="https://i.ytimg.com/vi/FEjvVXGElXM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sécurité, présidentielle, pouvoir d’achat - Fabien Roussel, réunion publique à Échirolles.</title>
-      <link>https://www.youtube.com/watch?v=58f7FHn6Ifk</link>
-      <guid>https://www.youtube.com/watch?v=58f7FHn6Ifk</guid>
-      <pubDate>2026-12-17T18:23:17+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Comment retrouver du pouvoir d’achat ?
-Comment lutter contre le narcotrafic ?
-Quel avenir pour notre industrie et notre jeunesse ?
-Comment faire gagner la gauche en 2027 ?
-
-À Échirolles, en Isère, Fabien Roussel a répondu pendant près de deux heures aux questions des habitants, des salariés et des jeunes, sans détour et sans tabou.
-
-Un échange à bâtons rompus autour de ses propositions pour permettre à chacun de vivre heureux, de vivre de son travail et de vivre en paix.</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>58f7FHn6Ifk</videoId>
-      <enclosure url="https://i.ytimg.com/vi/58f7FHn6Ifk/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
