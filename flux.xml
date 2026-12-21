@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 21 Dec 2026 07:00:48 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:15:45 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Debrief audition 17 octobre - Renseignement et Syndicats de Police</title>
@@ -20,6 +20,21 @@ De mon côté, j’ai notamment pu les interroger sur deux enjeux essentiels : l
       <channelTitle>Ugo Bernalicis</channelTitle>
       <videoId>i4jn0mYJoX4</videoId>
       <enclosure url="https://i.ytimg.com/vi/i4jn0mYJoX4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Quand la France récompense le chaos et sacrifie le mérite</title>
+      <link>https://www.youtube.com/watch?v=asy_11IlWrc</link>
+      <guid>https://www.youtube.com/watch?v=asy_11IlWrc</guid>
+      <pubDate>2026-12-18T09:30:27+00:00</pubDate>
+      <author>François-Xavier Bellamy</author>
+      <description>Invité ce matin de Sud Radio, François-Xavier Bellamy revient sur les grands sujets de l’actualité : la fin du tout-électrique imposé par l’Union européenne, l’injustice vécue par les milliers de jeunes privés de cours, la remise en cause du mérite, la stratégie de conflictualisation permanente de LFI, mais aussi la défense de notre héritage culturel.
+
+Face aux renoncements politiques et aux impasses idéologiques qui précipitent notre déclin, François-Xavier Bellamy appelle à retrouver le sens des réalités, le courage de décider et la volonté de transmettre.
+
+Retrouvez l’intégralité de son entretien sur Sud Radio.</description>
+      <channelTitle>François-Xavier Bellamy</channelTitle>
+      <videoId>asy_11IlWrc</videoId>
+      <enclosure url="https://i.ytimg.com/vi/asy_11IlWrc/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Nous réformerons la police de la cave au grenier avec Jean-Luc Mélenchon - Ugo Bernalicis à Lille</title>
@@ -40,6 +55,65 @@ Suivez Ugo Bernalicis sur :
       <channelTitle>Ugo Bernalicis</channelTitle>
       <videoId>sOL844IAXrw</videoId>
       <enclosure url="https://i.ytimg.com/vi/sOL844IAXrw/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Historique : les écologistes soutiennent Jean-Luc Mélenchon ! Manon Aubry invitée de RMC</title>
+      <link>https://www.youtube.com/watch?v=AdZZtyxEkDo</link>
+      <guid>https://www.youtube.com/watch?v=AdZZtyxEkDo</guid>
+      <pubDate>2026-12-14T09:05:41+00:00</pubDate>
+      <author>Manon Aubry</author>
+      <description>RMC le 14 décembre 2026</description>
+      <channelTitle>Manon Aubry</channelTitle>
+      <videoId>AdZZtyxEkDo</videoId>
+      <enclosure url="https://i.ytimg.com/vi/AdZZtyxEkDo/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Roubaix est fière d'accueillir Rima Hassan pour la présentation de son livre</title>
+      <link>https://www.youtube.com/watch?v=bsXOHlKxkDQ</link>
+      <guid>https://www.youtube.com/watch?v=bsXOHlKxkDQ</guid>
+      <pubDate>2026-12-09T16:08:32+00:00</pubDate>
+      <author>David Guiraud</author>
+      <description>Retrouvez David Guiraud sur ses réseaux sociaux : 
+
+Sur Tiktok : @davidguiraudlfi
+Twitter : https://twitter.com/guiraudind
+Instagram : https://www.instagram.com/guirauddavid/
+Facebook : https://www.facebook.com/david.guiraud.50</description>
+      <channelTitle>David Guiraud</channelTitle>
+      <videoId>bsXOHlKxkDQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/bsXOHlKxkDQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Roubaix en solidarité avec Trappes et La Verrière</title>
+      <link>https://www.youtube.com/watch?v=oJN0qwjT1aY</link>
+      <guid>https://www.youtube.com/watch?v=oJN0qwjT1aY</guid>
+      <pubDate>2026-10-26T19:39:42+00:00</pubDate>
+      <author>David Guiraud</author>
+      <description>Retrouvez David Guiraud sur ses réseaux sociaux : 
+
+Sur Tiktok : @davidguiraudlfi
+Twitter : https://twitter.com/guiraudind
+Instagram : https://www.instagram.com/guirauddavid/
+Facebook : https://www.facebook.com/david.guiraud.50</description>
+      <channelTitle>David Guiraud</channelTitle>
+      <videoId>oJN0qwjT1aY</videoId>
+      <enclosure url="https://i.ytimg.com/vi/oJN0qwjT1aY/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>David Guiraud atomise Bruno Retailleau</title>
+      <link>https://www.youtube.com/watch?v=UGl1xt_p61Y</link>
+      <guid>https://www.youtube.com/watch?v=UGl1xt_p61Y</guid>
+      <pubDate>2026-10-23T10:05:47+00:00</pubDate>
+      <author>David Guiraud</author>
+      <description>Retrouvez David Guiraud sur ses réseaux sociaux : 
+
+Sur Tiktok : @davidguiraudlfi
+Twitter : https://twitter.com/guiraudind
+Instagram : https://www.instagram.com/guirauddavid/
+Facebook : https://www.facebook.com/david.guiraud.50</description>
+      <channelTitle>David Guiraud</channelTitle>
+      <videoId>UGl1xt_p61Y</videoId>
+      <enclosure url="https://i.ytimg.com/vi/UGl1xt_p61Y/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
