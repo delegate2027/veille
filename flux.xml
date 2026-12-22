@@ -4,8 +4,42 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 22 Dec 2026 11:15:57 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:30:42 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>🎄 DLIVE de Noël avec David Lisnard</title>
+      <link>https://www.youtube.com/watch?v=x1zq7Ul3_FA</link>
+      <guid>https://www.youtube.com/watch?v=x1zq7Ul3_FA</guid>
+      <pubDate>2026-12-22T11:28:38+00:00</pubDate>
+      <author>David Lisnard</author>
+      <description>Pour ce dernier DLIVE de l’année, retrouvons-nous pour une soirée spéciale Noël ! 🎅
+
+Suivez moi sur mes réseaux 👇
+
+Instagram : https://www.instagram.com/davidlisnard/
+X : https://x.com/davidlisnard
+Facebook : https://www.facebook.com/lisnard.david
+Tik Tok : https://www.tiktok.com/@david.lisnard
+LinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/
+
+Adhérer à Nouvelle Énergie 👉: https://soutenir.unenouvelleenergie.fr/adhesion</description>
+      <channelTitle>David Lisnard</channelTitle>
+      <videoId>x1zq7Ul3_FA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/x1zq7Ul3_FA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Censure !</title>
+      <link>https://www.youtube.com/watch?v=teXKEYrxmbI</link>
+      <guid>https://www.youtube.com/watch?v=teXKEYrxmbI</guid>
+      <pubDate>2026-12-22T11:23:19+00:00</pubDate>
+      <author>Hadrien Clouet</author>
+      <description>Ils vous font les poches et répandent le malheur dans chaque famille.
+
+Qu’ils s’en aillent tous, Lecornu et sa clique macroniste.</description>
+      <channelTitle>Hadrien Clouet</channelTitle>
+      <videoId>teXKEYrxmbI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/teXKEYrxmbI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Anasse Kazib démonte David Lisnard, le candidat ANTI-SYSTÉME préféré des PATRONS</title>
       <link>https://www.youtube.com/watch?v=OxQZjuYoB_o</link>
@@ -490,40 +524,6 @@ https://twitter.com/partiudr
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>phHQTOPoEaM</videoId>
       <enclosure url="https://i.ytimg.com/vi/phHQTOPoEaM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Entretien avec Olivier Milleron pour comprendre ce que les capitalistes font à notre santé</title>
-      <link>https://www.youtube.com/watch?v=p9eUyeGlrmQ</link>
-      <guid>https://www.youtube.com/watch?v=p9eUyeGlrmQ</guid>
-      <pubDate>2026-12-18T13:39:22+00:00</pubDate>
-      <author>DAMIEN MAUDET</author>
-      <description>Olivier Milleron est cardiologue hospitalier à l'hôpital Bichat à Paris. Engagé sans relâche dans la défense du service public hospitalier français, il est l'auteur de 3 livres : Pourquoi fumer c’est de droite, Guide des intox sur notre système de santé et Ce que les capitalistes (et leurs alliés) font à notre santé. 
-
-Je l'ai reçu dans mon bureau à l'Assemblée nationale pour échanger sur notre système de protection sociale, que nous devons plus que jamais protéger face aux attaques de la droite extrême et de l'extreme droite.</description>
-      <channelTitle>DAMIEN MAUDET</channelTitle>
-      <videoId>p9eUyeGlrmQ</videoId>
-      <enclosure url="https://i.ytimg.com/vi/p9eUyeGlrmQ/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>📺 Au MENU des fêtes : convaincre sa famille de voter LFI !</title>
-      <link>https://www.youtube.com/watch?v=0MypHel32Tc</link>
-      <guid>https://www.youtube.com/watch?v=0MypHel32Tc</guid>
-      <pubDate>2026-12-18T11:37:08+00:00</pubDate>
-      <author>Danièle Obono</author>
-      <description>Retrouvez l'intégralité de mon passage de ce jeudi 17 décembre 2026 sur LCP
-
----
-Mes réseaux sociaux
-➡️ X : https://x.com/DanieleObono
-➡️ Instagram :   / danieleobono  
-➡️ Facebook :   / danieleobono  
-➡️ Bluesky : https://bsky.app/profile/danieleobono...
-➡️ Threads : https://www.threads.com/@danieleobono
-➡️ TikTok :   / danieleobono  
-➡️ Telegram : https://t.me/DeputeeObono</description>
-      <channelTitle>Danièle Obono</channelTitle>
-      <videoId>0MypHel32Tc</videoId>
-      <enclosure url="https://i.ytimg.com/vi/0MypHel32Tc/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
