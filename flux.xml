@@ -4,8 +4,37 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Tue, 22 Dec 2026 17:00:50 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:15:43 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>📽️ RÉTROSPECTIVE 2026 : urgence écologique, règne de l'oligarchie et résistances populaires</title>
+      <link>https://www.youtube.com/watch?v=WpWemY2d0ts</link>
+      <guid>https://www.youtube.com/watch?v=WpWemY2d0ts</guid>
+      <pubDate>2026-12-22T17:00:10+00:00</pubDate>
+      <author>Danièle Obono</author>
+      <description>Contrechamp, l'émission où on revoit l'actu, en sortant du flot des commentaires à chaud, en changeant de perspective et en regardant ce qui se passe derrière les images et les discours
+
+00:00 Introduction
+00:53 Urgence planétaire
+03:21 Vie chère et oligarchie
+05:13 Élections et implantation locale
+07:28 Vue du perchoir
+12:27 Vive l'afroféminisme
+14:47 Conclusion
+
+---
+Mes réseaux sociaux
+➡️ X : https://x.com/DanieleObono
+➡️ Instagram : https://www.instagram.com/deputee_obono
+➡️ Facebook : https://www.facebook.com/DanieleObono
+➡️ Bluesky : https://bsky.app/profile/danieleobono.bsky.social
+➡️ Threads : https://www.threads.com/@danieleobono
+➡️ TikTok : https://www.tiktok.com/@danieleobono
+➡️ Telegram : https://t.me/DeputeeObono</description>
+      <channelTitle>Danièle Obono</channelTitle>
+      <videoId>WpWemY2d0ts</videoId>
+      <enclosure url="https://i.ytimg.com/vi/WpWemY2d0ts/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Retour sur l'année démocrate 2026 !</title>
       <link>https://www.youtube.com/watch?v=GGhcMZZrwq8</link>
@@ -533,32 +562,6 @@ Retrouvez le discours du député Alexis Corbière, défendant la motion de cens
       <channelTitle>Eric Coquerel</channelTitle>
       <videoId>sK4aYmmg5rU</videoId>
       <enclosure url="https://i.ytimg.com/vi/sK4aYmmg5rU/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>🎄 Les recommandations de lecture de l'UDR ! 📚</title>
-      <link>https://www.youtube.com/watch?v=QkZZG0ghQO4</link>
-      <guid>https://www.youtube.com/watch?v=QkZZG0ghQO4</guid>
-      <pubDate>2026-12-18T17:47:58+00:00</pubDate>
-      <author>UDR</author>
-      <description>Crédits Vidéo : UDR
-
-----------------------------------------------
-
-► Rejoignez l'UDR ici :
-https://www.udr.fr/
-https://www.instagram.com/partiudr
-https://www.tiktok.com/@partiudr
-https://www.facebook.com/udrofficiel
-https://twitter.com/partiudr
-
-----------------------------------------------
-
-► Rejoindre notre chaîne YouTube : https://www.youtube.com/@partiudr
-
-#UDR #EricCiotti</description>
-      <channelTitle>UDR</channelTitle>
-      <videoId>QkZZG0ghQO4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/QkZZG0ghQO4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
