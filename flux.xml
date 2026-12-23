@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 23 Dec 2026 18:31:00 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:45:34 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Ma réaction sur LCI sur le changement de date de l’élection présidentielle</title>
@@ -305,38 +305,6 @@ Abonnez-vous à notre chaîne YouTube !
       <enclosure url="https://i.ytimg.com/vi/Bh7nhuBF8c4/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>ANASSE KAZIB à MARSEILLE, pour porter une candidature OUVRIÈRE et RÉVOLUTIONNAIRE en 2027 !</title>
-      <link>https://www.youtube.com/watch?v=Pk11M36kAiA</link>
-      <guid>https://www.youtube.com/watch?v=Pk11M36kAiA</guid>
-      <pubDate>2026-12-21T16:57:45+00:00</pubDate>
-      <author>Révolution Permanente</author>
-      <description>➡️ Rejoignez la campagne Anasse Kazib 2027 : anasse2027.fr
-
-Plus de 150 personnes étaient réunies ce dimanche 13 décembre à Marseille pour une réunion publique organisée par Révolution Permanente, dans le cadre du lancement de la campagne présidentielle d’Anasse Kazib. 
-
-À la tribune, le cheminot était accompagné d’Eustache Bonnet, figure du mouvement lycéen et militant du Poing Levé et de Révolution Permanente, et de Mathilde Lanté, candidate pour Révolution Permanente dans le secteur des 4e et 5e arrondissements lors des dernières élections municipales. 
-
-Ce rendez-vous était l'occasion pour le candidat de s'adresser à cette nouvelle génération révolutionnaire et lui proposer une perspective stratégique qui prend toute sa place dans la séquence électorale.
-
-➡️ Rejoignez la campagne d'Anasse Kazib 2027 : anasse2027.fr
-
-Abonnez-vous à notre chaîne YouTube !
-➡️ Pour nous rejoindre : https://nousrejoindre.revolutionpermanente.fr/
-▁▁▁▁▁▁▁▁▁▁▁▁▁▁
-
-★ Révolution Permanente, l'information du bon côté de la barricade : http://www.revolutionpermanente.fr/
-
-★ Retrouvez-nous sur les réseaux sociaux :
-▸Facebook ▸ https://www.facebook.com/RevolutionPermanente.fr
-▸Twitter ▸ https://twitter.com/@RevPermanente
-▸Instagram ▸ https://www.instagram.com/revolutionpermanente.fr/
-▸Telegram ▸ https://t.me/revolution_permanente
-▸Tiktok ▸ https://www.tiktok.com/@revpermanente</description>
-      <channelTitle>Révolution Permanente</channelTitle>
-      <videoId>Pk11M36kAiA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/Pk11M36kAiA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>EN DIRECT – Obsèques de Gérard Filoche et hommage politique</title>
       <link>https://www.youtube.com/watch?v=q--bNHM-xYk</link>
       <guid>https://www.youtube.com/watch?v=q--bNHM-xYk</guid>
@@ -580,6 +548,21 @@ Mes réseaux sociaux
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>2lDqGfqzuPo</videoId>
       <enclosure url="https://i.ytimg.com/vi/2lDqGfqzuPo/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Debrief audition 17 octobre - Renseignement et Syndicats de Police</title>
+      <link>https://www.youtube.com/watch?v=i4jn0mYJoX4</link>
+      <guid>https://www.youtube.com/watch?v=i4jn0mYJoX4</guid>
+      <pubDate>2026-12-19T13:43:43+00:00</pubDate>
+      <author>Ugo Bernalicis</author>
+      <description>Mon débrief des dernières auditions de jeudi de la commission d’enquête sur le 17 octobre : services de renseignement et syndicats de police.
+
+Au-delà de leurs discours habituels sur leurs "besoins de plus d'armements" ces auditions confirment plusieurs constats : impréparation, manque de formation et défaillances dans la gestion du maintien de l’ordre.
+
+De mon côté, j’ai notamment pu les interroger sur deux enjeux essentiels : la désescalade et la communication dans le maintien de l’ordre.</description>
+      <channelTitle>Ugo Bernalicis</channelTitle>
+      <videoId>i4jn0mYJoX4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/i4jn0mYJoX4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
