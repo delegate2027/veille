@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 23 Dec 2026 16:31:05 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:45:34 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Ma réaction sur LCI sur le changement de date de l’élection présidentielle</title>
+      <link>https://www.youtube.com/watch?v=VY5dQqBZdIA</link>
+      <guid>https://www.youtube.com/watch?v=VY5dQqBZdIA</guid>
+      <pubDate>2026-12-23T16:32:17+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Éric Coquerel était l’invité de LCI, mercredi 23 décembre 2026, pour réagir aux annonces de Laurent Nuñez sur les nouvelles dates de l’élection présidentielle de 2027.
+
+👍 Pensez à liker, commenter et partager cette vidéo !
+
+🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>VY5dQqBZdIA</videoId>
+      <enclosure url="https://i.ytimg.com/vi/VY5dQqBZdIA/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Discussion avec des étudiants et lycéens à Pointe-à-Pitre</title>
       <link>https://www.youtube.com/watch?v=qQgxzc6Tp2c</link>
@@ -565,21 +580,6 @@ Mes réseaux sociaux
       <channelTitle>Mathilde Panot</channelTitle>
       <videoId>2lDqGfqzuPo</videoId>
       <enclosure url="https://i.ytimg.com/vi/2lDqGfqzuPo/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Debrief audition 17 octobre - Renseignement et Syndicats de Police</title>
-      <link>https://www.youtube.com/watch?v=i4jn0mYJoX4</link>
-      <guid>https://www.youtube.com/watch?v=i4jn0mYJoX4</guid>
-      <pubDate>2026-12-19T13:43:43+00:00</pubDate>
-      <author>Ugo Bernalicis</author>
-      <description>Mon débrief des dernières auditions de jeudi de la commission d’enquête sur le 17 octobre : services de renseignement et syndicats de police.
-
-Au-delà de leurs discours habituels sur leurs "besoins de plus d'armements" ces auditions confirment plusieurs constats : impréparation, manque de formation et défaillances dans la gestion du maintien de l’ordre.
-
-De mon côté, j’ai notamment pu les interroger sur deux enjeux essentiels : la désescalade et la communication dans le maintien de l’ordre.</description>
-      <channelTitle>Ugo Bernalicis</channelTitle>
-      <videoId>i4jn0mYJoX4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/i4jn0mYJoX4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
