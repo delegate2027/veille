@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 23 Dec 2026 15:30:50 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:45:58 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Discussion avec des étudiants et lycéens à Pointe-à-Pitre</title>
+      <link>https://www.youtube.com/watch?v=qQgxzc6Tp2c</link>
+      <guid>https://www.youtube.com/watch?v=qQgxzc6Tp2c</guid>
+      <pubDate>2026-12-23T15:32:11+00:00</pubDate>
+      <author>JEAN-LUC MÉLENCHON</author>
+      <description>Jean-Luc Mélenchon est intervenu avec Jean-Philippe Nilor, Manuel Bompard et Mathilde Panot pour une discussion avec des étudiants et lycéens à Pointe-à-Pitre, le 16 décembre 2026.
+
+**SUIVEZ-MOI SUR**
+- Twitch : https://www.twitch.tv/jlmelenchon 
+- Tiktok : https://www.tiktok.com/@jlmelenchon  
+- Facebook : https://www.facebook.com/JLMelenchon/ 
+- Twitter :  https://twitter.com/JLMelenchon
+- Instagram : https://www.instagram.com/jlmelenchon/
+- Threads : https://www.threads.net/@jlmelenchon 
+- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
+- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
+      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
+      <videoId>qQgxzc6Tp2c</videoId>
+      <enclosure url="https://i.ytimg.com/vi/qQgxzc6Tp2c/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nous rendrons à l'Outre-mer la considération qu'elle mérite | Marine Le Pen à Mayotte et La Réunion</title>
       <link>https://www.youtube.com/watch?v=YblVE7eKWRQ</link>
@@ -559,17 +580,6 @@ De mon côté, j’ai notamment pu les interroger sur deux enjeux essentiels : l
       <channelTitle>Ugo Bernalicis</channelTitle>
       <videoId>i4jn0mYJoX4</videoId>
       <enclosure url="https://i.ytimg.com/vi/i4jn0mYJoX4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>"Le budget imposé au Parlement par 49.3 est injuste et inéquitable !" - Alexis Corbière sur LCI</title>
-      <link>https://www.youtube.com/watch?v=_w5yjLL4ngg</link>
-      <guid>https://www.youtube.com/watch?v=_w5yjLL4ngg</guid>
-      <pubDate>2026-12-19T09:32:45+00:00</pubDate>
-      <author>Alexis Corbière</author>
-      <description>Le député Alexis Corbière était hier soir LCI pour revenir sur l'actualité. Il a été interrogé sur le passage du budget pour 2027 au Parlement, sur les élections présidentielles l'année prochaine, sur le mouvement lycéen et sur la situation internationale.</description>
-      <channelTitle>Alexis Corbière</channelTitle>
-      <videoId>_w5yjLL4ngg</videoId>
-      <enclosure url="https://i.ytimg.com/vi/_w5yjLL4ngg/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
