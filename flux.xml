@@ -4,8 +4,23 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 24 Dec 2026 14:00:49 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:15:36 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Très Joyeux Noël à tous ! | Marine Le Pen</title>
+      <link>https://www.youtube.com/watch?v=rdIOfsGgxYU</link>
+      <guid>https://www.youtube.com/watch?v=rdIOfsGgxYU</guid>
+      <pubDate>2026-12-24T13:51:28+00:00</pubDate>
+      <author>Marine Le Pen</author>
+      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
+
+À l'occasion de Noël, Marine Le Pen adresse ses vœux aux Français : un message de fraternité, de paix et d'espérance.
+
+#MarineLePen #Noël #Vœux</description>
+      <channelTitle>Marine Le Pen</channelTitle>
+      <videoId>rdIOfsGgxYU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/rdIOfsGgxYU/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Macron veut vous empêcher de voter</title>
       <link>https://www.youtube.com/watch?v=ClKVLj16UX4</link>
@@ -181,28 +196,6 @@ SOMMAIRE
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>qQgxzc6Tp2c</videoId>
       <enclosure url="https://i.ytimg.com/vi/qQgxzc6Tp2c/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nous rendrons à l'Outre-mer la considération qu'elle mérite | Marine Le Pen à Mayotte et La Réunion</title>
-      <link>https://www.youtube.com/watch?v=YblVE7eKWRQ</link>
-      <guid>https://www.youtube.com/watch?v=YblVE7eKWRQ</guid>
-      <pubDate>2026-12-23T10:34:44+00:00</pubDate>
-      <author>Marine Le Pen</author>
-      <description>🔔 Abonnez-vous à la chaîne de Marine Le Pen : https://www.youtube.com/@MarineLePenOfficiel?sub_confirmation=1
-
-Marine Le Pen s'est rendue à Mayotte puis à La Réunion en décembre 2026. Retrouvez le film de son déplacement.
-
-Au programme :
-• Mayotte : insécurité, immigration, eau et déchets
-• L'hôpital, le logement des soignants et le nombre réel d'habitants
-• Un avenir digne de la beauté de l'île pour les enfants de Mayotte
-• L'octroi de mer et le développement industriel
-• La Réunion, hub numérique et hub maritime en Indopacifique
-
-#MarineLePen #Mayotte #LaRéunion</description>
-      <channelTitle>Marine Le Pen</channelTitle>
-      <videoId>YblVE7eKWRQ</videoId>
-      <enclosure url="https://i.ytimg.com/vi/YblVE7eKWRQ/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Sur le front, Vladimir Poutine perd du terrain | Jean-Noël Barrot</title>
