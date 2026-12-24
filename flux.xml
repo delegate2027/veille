@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 24 Dec 2026 19:45:38 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:00:48 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>🎄 Joyeux Noël et Bonne Année 2027 ! ✨</title>
@@ -413,34 +413,6 @@ Qu’ils s’en aillent tous, Lecornu et sa clique macroniste.</description>
       <enclosure url="https://i.ytimg.com/vi/teXKEYrxmbI/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Anasse Kazib démonte David Lisnard, le candidat ANTI-SYSTÈME préféré des PATRONS</title>
-      <link>https://www.youtube.com/watch?v=OxQZjuYoB_o</link>
-      <guid>https://www.youtube.com/watch?v=OxQZjuYoB_o</guid>
-      <pubDate>2026-12-22T10:36:30+00:00</pubDate>
-      <author>Révolution Permanente</author>
-      <description>David Lisnard se présente comme le candidat de la liberté qui veut régénérer les élites. Mais derrière son discours pseudo anti-système se cache un énième politicien professionnel et un programme bien connu : la tronçonneuse contre les services publics, la précarisation du travail et le durcissement autoritaire contre les étrangers et les libertés démocratiques. 
-
-Un projet taillé pour les grands patrons, emballé dans un discours sur le « pays réel ». Anasse Kazib, cheminot et candidat à l'élection présidentielle pour Révolution Permanente décrypte l'arnaque Lisnard et montre l'urgence de combattre son projet.
-
-➡️ Rejoignez la campagne d'Anasse Kazib 2027 : anasse2027.fr
-
-Abonnez-vous à notre chaîne YouTube !
-➡️ Pour nous rejoindre : https://nousrejoindre.revolutionpermanente.fr/
-▁▁▁▁▁▁▁▁▁▁▁▁▁▁
-
-★ Révolution Permanente, l'information du bon côté de la barricade : http://www.revolutionpermanente.fr/
-
-★ Retrouvez-nous sur les réseaux sociaux :
-▸Facebook ▸ https://www.facebook.com/RevolutionPermanente.fr
-▸Twitter ▸ https://twitter.com/@RevPermanente
-▸Instagram ▸ https://www.instagram.com/revolutionpermanente.fr/
-▸Telegram ▸ https://t.me/revolution_permanente
-▸Tiktok ▸ https://www.tiktok.com/@revpermanente</description>
-      <channelTitle>Révolution Permanente</channelTitle>
-      <videoId>OxQZjuYoB_o</videoId>
-      <enclosure url="https://i.ytimg.com/vi/OxQZjuYoB_o/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Meeting de Jean-Luc Mélenchon à Montpellier</title>
       <link>https://www.youtube.com/watch?v=Bh7nhuBF8c4</link>
       <guid>https://www.youtube.com/watch?v=Bh7nhuBF8c4</guid>
@@ -607,6 +579,21 @@ Threads : http://www.threads.net/@npa.officiel</description>
       <channelTitle>NPA - L’Anticapitaliste</channelTitle>
       <videoId>YV_fUOlC_rI</videoId>
       <enclosure url="https://i.ytimg.com/vi/YV_fUOlC_rI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Projet d’attentat contre LFI : ma réaction sur LCI</title>
+      <link>https://www.youtube.com/watch?v=MCEVIAFk2C0</link>
+      <guid>https://www.youtube.com/watch?v=MCEVIAFk2C0</guid>
+      <pubDate>2026-12-20T13:45:27+00:00</pubDate>
+      <author>Eric Coquerel</author>
+      <description>Éric Coquerel était l’invité de LCI, dimanche 20 décembre 2026, pour réagir au projet d’attentat déjoué visant LFI et dénoncer l’absence d’information du ministère de l’Intérieur.
+
+👍 Pensez à liker, commenter et partager cette vidéo !
+
+🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
+      <channelTitle>Eric Coquerel</channelTitle>
+      <videoId>MCEVIAFk2C0</videoId>
+      <enclosure url="https://i.ytimg.com/vi/MCEVIAFk2C0/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
