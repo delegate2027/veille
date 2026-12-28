@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 28 Dec 2026 16:31:21 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:45:56 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Non à l'agression contre Cuba ! - Alexis Corbière sur LCI</title>
@@ -363,36 +363,6 @@ Enfin, il rend hommage au réalisateur Clint Eastwood.
       <enclosure url="https://i.ytimg.com/vi/oXXeoDkltUY/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Rejoins les COMITÉS ANASSE 2027 pour faire entrer LA LUTTE DES CLASSES dans la PRÉSIDENTIELLE !</title>
-      <link>https://www.youtube.com/watch?v=i-5tDtWOYyM</link>
-      <guid>https://www.youtube.com/watch?v=i-5tDtWOYyM</guid>
-      <pubDate>2026-12-22T18:01:29+00:00</pubDate>
-      <author>Révolution Permanente</author>
-      <description>➡️ Rejoignez la campagne d'Anasse Kazib 2027 : anasse2027.fr
-
-Depuis début décembre, plus d'une centaine de comités se réunissent partout dans le pays pour participer à la campagne révolutionnaire de Révolution Permanente dans la présidentielle, autour de la candidature d'Anasse Kazib. 
-
-Ces comités permettent de discuter de la campagne, d'organiser des tractages, des porte à porte et des collages, ainsi que de préparer des réunions publiques. Ils sont locaux ou sectoriels, rassemblant travailleurs mais également étudiants et lycéens. 
-
-Face à la crise, à la montée de l'extrême droite, mais aussi aux prochaines explosions de la lutte des classes, cette campagne est pour ceux qui savent qu'il va falloir se battre et qui veulent s'y préparer dès maintenant. Rejoins les comités de campagne sur anasse2027.fr !
-
-Abonnez-vous à notre chaîne YouTube !
-➡️ Pour nous rejoindre : https://nousrejoindre.revolutionpermanente.fr/
-▁▁▁▁▁▁▁▁▁▁▁▁▁▁
-
-★ Révolution Permanente, l'information du bon côté de la barricade : http://www.revolutionpermanente.fr/
-
-★ Retrouvez-nous sur les réseaux sociaux :
-▸Facebook ▸ https://www.facebook.com/RevolutionPermanente.fr
-▸Twitter ▸ https://twitter.com/@RevPermanente
-▸Instagram ▸ https://www.instagram.com/revolutionpermanente.fr/
-▸Telegram ▸ https://t.me/revolution_permanente
-▸Tiktok ▸ https://www.tiktok.com/@revpermanente</description>
-      <channelTitle>Révolution Permanente</channelTitle>
-      <videoId>i-5tDtWOYyM</videoId>
-      <enclosure url="https://i.ytimg.com/vi/i-5tDtWOYyM/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>📽️ RÉTROSPECTIVE 2026 : urgence écologique, règne de l'oligarchie et résistances populaires</title>
       <link>https://www.youtube.com/watch?v=WpWemY2d0ts</link>
       <guid>https://www.youtube.com/watch?v=WpWemY2d0ts</guid>
@@ -595,6 +565,40 @@ Face au déclassement de la France, il défend une politique qui renoue avec le 
       <channelTitle>François-Xavier Bellamy</channelTitle>
       <videoId>3WO3s0EzAX8</videoId>
       <enclosure url="https://i.ytimg.com/vi/3WO3s0EzAX8/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>2027 : DE LA MOULA ANTIFA POUR LE NPA</title>
+      <link>https://www.youtube.com/watch?v=YV_fUOlC_rI</link>
+      <guid>https://www.youtube.com/watch?v=YV_fUOlC_rI</guid>
+      <pubDate>2026-12-20T17:00:06+00:00</pubDate>
+      <author>NPA - L’Anticapitaliste</author>
+      <description>Aidez-nous à faire campagne contre les fachos !
+En 2027, le NPA l'Anticapitaliste a décidé ne pas présenter de candidat à l'élection présidentielle et de soutenir la candidature de Jean-Luc Mélenchon pour empêcher la victoire de l'extreme droite.
+Comme on n'a pas de candidat, cette campagne ne sera pas remboursée et on fait donc appel à vos dons pour nous aider !
+http://don.npa-lanticapitaliste.org
+
+Nos vidéos sur le financement des partis politiques : https://www.youtube.com/playlist?list=PLn18G_o1gaStjg9ByR7UEd7pAoiyZu5gJ
+
+Suivez L’Anticapitaliste, le média :
+http://lanticapitaliste.org
+Instagram : http://www.instagram.com/l_anticapitaliste
+Bluesky : https://bsky.app/profile/lanticapitaliste.bsky.social
+Twitter : http://www.twitter.com/Lanticapitalis1
+Tik Tok : http://www.tiktok.com/@lanticapitaliste
+Facebook : http://www.facebook.com/anticapitaliste.presse
+Threads : http://www.threads.net/@l_anticapitaliste
+
+L’actu du NPA l'Anticapitaliste :
+http://npa-lanticapitaliste.org
+Instagram : http://www.instagram.com/npa.anticapitaliste
+Bluesky : http://bsky.app/profile/npa-antica.bsky.social
+Twitter : http://www.twitter.com/NPA_antica
+Tik Tok : http://www.tiktok.com/@npa.anticapitaliste
+Facebook : http://www.facebook.com/npa.anticapitaliste
+Threads : http://www.threads.net/@npa.officiel</description>
+      <channelTitle>NPA - L’Anticapitaliste</channelTitle>
+      <videoId>YV_fUOlC_rI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/YV_fUOlC_rI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
