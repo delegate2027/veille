@@ -4,8 +4,29 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 28 Dec 2026 19:00:48 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:15:37 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Vive Cuba libre, vive Cuba populaire, vive la résistance !</title>
+      <link>https://www.youtube.com/watch?v=710Csjk1xUo</link>
+      <guid>https://www.youtube.com/watch?v=710Csjk1xUo</guid>
+      <pubDate>2026-12-28T18:49:12+00:00</pubDate>
+      <author>JEAN-LUC MÉLENCHON</author>
+      <description>Jean-Luc Mélenchon est intervenu à l'occasion d'un rassemblement de solidarité avec le peuple cubain, le 28 décembre 2026.
+
+**SUIVEZ-MOI SUR**
+- Twitch : https://www.twitch.tv/jlmelenchon 
+- Tiktok : https://www.tiktok.com/@jlmelenchon  
+- Facebook : https://www.facebook.com/JLMelenchon/ 
+- Twitter :  https://twitter.com/JLMelenchon
+- Instagram : https://www.instagram.com/jlmelenchon/
+- Threads : https://www.threads.net/@jlmelenchon 
+- Whatsapp : https://whatsapp.com/channel/0029VaF8ghIFsn0hWYzCAy37
+- Bluesky : https://bsky.app/profile/jlmelenchon.bsky.social</description>
+      <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
+      <videoId>710Csjk1xUo</videoId>
+      <enclosure url="https://i.ytimg.com/vi/710Csjk1xUo/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Non à l'agression contre Cuba ! - Alexis Corbière sur LCI</title>
       <link>https://www.youtube.com/watch?v=TaNlBfjm08o</link>
@@ -565,40 +586,6 @@ Face au déclassement de la France, il défend une politique qui renoue avec le 
       <channelTitle>François-Xavier Bellamy</channelTitle>
       <videoId>3WO3s0EzAX8</videoId>
       <enclosure url="https://i.ytimg.com/vi/3WO3s0EzAX8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>2027 : DE LA MOULA ANTIFA POUR LE NPA</title>
-      <link>https://www.youtube.com/watch?v=YV_fUOlC_rI</link>
-      <guid>https://www.youtube.com/watch?v=YV_fUOlC_rI</guid>
-      <pubDate>2026-12-20T17:00:06+00:00</pubDate>
-      <author>NPA - L’Anticapitaliste</author>
-      <description>Aidez-nous à faire campagne contre les fachos !
-En 2027, le NPA l'Anticapitaliste a décidé ne pas présenter de candidat à l'élection présidentielle et de soutenir la candidature de Jean-Luc Mélenchon pour empêcher la victoire de l'extreme droite.
-Comme on n'a pas de candidat, cette campagne ne sera pas remboursée et on fait donc appel à vos dons pour nous aider !
-http://don.npa-lanticapitaliste.org
-
-Nos vidéos sur le financement des partis politiques : https://www.youtube.com/playlist?list=PLn18G_o1gaStjg9ByR7UEd7pAoiyZu5gJ
-
-Suivez L’Anticapitaliste, le média :
-http://lanticapitaliste.org
-Instagram : http://www.instagram.com/l_anticapitaliste
-Bluesky : https://bsky.app/profile/lanticapitaliste.bsky.social
-Twitter : http://www.twitter.com/Lanticapitalis1
-Tik Tok : http://www.tiktok.com/@lanticapitaliste
-Facebook : http://www.facebook.com/anticapitaliste.presse
-Threads : http://www.threads.net/@l_anticapitaliste
-
-L’actu du NPA l'Anticapitaliste :
-http://npa-lanticapitaliste.org
-Instagram : http://www.instagram.com/npa.anticapitaliste
-Bluesky : http://bsky.app/profile/npa-antica.bsky.social
-Twitter : http://www.twitter.com/NPA_antica
-Tik Tok : http://www.tiktok.com/@npa.anticapitaliste
-Facebook : http://www.facebook.com/npa.anticapitaliste
-Threads : http://www.threads.net/@npa.officiel</description>
-      <channelTitle>NPA - L’Anticapitaliste</channelTitle>
-      <videoId>YV_fUOlC_rI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/YV_fUOlC_rI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
