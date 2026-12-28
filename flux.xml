@@ -4,8 +4,19 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Mon, 28 Dec 2026 10:45:45 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:00:57 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Non à l'agression contre Cuba ! - Alexis Corbière sur LCI</title>
+      <link>https://www.youtube.com/watch?v=TaNlBfjm08o</link>
+      <guid>https://www.youtube.com/watch?v=TaNlBfjm08o</guid>
+      <pubDate>2026-12-28T10:48:34+00:00</pubDate>
+      <author>Alexis Corbière</author>
+      <description>Dimanche 27 décembre, Alexis Corbière était l'invité de Darius Rochebin sur LCI</description>
+      <channelTitle>Alexis Corbière</channelTitle>
+      <videoId>TaNlBfjm08o</videoId>
+      <enclosure url="https://i.ytimg.com/vi/TaNlBfjm08o/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>François Piquemal débunke Éric Larchevêque sur le programme Logement de la France Insoumise !</title>
       <link>https://www.youtube.com/watch?v=TdDXY8vpIF4</link>
@@ -584,40 +595,6 @@ Face au déclassement de la France, il défend une politique qui renoue avec le 
       <channelTitle>François-Xavier Bellamy</channelTitle>
       <videoId>3WO3s0EzAX8</videoId>
       <enclosure url="https://i.ytimg.com/vi/3WO3s0EzAX8/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>2027 : DE LA MOULA ANTIFA POUR LE NPA</title>
-      <link>https://www.youtube.com/watch?v=YV_fUOlC_rI</link>
-      <guid>https://www.youtube.com/watch?v=YV_fUOlC_rI</guid>
-      <pubDate>2026-12-20T17:00:06+00:00</pubDate>
-      <author>NPA - L’Anticapitaliste</author>
-      <description>Aidez-nous à faire campagne contre les fachos !
-En 2027, le NPA l'Anticapitaliste a décidé ne pas présenter de candidat à l'élection présidentielle et de soutenir la candidature de Jean-Luc Mélenchon pour empêcher la victoire de l'extreme droite.
-Comme on n'a pas de candidat, cette campagne ne sera pas remboursée et on fait donc appel à vos dons pour nous aider !
-http://don.npa-lanticapitaliste.org
-
-Nos vidéos sur le financement des partis politiques : https://www.youtube.com/playlist?list=PLn18G_o1gaStjg9ByR7UEd7pAoiyZu5gJ
-
-Suivez L’Anticapitaliste, le média :
-http://lanticapitaliste.org
-Instagram : http://www.instagram.com/l_anticapitaliste
-Bluesky : https://bsky.app/profile/lanticapitaliste.bsky.social
-Twitter : http://www.twitter.com/Lanticapitalis1
-Tik Tok : http://www.tiktok.com/@lanticapitaliste
-Facebook : http://www.facebook.com/anticapitaliste.presse
-Threads : http://www.threads.net/@l_anticapitaliste
-
-L’actu du NPA l'Anticapitaliste :
-http://npa-lanticapitaliste.org
-Instagram : http://www.instagram.com/npa.anticapitaliste
-Bluesky : http://bsky.app/profile/npa-antica.bsky.social
-Twitter : http://www.twitter.com/NPA_antica
-Tik Tok : http://www.tiktok.com/@npa.anticapitaliste
-Facebook : http://www.facebook.com/npa.anticapitaliste
-Threads : http://www.threads.net/@npa.officiel</description>
-      <channelTitle>NPA - L’Anticapitaliste</channelTitle>
-      <videoId>YV_fUOlC_rI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/YV_fUOlC_rI/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
