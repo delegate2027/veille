@@ -4,31 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 30 Dec 2026 05:15:43 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:30:41 -0000</lastBuildDate>
     <feedCount>50</feedCount>
-    <item>
-      <title>Macron veut vous empêcher de voter</title>
-      <link>https://www.youtube.com/watch?v=ClKVLj16UX4</link>
-      <guid>https://www.youtube.com/watch?v=ClKVLj16UX4</guid>
-      <pubDate>2026-12-24T11:44:28+00:00</pubDate>
-      <author>Hadrien Clouet</author>
-      <description />
-      <channelTitle>Hadrien Clouet</channelTitle>
-      <videoId>ClKVLj16UX4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/ClKVLj16UX4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Censure !</title>
-      <link>https://www.youtube.com/watch?v=teXKEYrxmbI</link>
-      <guid>https://www.youtube.com/watch?v=teXKEYrxmbI</guid>
-      <pubDate>2026-12-22T11:23:19+00:00</pubDate>
-      <author>Hadrien Clouet</author>
-      <description>Ils vous font les poches et répandent le malheur dans chaque famille.
-
-Qu’ils s’en aillent tous, Lecornu et sa clique macroniste.</description>
-      <channelTitle>Hadrien Clouet</channelTitle>
-      <videoId>teXKEYrxmbI</videoId>
-      <enclosure url="https://i.ytimg.com/vi/teXKEYrxmbI/maxresdefault.jpg" type="image/jpeg" />
-    </item>
   </channel>
 </rss>
