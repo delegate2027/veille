@@ -4,8 +4,27 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Wed, 30 Dec 2026 12:30:56 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:45:46 -0000</lastBuildDate>
     <feedCount>50</feedCount>
+    <item>
+      <title>Cuba sous les bombes, la France doit condamner Trump | Charlotte Balavoine sur LCI</title>
+      <link>https://www.youtube.com/watch?v=W9lQDgaKP-A</link>
+      <guid>https://www.youtube.com/watch?v=W9lQDgaKP-A</guid>
+      <pubDate>2026-12-30T12:38:30+00:00</pubDate>
+      <author>PCF - Parti communiste français (PCF)</author>
+      <description>Sur LCI, Charlotte Balavoine, responsable des relations internationales du PCF, demande que la France condamne clairement les frappes américaines contre Cuba. Elle rappelle la fierté qu’elle avait ressentie en entendant Dominique de Villepin à l’ONU avant la guerre en Irak. Quelle voix la France fait-elle entendre aujourd’hui face à Donald Trump ?
+
+Au nom du PCF, elle appelle à la levée du blocus et du siège énergétique imposés à Cuba. Après le rassemblement place de la République à Paris, elle annonce de nouvelles mobilisations en solidarité avec le peuple cubain et appelle tous les démocrates à y prendre part.
+
+00:00 Rassemblements pour Cuba et anti-impérialisme
+01:40 Blocus, siège énergétique et ambitions de Trump à Cuba
+03:51 À l’ONU, quelle réponse de la France ?
+05:13 Débat sur l’opinion publique
+08:45 Le PCF annonce de nouveaux rassemblements</description>
+      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
+      <videoId>W9lQDgaKP-A</videoId>
+      <enclosure url="https://i.ytimg.com/vi/W9lQDgaKP-A/maxresdefault.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Cuba, LFI à Noël, sondages... je réponds sur TF1</title>
       <link>https://www.youtube.com/watch?v=wSEfS7s2jRU</link>
@@ -620,25 +639,6 @@ Toutes nos actualités sur notre site internet :  https://www.l-apres.fr</descri
       <channelTitle>L'APRÈS</channelTitle>
       <videoId>q--bNHM-xYk</videoId>
       <enclosure url="https://i.ytimg.com/vi/q--bNHM-xYk/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Aurore Bergé sur Publi Sénat - 18 décembre 2026</title>
-      <link>https://www.youtube.com/watch?v=LvSBEll3YPc</link>
-      <guid>https://www.youtube.com/watch?v=LvSBEll3YPc</guid>
-      <pubDate>2026-12-21T11:04:44+00:00</pubDate>
-      <author>Aurore Bergé</author>
-      <description>Aurore Bergé sur Public Sénat - 18 décembre 2026
-
-Vous pouvez me suivre sur : 
-Mon site : https://www.auroreberge.fr 
-Facebook :  auroreberge    
-Twitter : auroreberge   
-Instagram :  auroreberge.fr
-Telegram : https://t.me/Aurore_Berge
-TikTok : aurore_berge</description>
-      <channelTitle>Aurore Bergé</channelTitle>
-      <videoId>LvSBEll3YPc</videoId>
-      <enclosure url="https://i.ytimg.com/vi/LvSBEll3YPc/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
