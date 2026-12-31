@@ -4,7 +4,7 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Thu, 31 Dec 2026 18:46:04 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:01:29 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
       <title>Vive la France, et pour que vive la France, vive 2027 !</title>
@@ -59,6 +59,17 @@ Suivez-moi sur mes réseaux sociaux ! ⤵️
       <channelTitle>Jordan Bardella</channelTitle>
       <videoId>Edb8EVEEy7M</videoId>
       <enclosure url="https://i.ytimg.com/vi/Edb8EVEEy7M/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Mes vœux aux Français.</title>
+      <link>https://www.youtube.com/watch?v=mO6p5ZrWSbs</link>
+      <guid>https://www.youtube.com/watch?v=mO6p5ZrWSbs</guid>
+      <pubDate>2026-12-31T07:42:27+00:00</pubDate>
+      <author>Emmanuel Macron</author>
+      <description />
+      <channelTitle>Emmanuel Macron</channelTitle>
+      <videoId>mO6p5ZrWSbs</videoId>
+      <enclosure url="https://i.ytimg.com/vi/mO6p5ZrWSbs/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Pleins pouvoirs, Cuba, sondages, IA : je réponds à vos questions</title>
@@ -361,49 +372,6 @@ Version sous-titrée en espagnol : https://youtu.be/32SEdgmnWeA
       <channelTitle>Francois Piquemal</channelTitle>
       <videoId>TdDXY8vpIF4</videoId>
       <enclosure url="https://i.ytimg.com/vi/TdDXY8vpIF4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Faut-il interdire les sondages ? - Débat LCP</title>
-      <link>https://www.youtube.com/watch?v=M3twHeCrxKA</link>
-      <guid>https://www.youtube.com/watch?v=M3twHeCrxKA</guid>
-      <pubDate>2026-12-26T07:30:00+00:00</pubDate>
-      <author>Antoine Léaument</author>
-      <description>Dans cette vidéo, Antoine Léaument participe à l'émission Controverses face à Jérôme Sainte-Marie, ancien sondeur passé par BVA, CSA et Harris, désormais conseiller opinion de Marine Le Pen. La question soumise au vote des étudiants de l'INSEEC : faut-il interdire les sondages en période de campagne présidentielle ? Un débat en trois actes — plaidoyers, face-à-face, questions du public — dont les résultats évoluent à mesure que les arguments s'affrontent.
-
-Avant même que le débat commence, les étudiants sont sondés : 11 % pour l'interdiction, 76 % contre. Léaument précise la portée de sa proposition : non pas une interdiction totale, mais une interdiction tant que les candidats officiels ne sont pas connus, c'est-à-dire avant le dépôt des 500 parrainages. Son argument : en l'état, ce sont les instituts qui déterminent qui sera candidat. Il cite Attal et Édouard Philippe, qui déclarent vouloir trancher leur rivalité sur la base des sondages. Pour Léaument, c'est une usurpation du pouvoir démocratique : autant acheter un institut de sondage. Le débat devrait porter sur les programmes, non sur qui est en tête dans une enquête statistique.
-
-Sur la fiabilité, Léaument s'appuie sur les 14 000 documents consultés lors de sa commission d'enquête parlementaire. Il pointe trois problèmes. D'abord, l'exclusion des personnes non certaines d'aller voter, qui pénalise les électorats populaires et jeunes — sur un sondage Ifop de 1 400 personnes, seules 800 expriment finalement une intention de vote. Ensuite, la difficulté des instituts à capter ces catégories dans les échantillons bruts. Enfin, les redressements qui peuvent produire des écarts massifs : un sondage Ifop fait passer Marine Le Pen de 38 % en brut à 46 % après redressement sociodémographique seul. Il rappelle qu'en 2022, Mélenchon a été sous-estimé de quatre à cinq points, bien au-delà des marges d'erreur déclarées.
-
-Jérôme Sainte-Marie défend le maintien des sondages au nom de la démocratisation de l'information. Il cite leur rôle lors du référendum de 2005, des grèves de 1995 et de l'opposition à la guerre en Irak : sans sondages, les élites médiatiques façonneraient seules l'opinion. Il reconnaît les imperfections — « une technique inspirée des sciences statistiques, pas une science » — mais juge qu'elle reste la meilleure disponible. Sur le 21 avril 2002, il concède que le score de Le Pen a été sous-estimé, mais retourne l'argument : si les sondages l'avaient prévu, la mobilisation à gauche l'aurait sans doute empêché. Il accuse Léaument de s'inscrire dans une tradition « conservatrice et élitiste » d'opposition aux sondages.
-
-Les questions des étudiants font surgir les nœuds les plus vifs. Sur les réseaux sociaux, Léaument admet ne pas pouvoir empêcher la circulation informelle, mais maintient que l'interdiction réduirait le commentaire médiatique permanent. Sur la transparence, il demande que les données brutes et les colonnes de redressement soient rendues publiques — la commission des sondages s'y refuse à ce jour. Il pointe enfin le cas Bolloré : un même groupe commande un sondage à son propre institut CSA, et le diffuse sur Europe 1 et CNews sans contrôle effectif.
-
-Au vote final, Léaument passe de 11 % à 46 %, Sainte-Marie restant majoritaire à 54 %. Léaument y voit la preuve que débattre sur le fond fait bouger les lignes, et appelle à ce même type de confrontation sur les salaires, la retraite et la sixième République.
-
-Chapitres :
-00:00 Présentation du débat et premier vote
-05:52 Plaidoyer de Léaument : pourquoi interdire les sondages
-11:08 Plaidoyer de Sainte-Marie : pourquoi maintenir les sondages
-16:32 Face-à-face : fiabilité, redressements et influence sur le vote
-32:16 Deuxième vote intermédiaire
-33:23 Questions des étudiants à Léaument
-43:26 Questions des étudiants à Sainte-Marie
-51:33 Vote final et conclusion
-
-***SUIVEZ-MOI SUR***
-- Twitch : https://twitch.tv/ALeaument
-- Tiktok : https://www.tiktok.com/@aleaument
-- Facebook : https://www.facebook.com/ALeaument/
-- Twitter : https://twitter.com/ALeaument
-- Discord : https://discord.gg/w83JavD
-- Instagram : https://www.instagram.com/aleaument/
-- Snapchat : @ALeaument
-- Youtube (pour vous abonner) : http://bit.ly/2gbk7cm
-- Whatsapp : https://whatsapp.com/channel/0029VaCUZ4U2Jl8JGtMZfK1J
-- Linkedin : https://www.linkedin.com/in/aleaument/</description>
-      <channelTitle>Antoine Léaument</channelTitle>
-      <videoId>M3twHeCrxKA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/M3twHeCrxKA/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>🎄 Joyeux Noël et Bonne Année 2027 ! ✨</title>
