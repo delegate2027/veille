@@ -4,19 +4,8 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 01 Jan 2027 03:01:27 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:15:44 -0000</lastBuildDate>
     <feedCount>50</feedCount>
-    <item>
-      <title>Mes vœux aux Français.</title>
-      <link>https://www.youtube.com/watch?v=mO6p5ZrWSbs</link>
-      <guid>https://www.youtube.com/watch?v=mO6p5ZrWSbs</guid>
-      <pubDate>2026-12-31T19:12:56+00:00</pubDate>
-      <author>Emmanuel Macron</author>
-      <description />
-      <channelTitle>Emmanuel Macron</channelTitle>
-      <videoId>mO6p5ZrWSbs</videoId>
-      <enclosure url="https://i.ytimg.com/vi/mO6p5ZrWSbs/maxresdefault.jpg" type="image/jpeg" />
-    </item>
     <item>
       <title>Vive la France, et pour que vive la France, vive 2027 !</title>
       <link>https://www.youtube.com/watch?v=doxjYuCjkag</link>
@@ -31,25 +20,6 @@
       <channelTitle>Marine Le Pen</channelTitle>
       <videoId>doxjYuCjkag</videoId>
       <enclosure url="https://i.ytimg.com/vi/doxjYuCjkag/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Je vous souhaite une bonne année 2027 ! Fabien Roussel</title>
-      <link>https://www.youtube.com/watch?v=ksw08rWUELs</link>
-      <guid>https://www.youtube.com/watch?v=ksw08rWUELs</guid>
-      <pubDate>2026-12-31T12:57:31+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Ce soir, nous serons nombreux à refaire le monde autour de la table.
-
-Et si, en 2027, on le changeait ensemble ?
-
-À vous et à celles et ceux que vous aimez, je souhaite le meilleur.
-
-Que 2027 soit une année de changement, de paix et de fraternité !
-
-Bonne année à toutes et à tous !</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>ksw08rWUELs</videoId>
-      <enclosure url="https://i.ytimg.com/vi/ksw08rWUELs/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Bonne année 2027 !</title>
@@ -70,201 +40,6 @@ Suivez-moi sur mes réseaux sociaux ! ⤵️
       <channelTitle>Jordan Bardella</channelTitle>
       <videoId>Edb8EVEEy7M</videoId>
       <enclosure url="https://i.ytimg.com/vi/Edb8EVEEy7M/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Pleins pouvoirs, Cuba, sondages, IA : je réponds à vos questions</title>
-      <link>https://www.youtube.com/watch?v=hYXrpBBKGyU</link>
-      <guid>https://www.youtube.com/watch?v=hYXrpBBKGyU</guid>
-      <pubDate>2026-12-31T07:30:31+00:00</pubDate>
-      <author>Antoine Léaument</author>
-      <description>Le 30 décembre 2026, Antoine Léaument était en direct sur Twitch, avec un tout nouveau décor : lumière bleue côté « forces de sûreté publique », lumière rouge côté Robespierre et 1793. Il jure qu'il ne l'a pas fait exprès. Voici le meilleur de ce live.
-
-Un président peut-il dissoudre l'Assemblée nationale plusieurs fois ? À cette question du tchat, Antoine Léaument répond qu'on peut imaginer pire. Tels que les textes sont rédigés, le président pourrait avoir les pleins pouvoirs sans qu'il y ait d'Assemblée nationale : dissoudre, puis activer l'article 16, qu'il lit en direct. Le Conseil constitutionnel peut être saisi au bout de 30 jours. Et si son avis est négatif ? « Il se passe que dalle. C'est consultatif. » Reste l'article 68, celui de la destitution, qu'il a défendue en commission des lois. Emmanuel Macron aurait-il la légitimité politique pour aller jusque-là ? Il ne le croit pas.
-
-Le tchat a ensuite droit à une anecdote : deux lampes sous le bras, en retard, il court dans les sous-sols de l'Assemblée, puis fait le serment, façon Jacques Chirac, de reprendre ses lives du mercredi.
-
-Sur Cuba, victime d'une agression militaire des États-Unis, il décrit les effets du blocus énergétique : deux à trois heures d'électricité et d'eau potable par jour. Critiquer le régime cubain pendant une attaque, c'est participer à la légitimer. Il s'en tient aux principes de l'ONU et à l'article 51 de sa Charte.
-
-Le site de l'Assemblée nationale a été piraté. Pour éviter que cela recommence, Antoine Léaument propose des outils autonomes, du logiciel libre, des tests de sécurité et des recrutements. Il cherche aussi le calendrier parlementaire sur un site en maintenance, et finit par vaincre la machine.
-
-Il répond ensuite à une question « semi-honnête » sur l'Ukraine, et à Marc Fesneau, qui prête à Jean-Luc Mélenchon une « fascination » pour Vladimir Poutine. « Je ne sais pas d'où il sort ça. » La France insoumise a condamné l'invasion de l'Ukraine, et Jean-Luc Mélenchon a proposé des casques bleus pour protéger les centrales nucléaires.
-
-Qui pourrit les repas de Noël ? L'erreur du monde médiatique, « c'est de prendre les citoyens pour des imbéciles ». Un message du tchat, sur un père qui tient des propos racistes à chaque nouvel an, lui donne la réponse : « C'est les racistes. »
-
-L'intelligence artificielle menace d'abord des emplois dits intellectuels, ce qui peut aussi créer une forme de solidarité. Les gains de production vont être énormes. Faut-il les partager équitablement, en réduisant le temps de travail, ou laisser faire la loi du plus fort ? Il propose de demander aux travailleurs.
-
-Place à la Constitution : l'article 66, « l'inverse de l'ordre 66 » de Star Wars, puis les articles 9 et 12 de la Déclaration de 1789, sur la présomption d'innocence et la force publique.
-
-Il revient enfin sur les sondages. Sa commission d'enquête a récupéré des données qui ne sont pas publiques, et les Outre-mer n'y sont pas pris en compte. Pourquoi ? « C'est trop compliqué. » Et il défend sa conception du mandat de député : ce n'est pas un emploi, et on n'en est pas propriétaire.
-
-Entre deux sujets : l'âge de Sébastien Lecornu, des badges Twitch et un braquage dans un jeu vidéo.
-
-Antoine Léaument reprend ses lives le mercredi à 17 h : suivez la chaîne pour participer au prochain.
-
-👉 Suivre les lives : https://www.twitch.tv/aleaument
-👉 Mon site : https://antoineleaument.fr
-👉 Me suivre sur tous les réseaux : @ALeaument
-
-SOMMAIRE
-0:00 Extrait
-0:09 Le nouveau setup
-1:00 Macron peut-il prendre les pleins pouvoirs ?
-4:02 Dissoudre, puis plus d'Assemblée
-5:03 Le store, les lampes et Chirac
-7:01 Cuba : 2 à 3 heures d'électricité par jour
-9:06 « Critiquer le régime cubain »
-11:35 Assemblée piratée, machine vaincue
-13:30 Une question « semi-honnête »
-14:59 Mélenchon fasciné par Poutine ?
-16:23 Lecornu a trois ans de plus que moi
-17:17 Qui pourrit les repas de Noël ?
-20:39 Intelligence artificielle : qui profite ?
-22:53 Demander aux travailleurs
-24:04 « Le type est un boomer absolu »
-24:38 L'article 66, l'inverse de l'ordre 66
-26:53 Sondages : ce que j'ai trouvé
-28:35 Un mandat, pas une carrière
-30:05 Tous les mercredis
-
-***SUIVEZ-MOI SUR***
-- Twitch : https://twitch.tv/ALeaument
-- Tiktok : https://www.tiktok.com/@aleaument
-- Facebook : https://www.facebook.com/ALeaument/
-- Twitter : https://twitter.com/ALeaument
-- Discord : https://discord.gg/w83JavD
-- Instagram : https://www.instagram.com/aleaument/
-- Snapchat : @ALeaument
-- Youtube (pour vous abonner) : http://bit.ly/2gbk7cm
-- Whatsapp : https://whatsapp.com/channel/0029VaCUZ4U2Jl8JGtMZfK1J
-- Linkedin : https://www.linkedin.com/in/aleaument/</description>
-      <channelTitle>Antoine Léaument</channelTitle>
-      <videoId>hYXrpBBKGyU</videoId>
-      <enclosure url="https://i.ytimg.com/vi/hYXrpBBKGyU/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>L'APRÈS à l'Assemblée.</title>
-      <link>https://www.youtube.com/watch?v=6hgUVEyX27Y</link>
-      <guid>https://www.youtube.com/watch?v=6hgUVEyX27Y</guid>
-      <pubDate>2026-12-31T05:50:24+00:00</pubDate>
-      <author>L'APRÈS</author>
-      <description>En cette fin d’année 2026, retour en images sur les combats et les victoires de nos député·es à l’Assemblée nationale.
-
-En 2027, nous continuerons à nous battre et à faire grandir notre représentation parlementaire.
-
-Aujourd’hui, c’est le dernier jour de notre souscription de fin d’année.
-
-Ensemble, donnons-nous les moyens de construire L’APRÈS !
-
-https://souscription.l-apres.fr
-
-Belle année 2027 à toutes et tous !
-
-——————
-Suivez-nous sur :
-➡️  Instagram : https://www.instagram.com/lapres_fr
-➡️  Facebook : https://www.facebook.com/profile.php?id=61562534454305
-➡️  Twitter : https://x.com/lapres_fr
-➡️  Bluesky : https://bsky.app/profile/apresfr.bsky.social
-➡️  Tiktok :https://www.tiktok.com/@lapres_fr
-➡️  Telegram : https://t.me/l_apres
-
-Toutes nos actualités sur notre site internet :  https://www.l-apres.fr</description>
-      <channelTitle>L'APRÈS</channelTitle>
-      <videoId>6hgUVEyX27Y</videoId>
-      <enclosure url="https://i.ytimg.com/vi/6hgUVEyX27Y/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>500 parrainages : on avance, mais on a besoin de votre soutien. Rejoignez-nous ! Anasse Kazib 2027</title>
-      <link>https://www.youtube.com/watch?v=c3omTtYz1bw</link>
-      <guid>https://www.youtube.com/watch?v=c3omTtYz1bw</guid>
-      <pubDate>2026-12-30T19:01:35+00:00</pubDate>
-      <author>Révolution Permanente</author>
-      <description>Depuis cet été, des jeunes et des travailleurs sillonnent le pays à la recherche des 500 parrainages nécessaires pour présenter la candidature ouvrière et révolutionnaire d’Anasse Kazib à l’élection présidentielle. Pour surmonter cet obstacle antidémocratique, nous avons déjà rencontré plus de 12 000 maires et nous avons bien avancé. Mais nous entrons désormais dans une phase décisive : celle de la confirmation de toutes les promesses de parrainage. Rejoignez-nous sur les routes ! ! anasse2027.fr !
-
-➡️ Rejoignez la campagne d'Anasse Kazib 2027 : anasse2027.fr
-
-Abonnez-vous à notre chaîne YouTube !
-➡️ Pour nous rejoindre : https://nousrejoindre.revolutionpermanente.fr/
-▁▁▁▁▁▁▁▁▁▁▁▁▁▁
-
-★ Révolution Permanente, l'information du bon côté de la barricade : http://www.revolutionpermanente.fr/
-
-★ Retrouvez-nous sur les réseaux sociaux :
-▸Facebook ▸ https://www.facebook.com/RevolutionPermanente.fr
-▸Twitter ▸ https://twitter.com/@RevPermanente
-▸Instagram ▸ https://www.instagram.com/revolutionpermanente.fr/
-▸Telegram ▸ https://t.me/revolution_permanente
-▸Tiktok ▸ https://www.tiktok.com/@revpermanente</description>
-      <channelTitle>Révolution Permanente</channelTitle>
-      <videoId>c3omTtYz1bw</videoId>
-      <enclosure url="https://i.ytimg.com/vi/c3omTtYz1bw/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cuba sous les bombes, la France doit condamner Trump | Charlotte Balavoine sur LCI</title>
-      <link>https://www.youtube.com/watch?v=W9lQDgaKP-A</link>
-      <guid>https://www.youtube.com/watch?v=W9lQDgaKP-A</guid>
-      <pubDate>2026-12-30T12:38:30+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>Sur LCI, Charlotte Balavoine, responsable des relations internationales du PCF, demande que la France condamne clairement les frappes américaines contre Cuba. Elle rappelle la fierté qu’elle avait ressentie en entendant Dominique de Villepin à l’ONU avant la guerre en Irak. Quelle voix la France fait-elle entendre aujourd’hui face à Donald Trump ?
-
-Au nom du PCF, elle appelle à la levée du blocus et du siège énergétique imposés à Cuba. Après le rassemblement place de la République à Paris, elle annonce de nouvelles mobilisations en solidarité avec le peuple cubain et appelle tous les démocrates à y prendre part.
-
-00:00 Rassemblements pour Cuba et anti-impérialisme
-01:40 Blocus, siège énergétique et ambitions de Trump à Cuba
-03:51 À l’ONU, quelle réponse de la France ?
-05:13 Débat sur l’opinion publique
-08:45 Le PCF annonce de nouveaux rassemblements</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>W9lQDgaKP-A</videoId>
-      <enclosure url="https://i.ytimg.com/vi/W9lQDgaKP-A/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cuba, LFI à Noël, sondages... je réponds sur TF1</title>
-      <link>https://www.youtube.com/watch?v=wSEfS7s2jRU</link>
-      <guid>https://www.youtube.com/watch?v=wSEfS7s2jRU</guid>
-      <pubDate>2026-12-30T10:15:04+00:00</pubDate>
-      <author>Antoine Léaument</author>
-      <description>Le 30 décembre 2026, Antoine Léaument était l'invité de TF1, dans « Bonjour ! La Matinale TF1 », face à Thomas Soulié. Au programme : l'agression américaine contre Cuba, la proposition de Jean-Luc Mélenchon d'envoyer la Marine nationale autour des îles françaises des Caraïbes, la campagne présidentielle et les sondages.
-
-Au lendemain de la réunion du Conseil de sécurité de l'ONU, Antoine Léaument apporte d'abord son soutien au peuple cubain, « victime de cette agression américaine ». Il se dit satisfait de voir qu'aux Nations unies, on respecte encore les principes fondateurs : le maintien de la paix et le refus de recourir à la force dans toutes les situations où c'est possible.
-
-Pourquoi déployer la Marine nationale autour des îles françaises des Caraïbes ? Pour provoquer une désescalade, répond le député insoumis. La présence de la marine dans nos eaux territoriales serait un signal : il ne faut pas que cela aille plus loin. Il rappelle que le cadre d'action de La France insoumise est celui de l'ONU, mais que les États-Unis y disposent d'un droit de veto. Le monde entier doit donc faire savoir qu'il n'accepte pas cette agression, fondée sur un argumentaire « totalement fallacieux » : celui d'une menace militaire cubaine contre les États-Unis.
-
-Interrogé sur les attaques de Marc Fesneau (MoDem), Antoine Léaument dénonce plusieurs mensonges. « Nous n'avons aucune fascination pour le régime de M. Poutine. » Il rappelle que les insoumis ont toujours été du côté du peuple ukrainien face à l'agression russe. Jean-Luc Mélenchon avait d'ailleurs proposé l'envoi de casques bleus pour protéger les centrales nucléaires ukrainiennes, avec des troupes françaises volontaires si l'ONU le décidait.
-
-Cuba est-elle une dictature ? Antoine Léaument explique pourquoi il refuse d'entrer dans ce débat : dès lors qu'on parle de la qualification du régime, on ne parle plus de l'agression américaine, et on vient d'une certaine manière la légitimer. Ce qu'il faut critiquer d'abord, c'est la politique américaine et le blocus, notamment énergétique. Ses conséquences sont très directes : deux à trois heures d'électricité par jour au maximum, et un accès à l'eau potable compromis, puisque les installations qui acheminent l'eau fonctionnent à l'électricité. Quant au modèle qu'il défend pour la France, c'est la 6e République et le référendum d'initiative citoyenne, pour que le peuple soit souverain dans toutes les situations. On ne peut pas tolérer, conclut-il, une agression militaire de ce type contre un État souverain.
-
-Place ensuite à la campagne présidentielle. Combien de familles fâchées par l'appel à convaincre ses proches pendant les repas de Noël ? Antoine Léaument l'ignore, mais il sait que 4 000 signataires supplémentaires ont rejoint melenchon2027.fr depuis le 24 décembre, pour un total d'environ 554 000. Il se réjouit aussi que le programme se soit retrouvé sous beaucoup de sapins. À l'inverse, il juge irrespectueux de la démocratie et de la souveraineté populaire que des candidats, comme David Lisnard, disent qu'ils donneront leur programme après l'élection. Sur les 500 parrainages d'élus, il n'est pas inquiet : les insoumises et les insoumis font le travail sur le terrain. Il rappelle leur proposition pour la 6e République : pouvoir être candidat grâce à 150 000 parrainages citoyens. Jean-Luc Mélenchon en a plus de trois fois plus.
-
-Le baromètre de l'Ifop place Jean-Luc Mélenchon 54e des personnalités préférées des Français. « J'ai constaté qu'il était plus populaire que Vanessa Paradis », s'amuse Antoine Léaument, avant de critiquer les échantillons de l'Ifop, selon lui très orientés à l'extrême droite. Il signale que, depuis sa dernière critique, l'institut ne rend plus publics ses échantillons politiques. Sa position : interdire les sondages politiques avant que les candidats à l'élection soient connus.
-
-Pour finir, une question sur Harry Potter : il a grandi avec, mais il ne regardera pas la nouvelle série, par manque de temps et par conviction politique, en raison des positions de son autrice, J.K. Rowling, accusée de transphobie.
-
-SOMMAIRE
-0:00 Cuba : l'ONU condamne l'agression américaine
-0:43 Pourquoi envoyer la Marine nationale dans les Caraïbes ?
-1:46 Ukraine : réponse à Marc Fesneau
-2:53 Pourquoi je refuse le débat sur la « dictature »
-3:29 Les conséquences du blocus américain
-5:18 Repas de Noël : 4 000 signataires de plus
-6:19 Parrainages : les 500 signatures d'élus
-6:57 Sondages : mes critiques contre l'Ifop
-8:08 Harry Potter et J.K. Rowling
-
-SUIVEZ-MOI SUR
-- Twitch : https://twitch.tv/ALeaument
-- Tiktok : https://www.tiktok.com/@aleaument
-- Facebook : https://www.facebook.com/ALeaument/
-- Twitter : https://twitter.com/ALeaument
-- Discord : https://discord.gg/w83JavD
-- Instagram : https://www.instagram.com/aleaument/
-- Snapchat : @ALeaument
-- Youtube (pour vous abonner) : http://bit.ly/2gbk7cm
-- Whatsapp : https://whatsapp.com/channel/0029VaCUZ4U2Jl8JGtMZfK1J
-- Linkedin : https://www.linkedin.com/in/aleaument/</description>
-      <channelTitle>Antoine Léaument</channelTitle>
-      <videoId>wSEfS7s2jRU</videoId>
-      <enclosure url="https://i.ytimg.com/vi/wSEfS7s2jRU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Les images inédites de la campagne | Le chemin de la victoire, ép. 2</title>
@@ -288,24 +63,6 @@ Parrainez sa candidature à l'élection présidentielle 2027 sur : https://melen
       <channelTitle>JEAN-LUC MÉLENCHON</channelTitle>
       <videoId>RUSueR1o4b4</videoId>
       <enclosure url="https://i.ytimg.com/vi/RUSueR1o4b4/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cuba sous les bombes de Trump : « Il y a un agresseur et un agressé » | Charlotte Balavoine</title>
-      <link>https://www.youtube.com/watch?v=FWhdotoczDA</link>
-      <guid>https://www.youtube.com/watch?v=FWhdotoczDA</guid>
-      <pubDate>2026-12-29T19:16:47+00:00</pubDate>
-      <author>PCF - Parti communiste français (PCF)</author>
-      <description>« Les États-Unis, ce qu’ils veulent, c’est un pays à leurs bottes. » Sur BFMTV, Charlotte Balavoine, responsable des relations internationales du PCF, prend la parole au nom du Parti communiste français pour condamner les frappes américaines contre Cuba et affirmer sa solidarité avec le peuple cubain, déjà durement éprouvé par le blocus.
-
-Le PCF demande à la France de condamner l’attaque, de protéger ses ressortissants dans la région et d’agir avec le Mexique, le Brésil et le Canada pour acheminer du pétrole et de l’aide humanitaire à Cuba.
-
-00:00 Frappes américaines contre Cuba : le PCF dénonce l’agression
-02:57 Les trois demandes du PCF à la France
-04:41 Coupures de courant et pénuries : le quotidien sous blocus
-06:50 Solidarité aux États-Unis et débat sur l’exil cubain</description>
-      <channelTitle>PCF - Parti communiste français (PCF)</channelTitle>
-      <videoId>FWhdotoczDA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/FWhdotoczDA/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>¡Viva Cuba libre!</title>
@@ -487,21 +244,6 @@ TikTok : https://www.tiktok.com/@zemmour_eric
       <enclosure url="https://i.ytimg.com/vi/ArU5MN1vZxg/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Ma réaction sur LCI sur le changement de date de l’élection présidentielle</title>
-      <link>https://www.youtube.com/watch?v=VY5dQqBZdIA</link>
-      <guid>https://www.youtube.com/watch?v=VY5dQqBZdIA</guid>
-      <pubDate>2026-12-23T16:32:17+00:00</pubDate>
-      <author>Eric Coquerel</author>
-      <description>Éric Coquerel était l’invité de LCI, mercredi 23 décembre 2026, pour réagir aux annonces de Laurent Nuñez sur les nouvelles dates de l’élection présidentielle de 2027.
-
-👍 Pensez à liker, commenter et partager cette vidéo !
-
-🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
-      <channelTitle>Eric Coquerel</channelTitle>
-      <videoId>VY5dQqBZdIA</videoId>
-      <enclosure url="https://i.ytimg.com/vi/VY5dQqBZdIA/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>Sur le front, Vladimir Poutine perd du terrain | Jean-Noël Barrot</title>
       <link>https://www.youtube.com/watch?v=zpYKWRZxToY</link>
       <guid>https://www.youtube.com/watch?v=zpYKWRZxToY</guid>
@@ -570,27 +312,6 @@ Pour découvrir nos autres contenus, suivez Avec Édouard sur les réseaux socia
       <enclosure url="https://i.ytimg.com/vi/7YloITwZVtU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Nouvelles coupes budgétaires 3 jours après l’adoption du budget : ma réaction sur TF1</title>
-      <link>https://www.youtube.com/watch?v=oXXeoDkltUY</link>
-      <guid>https://www.youtube.com/watch?v=oXXeoDkltUY</guid>
-      <pubDate>2026-12-23T07:13:28+00:00</pubDate>
-      <author>Eric Coquerel</author>
-      <description>Éric Coquerel était l’invité de la matinale de TF1, mercredi 23 décembre 2026 
-
-Trois jours après l’adoption du budget par 49.3, Bercy annonce par une circulaire geler 10,9 milliards d’euros : un coup de rabot qui met en difficulté beaucoup de ministères.  
-
-Eric Coquerel revient sur les conséquences des attaques du gouvernement et notamment de son Premier ministre Lecornu contre LFI, alors que les menaces et les projets d’attentat se multiplient contre certaines personnalités de LFI.
-
-Enfin, il rend hommage au réalisateur Clint Eastwood.
-
-👍 Pensez à liker, commenter et partager cette vidéo !
-
-🔔 Abonnez-vous à la chaîne pour suivre ses prochaines interventions et analyses de l’actualité.</description>
-      <channelTitle>Eric Coquerel</channelTitle>
-      <videoId>oXXeoDkltUY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/oXXeoDkltUY/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>📽️ RÉTROSPECTIVE 2026 : urgence écologique, règne de l'oligarchie et résistances populaires</title>
       <link>https://www.youtube.com/watch?v=WpWemY2d0ts</link>
       <guid>https://www.youtube.com/watch?v=WpWemY2d0ts</guid>
@@ -618,6 +339,197 @@ Mes réseaux sociaux
       <channelTitle>Danièle Obono</channelTitle>
       <videoId>WpWemY2d0ts</videoId>
       <enclosure url="https://i.ytimg.com/vi/WpWemY2d0ts/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Retour sur l'année démocrate 2026 !</title>
+      <link>https://www.youtube.com/watch?v=GGhcMZZrwq8</link>
+      <guid>https://www.youtube.com/watch?v=GGhcMZZrwq8</guid>
+      <pubDate>2026-12-22T16:53:31+00:00</pubDate>
+      <author>MoDem</author>
+      <description>Croire en l’avenir n’est pas une naïveté. C’est un choix. Et surtout, c'est notre engagement en tant que démocrates. 🍊
+
+Merci à toutes celles et ceux qui ont fait 2026 avec nous. En 2027, faisons le pari de l’optimisme. ✨
+
+
+🔴 S'ABONNER
+N'oubliez pas de vous abonner à notre chaîne et d'activer les notifications pour ne rien manquer de nos prochaines vidéos ainsi que les prises de paroles des principales personnalités politiques du Mouvement Démocrate !
+
+📲 RÉSEAUX SOCIAUX
+Suivez-nous sur nos réseaux sociaux pour rester informé des dernières actualités du Mouvement Démocrate :
+
+Site du MoDem : https://www.mouvementdemocrate.fr/
+Facebook : https://www.facebook.com/mouvementdemocrate
+X : https://x.com/MoDem
+Instagram : https://www.instagram.com/mouvementdemocrate/
+Bluesky : https://bsky.app/profile/mouvementdemocrate.bsky.social
+LinkedIn : https://fr.linkedin.com/company/mouvement-democrate
+Telegram : @MouvementDemocrate</description>
+      <channelTitle>MoDem</channelTitle>
+      <videoId>GGhcMZZrwq8</videoId>
+      <enclosure url="https://i.ytimg.com/vi/GGhcMZZrwq8/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Censure !</title>
+      <link>https://www.youtube.com/watch?v=teXKEYrxmbI</link>
+      <guid>https://www.youtube.com/watch?v=teXKEYrxmbI</guid>
+      <pubDate>2026-12-22T11:23:19+00:00</pubDate>
+      <author>Hadrien Clouet</author>
+      <description>Ils vous font les poches et répandent le malheur dans chaque famille.
+
+Qu’ils s’en aillent tous, Lecornu et sa clique macroniste.</description>
+      <channelTitle>Hadrien Clouet</channelTitle>
+      <videoId>teXKEYrxmbI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/teXKEYrxmbI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Les menaces contre la France Insoumise sont gravissimes. (Manon Aubry face aux 4 verités)</title>
+      <link>https://www.youtube.com/watch?v=mJDEPETZVbY</link>
+      <guid>https://www.youtube.com/watch?v=mJDEPETZVbY</guid>
+      <pubDate>2026-12-21T10:15:48+00:00</pubDate>
+      <author>Manon Aubry</author>
+      <description>Les menaces contre la France Insoumise sont gravissimes. 
+
+Manon Aubry face aux 4 verités. Lundi 21 décembre.
+
+Menace terroriste contre la France Insoumise, mobilisation contre la vie chère du 19 decembre et presidentielles.</description>
+      <channelTitle>Manon Aubry</channelTitle>
+      <videoId>mJDEPETZVbY</videoId>
+      <enclosure url="https://i.ytimg.com/vi/mJDEPETZVbY/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>L’extrême gauche veut imposer par la violence ce qu’elle n’obtient pas dans les urnes</title>
+      <link>https://www.youtube.com/watch?v=3WO3s0EzAX8</link>
+      <guid>https://www.youtube.com/watch?v=3WO3s0EzAX8</guid>
+      <pubDate>2026-12-21T08:47:15+00:00</pubDate>
+      <author>François-Xavier Bellamy</author>
+      <description>Invité ce matin sur CNEWS, François-Xavier Bellamy revient sur les fractures qui traversent la société française : le déni du racisme anti-blanc, l’injustice dont sont victimes les milliers d’étudiants et de lycéens privés de cours, et la stratégie de l’extrême gauche qui cherche à imposer par la violence ce qu’elle ne parvient pas à obtenir par les urnes.
+
+Il revient également sur les conditions du rassemblement de la droite et la nécessité d’assumer un projet clair et courageux pour le redressement du pays.
+
+Face au déclassement de la France, il défend une politique qui renoue avec le bon sens, restaure l’autorité de l’État et libère ceux qui travaillent, produisent et innovent des entraves bureaucratiques.
+
+À quelques jours de Noël, il rappelle enfin ce que notre histoire et nos racines ont à nous dire de l’avenir.</description>
+      <channelTitle>François-Xavier Bellamy</channelTitle>
+      <videoId>3WO3s0EzAX8</videoId>
+      <enclosure url="https://i.ytimg.com/vi/3WO3s0EzAX8/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>2027 : DE LA MOULA ANTIFA POUR LE NPA</title>
+      <link>https://www.youtube.com/watch?v=YV_fUOlC_rI</link>
+      <guid>https://www.youtube.com/watch?v=YV_fUOlC_rI</guid>
+      <pubDate>2026-12-20T17:00:06+00:00</pubDate>
+      <author>NPA - L’Anticapitaliste</author>
+      <description>Aidez-nous à faire campagne contre les fachos !
+En 2027, le NPA l'Anticapitaliste a décidé ne pas présenter de candidat à l'élection présidentielle et de soutenir la candidature de Jean-Luc Mélenchon pour empêcher la victoire de l'extreme droite.
+Comme on n'a pas de candidat, cette campagne ne sera pas remboursée et on fait donc appel à vos dons pour nous aider !
+http://don.npa-lanticapitaliste.org
+
+Nos vidéos sur le financement des partis politiques : https://www.youtube.com/playlist?list=PLn18G_o1gaStjg9ByR7UEd7pAoiyZu5gJ
+
+Suivez L’Anticapitaliste, le média :
+http://lanticapitaliste.org
+Instagram : http://www.instagram.com/l_anticapitaliste
+Bluesky : https://bsky.app/profile/lanticapitaliste.bsky.social
+Twitter : http://www.twitter.com/Lanticapitalis1
+Tik Tok : http://www.tiktok.com/@lanticapitaliste
+Facebook : http://www.facebook.com/anticapitaliste.presse
+Threads : http://www.threads.net/@l_anticapitaliste
+
+L’actu du NPA l'Anticapitaliste :
+http://npa-lanticapitaliste.org
+Instagram : http://www.instagram.com/npa.anticapitaliste
+Bluesky : http://bsky.app/profile/npa-antica.bsky.social
+Twitter : http://www.twitter.com/NPA_antica
+Tik Tok : http://www.tiktok.com/@npa.anticapitaliste
+Facebook : http://www.facebook.com/npa.anticapitaliste
+Threads : http://www.threads.net/@npa.officiel</description>
+      <channelTitle>NPA - L’Anticapitaliste</channelTitle>
+      <videoId>YV_fUOlC_rI</videoId>
+      <enclosure url="https://i.ytimg.com/vi/YV_fUOlC_rI/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>🏛️ Le macronisme agonisant BRUTALISE la démocratie</title>
+      <link>https://www.youtube.com/watch?v=Up4NeFx3k8U</link>
+      <guid>https://www.youtube.com/watch?v=Up4NeFx3k8U</guid>
+      <pubDate>2026-12-19T18:20:36+00:00</pubDate>
+      <author>Danièle Obono</author>
+      <description>Retrouvez l'intégralité de mon passage de vendredi 18 décembre 2026 sur LCP
+
+---
+Mes réseaux sociaux
+➡️ X : https://x.com/DanieleObono
+➡️ Instagram : https://www.instagram.com/danieleobono
+➡️ Facebook : https://www.facebook.com/DanieleObono
+➡️ Bluesky : https://bsky.app/profile/danieleobono.bsky.social
+➡️ Threads : https://www.threads.com/@danieleobono
+➡️ TikTok : https://www.tiktok.com/@danieleobono
+➡️ Telegram : https://t.me/DeputeeObono</description>
+      <channelTitle>Danièle Obono</channelTitle>
+      <videoId>Up4NeFx3k8U</videoId>
+      <enclosure url="https://i.ytimg.com/vi/Up4NeFx3k8U/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Capesterre-Belle-Eau est insoumise ! – Discours de Mathilde Panot au meeting de Capesterre</title>
+      <link>https://www.youtube.com/watch?v=2lDqGfqzuPo</link>
+      <guid>https://www.youtube.com/watch?v=2lDqGfqzuPo</guid>
+      <pubDate>2026-12-19T15:04:29+00:00</pubDate>
+      <author>Mathilde Panot</author>
+      <description>Revivez le discours de Mathilde Panot au meeting de Capesterre-Belle-Eau, le 17 décembre 2026.</description>
+      <channelTitle>Mathilde Panot</channelTitle>
+      <videoId>2lDqGfqzuPo</videoId>
+      <enclosure url="https://i.ytimg.com/vi/2lDqGfqzuPo/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Debrief audition 17 octobre - Renseignement et Syndicats de Police</title>
+      <link>https://www.youtube.com/watch?v=i4jn0mYJoX4</link>
+      <guid>https://www.youtube.com/watch?v=i4jn0mYJoX4</guid>
+      <pubDate>2026-12-19T13:43:43+00:00</pubDate>
+      <author>Ugo Bernalicis</author>
+      <description>Mon débrief des dernières auditions de jeudi de la commission d’enquête sur le 17 octobre : services de renseignement et syndicats de police.
+
+Au-delà de leurs discours habituels sur leurs "besoins de plus d'armements" ces auditions confirment plusieurs constats : impréparation, manque de formation et défaillances dans la gestion du maintien de l’ordre.
+
+De mon côté, j’ai notamment pu les interroger sur deux enjeux essentiels : la désescalade et la communication dans le maintien de l’ordre.</description>
+      <channelTitle>Ugo Bernalicis</channelTitle>
+      <videoId>i4jn0mYJoX4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/i4jn0mYJoX4/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>"Le budget imposé au Parlement par 49.3 est injuste et inéquitable !" - Alexis Corbière sur LCI</title>
+      <link>https://www.youtube.com/watch?v=_w5yjLL4ngg</link>
+      <guid>https://www.youtube.com/watch?v=_w5yjLL4ngg</guid>
+      <pubDate>2026-12-19T09:32:45+00:00</pubDate>
+      <author>Alexis Corbière</author>
+      <description>Le député Alexis Corbière était hier soir LCI pour revenir sur l'actualité. Il a été interrogé sur le passage du budget pour 2027 au Parlement, sur les élections présidentielles l'année prochaine, sur le mouvement lycéen et sur la situation internationale.</description>
+      <channelTitle>Alexis Corbière</channelTitle>
+      <videoId>_w5yjLL4ngg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/_w5yjLL4ngg/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>🎄 Les recommandations de lecture de l'UDR ! 📚</title>
+      <link>https://www.youtube.com/watch?v=QkZZG0ghQO4</link>
+      <guid>https://www.youtube.com/watch?v=QkZZG0ghQO4</guid>
+      <pubDate>2026-12-18T17:47:58+00:00</pubDate>
+      <author>UDR</author>
+      <description>Crédits Vidéo : UDR
+
+----------------------------------------------
+
+► Rejoignez l'UDR ici :
+https://www.udr.fr/
+https://www.instagram.com/partiudr
+https://www.tiktok.com/@partiudr
+https://www.facebook.com/udrofficiel
+https://twitter.com/partiudr
+
+----------------------------------------------
+
+► Rejoindre notre chaîne YouTube : https://www.youtube.com/@partiudr
+
+#UDR #EricCiotti</description>
+      <channelTitle>UDR</channelTitle>
+      <videoId>QkZZG0ghQO4</videoId>
+      <enclosure url="https://i.ytimg.com/vi/QkZZG0ghQO4/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
