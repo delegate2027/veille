@@ -4,29 +4,70 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 01 Jan 2027 05:00:46 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:15:36 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
-      <title>François Piquemal débunke Éric Larchevêque sur le programme Logement de la France Insoumise !</title>
-      <link>https://www.youtube.com/watch?v=TdDXY8vpIF4</link>
-      <guid>https://www.youtube.com/watch?v=TdDXY8vpIF4</guid>
-      <pubDate>2026-12-27T21:28:23+00:00</pubDate>
-      <author>Francois Piquemal</author>
-      <description />
-      <channelTitle>Francois Piquemal</channelTitle>
-      <videoId>TdDXY8vpIF4</videoId>
-      <enclosure url="https://i.ytimg.com/vi/TdDXY8vpIF4/maxresdefault.jpg" type="image/jpeg" />
+      <title>Les menaces contre la France Insoumise sont gravissimes. (Manon Aubry face aux 4 verités)</title>
+      <link>https://www.youtube.com/watch?v=mJDEPETZVbY</link>
+      <guid>https://www.youtube.com/watch?v=mJDEPETZVbY</guid>
+      <pubDate>2026-12-21T10:15:48+00:00</pubDate>
+      <author>Manon Aubry</author>
+      <description>Les menaces contre la France Insoumise sont gravissimes. 
+
+Manon Aubry face aux 4 verités. Lundi 21 décembre.
+
+Menace terroriste contre la France Insoumise, mobilisation contre la vie chère du 19 decembre et presidentielles.</description>
+      <channelTitle>Manon Aubry</channelTitle>
+      <videoId>mJDEPETZVbY</videoId>
+      <enclosure url="https://i.ytimg.com/vi/mJDEPETZVbY/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>La macronie dérangée face à son propre bilan désastreux</title>
-      <link>https://www.youtube.com/watch?v=xPBqGjkn5oY</link>
-      <guid>https://www.youtube.com/watch?v=xPBqGjkn5oY</guid>
-      <pubDate>2026-12-17T14:27:19+00:00</pubDate>
-      <author>Francois Piquemal</author>
-      <description />
-      <channelTitle>Francois Piquemal</channelTitle>
-      <videoId>xPBqGjkn5oY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/xPBqGjkn5oY/maxresdefault.jpg" type="image/jpeg" />
+      <title>Roubaix est fière d'accueillir Rima Hassan pour la présentation de son livre</title>
+      <link>https://www.youtube.com/watch?v=bsXOHlKxkDQ</link>
+      <guid>https://www.youtube.com/watch?v=bsXOHlKxkDQ</guid>
+      <pubDate>2026-12-09T16:08:32+00:00</pubDate>
+      <author>David Guiraud</author>
+      <description>Retrouvez David Guiraud sur ses réseaux sociaux : 
+
+Sur Tiktok : @davidguiraudlfi
+Twitter : https://twitter.com/guiraudind
+Instagram : https://www.instagram.com/guirauddavid/
+Facebook : https://www.facebook.com/david.guiraud.50</description>
+      <channelTitle>David Guiraud</channelTitle>
+      <videoId>bsXOHlKxkDQ</videoId>
+      <enclosure url="https://i.ytimg.com/vi/bsXOHlKxkDQ/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Roubaix en solidarité avec Trappes et La Verrière</title>
+      <link>https://www.youtube.com/watch?v=oJN0qwjT1aY</link>
+      <guid>https://www.youtube.com/watch?v=oJN0qwjT1aY</guid>
+      <pubDate>2026-10-26T19:39:42+00:00</pubDate>
+      <author>David Guiraud</author>
+      <description>Retrouvez David Guiraud sur ses réseaux sociaux : 
+
+Sur Tiktok : @davidguiraudlfi
+Twitter : https://twitter.com/guiraudind
+Instagram : https://www.instagram.com/guirauddavid/
+Facebook : https://www.facebook.com/david.guiraud.50</description>
+      <channelTitle>David Guiraud</channelTitle>
+      <videoId>oJN0qwjT1aY</videoId>
+      <enclosure url="https://i.ytimg.com/vi/oJN0qwjT1aY/maxresdefault.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>David Guiraud atomise Bruno Retailleau</title>
+      <link>https://www.youtube.com/watch?v=UGl1xt_p61Y</link>
+      <guid>https://www.youtube.com/watch?v=UGl1xt_p61Y</guid>
+      <pubDate>2026-10-23T10:05:47+00:00</pubDate>
+      <author>David Guiraud</author>
+      <description>Retrouvez David Guiraud sur ses réseaux sociaux : 
+
+Sur Tiktok : @davidguiraudlfi
+Twitter : https://twitter.com/guiraudind
+Instagram : https://www.instagram.com/guirauddavid/
+Facebook : https://www.facebook.com/david.guiraud.50</description>
+      <channelTitle>David Guiraud</channelTitle>
+      <videoId>UGl1xt_p61Y</videoId>
+      <enclosure url="https://i.ytimg.com/vi/UGl1xt_p61Y/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
