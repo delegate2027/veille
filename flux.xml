@@ -4,70 +4,31 @@
     <title>YouTube Aggregated Feed</title>
     <description>Flux RSS agrégé YouTube</description>
     <link>https://youtube.com</link>
-    <lastBuildDate>Fri, 01 Jan 2027 05:15:36 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:30:45 -0000</lastBuildDate>
     <feedCount>50</feedCount>
     <item>
-      <title>Les menaces contre la France Insoumise sont gravissimes. (Manon Aubry face aux 4 verités)</title>
-      <link>https://www.youtube.com/watch?v=mJDEPETZVbY</link>
-      <guid>https://www.youtube.com/watch?v=mJDEPETZVbY</guid>
-      <pubDate>2026-12-21T10:15:48+00:00</pubDate>
-      <author>Manon Aubry</author>
-      <description>Les menaces contre la France Insoumise sont gravissimes. 
-
-Manon Aubry face aux 4 verités. Lundi 21 décembre.
-
-Menace terroriste contre la France Insoumise, mobilisation contre la vie chère du 19 decembre et presidentielles.</description>
-      <channelTitle>Manon Aubry</channelTitle>
-      <videoId>mJDEPETZVbY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/mJDEPETZVbY/maxresdefault.jpg" type="image/jpeg" />
+      <title>Hommage à Ginette Kolinka, budget, prix des autoroutes...  - Mon débat  sur LCP du 5 décembre 2026</title>
+      <link>https://www.youtube.com/watch?v=MV13m4Cu4MU</link>
+      <guid>https://www.youtube.com/watch?v=MV13m4Cu4MU</guid>
+      <pubDate>2026-12-17T14:43:05+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>Replay de de mon débat sur LCP du 5 décembre 2026 face au député RN Philippe Ballard.</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>MV13m4Cu4MU</videoId>
+      <enclosure url="https://i.ytimg.com/vi/MV13m4Cu4MU/maxresdefault.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Roubaix est fière d'accueillir Rima Hassan pour la présentation de son livre</title>
-      <link>https://www.youtube.com/watch?v=bsXOHlKxkDQ</link>
-      <guid>https://www.youtube.com/watch?v=bsXOHlKxkDQ</guid>
-      <pubDate>2026-12-09T16:08:32+00:00</pubDate>
-      <author>David Guiraud</author>
-      <description>Retrouvez David Guiraud sur ses réseaux sociaux : 
+      <title>Mon discours sur le texte visant à garantir l'information des victimes de violences se*uelles</title>
+      <link>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</link>
+      <guid>https://www.youtube.com/watch?v=PQ5n0gWB8Xg</guid>
+      <pubDate>2026-12-15T17:16:30+00:00</pubDate>
+      <author>Gabrielle Cathala</author>
+      <description>🎙« Nous disons à toutes les victimes de violences : il ne reste que 5 mois d’hypocrisie.
 
-Sur Tiktok : @davidguiraudlfi
-Twitter : https://twitter.com/guiraudind
-Instagram : https://www.instagram.com/guirauddavid/
-Facebook : https://www.facebook.com/david.guiraud.50</description>
-      <channelTitle>David Guiraud</channelTitle>
-      <videoId>bsXOHlKxkDQ</videoId>
-      <enclosure url="https://i.ytimg.com/vi/bsXOHlKxkDQ/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Roubaix en solidarité avec Trappes et La Verrière</title>
-      <link>https://www.youtube.com/watch?v=oJN0qwjT1aY</link>
-      <guid>https://www.youtube.com/watch?v=oJN0qwjT1aY</guid>
-      <pubDate>2026-10-26T19:39:42+00:00</pubDate>
-      <author>David Guiraud</author>
-      <description>Retrouvez David Guiraud sur ses réseaux sociaux : 
-
-Sur Tiktok : @davidguiraudlfi
-Twitter : https://twitter.com/guiraudind
-Instagram : https://www.instagram.com/guirauddavid/
-Facebook : https://www.facebook.com/david.guiraud.50</description>
-      <channelTitle>David Guiraud</channelTitle>
-      <videoId>oJN0qwjT1aY</videoId>
-      <enclosure url="https://i.ytimg.com/vi/oJN0qwjT1aY/maxresdefault.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>David Guiraud atomise Bruno Retailleau</title>
-      <link>https://www.youtube.com/watch?v=UGl1xt_p61Y</link>
-      <guid>https://www.youtube.com/watch?v=UGl1xt_p61Y</guid>
-      <pubDate>2026-10-23T10:05:47+00:00</pubDate>
-      <author>David Guiraud</author>
-      <description>Retrouvez David Guiraud sur ses réseaux sociaux : 
-
-Sur Tiktok : @davidguiraudlfi
-Twitter : https://twitter.com/guiraudind
-Instagram : https://www.instagram.com/guirauddavid/
-Facebook : https://www.facebook.com/david.guiraud.50</description>
-      <channelTitle>David Guiraud</channelTitle>
-      <videoId>UGl1xt_p61Y</videoId>
-      <enclosure url="https://i.ytimg.com/vi/UGl1xt_p61Y/maxresdefault.jpg" type="image/jpeg" />
+Dès 2027, nous investirons les 5 milliards d’€ nécessaires pour lutter contre toutes les violences faites aux femmes et aux enfants »</description>
+      <channelTitle>Gabrielle Cathala</channelTitle>
+      <videoId>PQ5n0gWB8Xg</videoId>
+      <enclosure url="https://i.ytimg.com/vi/PQ5n0gWB8Xg/maxresdefault.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
